@@ -1,0 +1,3 @@
+﻿scope,rows,features,denominator_cells,target_percentage,existing_natural_cells,injected_cells_counted,benchmark_cells_counted,timestamp_cells_counted,natural_plus_injected_cells,natural_plus_injected_percentage,additional_cells_needed,status
+WORKING_DATASET_29_PRE_ENGINEERING,250000,29,7250000,5,237954,124546,0,0,362500,5.0,0,PASS_SCOPED_29_PRE_ENGINEERING
+PLANNED_35_CONDITIONAL_ONLY,250000,35,8750000,5,237954,124546,0,0,362500,4.142857142857143,75000,CONDITIONAL_SHORTFALL; ACTUAL_ENGINEERED_MISSINGNESS_PENDING

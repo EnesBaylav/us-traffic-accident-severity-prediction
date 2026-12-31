@@ -1,0 +1,53 @@
+============================================================
+TASK-04 — SCOPE, CONSTRAINTS & DATA LEAKAGE
+============================================================
+Raw attributes: 46
+Documented attribute policies: 46
+
+FEATURE POLICY
+Base candidate features: 29
+Derived temporal features: 6
+Primary planned features: 35
+No-weather planned features: 26
+Conditional weather features: 9
+Excluded attributes: 12 EXCLUDE_* decisions; 17 raw columns outside direct input
+
+TEMPORAL SPLIT DESIGN
+Train end exclusive: 2020-05-01
+Validation end exclusive: 2022-01-01
+Test end exclusive: 2023-04-01
+Planned train rows: 150000
+Planned validation rows: 50000
+Planned test rows: 50000
+Total planned rows: 250000
+
+LEAKAGE POLICY
+Future weather masking: ALL NINE, BEFORE FIT (policy only)
+Unknown weather masking: ALL NINE, BEFORE FIT (policy only)
+Target excluded: YES
+Source excluded: YES (audit metadata only)
+Train-only fit: REQUIRED
+Test isolation: REQUIRED
+
+ACADEMIC REQUIREMENTS
+PASS: 3
+PROVISIONAL_PASS: 2
+FAIL: 1
+PENDING: 10
+
+VALIDATION
+Policy consistency: PASS
+Config consistency: PASS
+Validation checks passed: 36
+Validation checks failed: 0
+Full CSV rescanned: NO
+Raw data modified: NO
+Physical sampling executed: NO
+Model training executed: NO
+
+RESOURCE USAGE
+Execution time: 0.524 seconds
+Peak RAM usage: 179.19 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

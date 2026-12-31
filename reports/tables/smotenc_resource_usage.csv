@@ -1,0 +1,5 @@
+﻿scope,generation_seconds,same_seed_reproduction_seconds,scope_execution_seconds,peak_scope_process_ram_mib,resource_scope
+FULL_TRAIN,36.92104109999491,35.804787399974884,81.697,886.68,"Independent scope child process; peak includes loading, generation, duplicate checks and transforms"
+FOLD_1,8.72759260001476,7.50228730001254,20.79,422.16,"Independent scope child process; peak includes loading, generation, duplicate checks and transforms"
+FOLD_2,13.484668299992336,10.066694600012852,28.896,542.84,"Independent scope child process; peak includes loading, generation, duplicate checks and transforms"
+FOLD_3,13.397424800001318,13.09339870000258,31.846,709.37,"Independent scope child process; peak includes loading, generation, duplicate checks and transforms"

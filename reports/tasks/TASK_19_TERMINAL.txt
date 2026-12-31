@@ -1,0 +1,50 @@
+============================================================
+TASK-19 — TABNET TRAINING
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+TabNet / PyTorch versions: 4.1.0 / 2.15.0+cpu
+Device: cpu (max 4 intra-op threads)
+Selected architecture: T19-B_MEDIUM (n_d=16, n_a=16, n_steps=3)
+Actual epochs: 15
+Parameter count: 25,684
+
+TEMPORAL CV
+Compact Macro F1: 0.275217
+Medium Macro F1: 0.277907
+Selected real-only configuration: T19-B_MEDIUM (CV=0.277907)
+Best weighting strategy: T19-03_WEIGHT_050 (CV=0.322691)
+Best augmentation strategy: T19-06_ROS (CV=0.304402)
+Overall CV-selected strategy: T19-03_WEIGHT_050 (CV=0.322691)
+
+OUTER VALIDATION
+Nine experiment Macro F1 scores: T19-01:0.2664, T19-02:0.2849, T19-03:0.2821, T19-04:0.3322, T19-05:0.1259, T19-06:0.3189, T19-07:0.2640, T19-08:0.2756, T19-09:0.2626
+Best observed validation strategy: T19-04_SMOTENC (0.332220)
+CV-selected strategy performance: T19-03_WEIGHT_050 (Macro F1=0.282077, BalAcc=0.322496)
+Severity 1 Precision / Recall / F1 / TP / FP: T19-01: P=0.000/R=0.000/F1=0.000(TP=0,FP=0); T19-03_WEIGHT_050: P=0.000/R=0.000/F1=0.000(TP=0,FP=131)
+Severity 4 Precision / Recall / F1: T19-01: P=0.000/R=0.000/F1=0.000; T19-03_WEIGHT_050: P=0.058/R=0.201/F1=0.091
+
+EXPLAINABILITY
+Global feature importance: State(28.7%), Traffic_Signal(17.0%), Month_Cos(12.1%), Timezone(8.6%), Start_Lng(8.3%)
+Attention mask dimensions: Primary=(1000, 35), No-Weather=(1000, 26) [input-level native reduction]
+Decision steps: 3
+Mask artifacts saved: 11 .npz files + 2 membership parquets (uniform & minority 1,000)
+
+COMPARISON
+Perceptron historical results: CV=0.293140, Best Validation=0.263042 (Real B0)
+LightGBM historical results: Real-only CV=0.366768 / Val=0.313957; CV-sel g=0.50 CV=0.379166 / Val=0.305674; Best Val ROS=0.315822
+TabNet results: Real-only CV=0.277907 / Val=0.266388; CV-sel Val=0.282077; Best Val=0.332220
+Model family winner: NOT_FINALIZED
+
+RESOURCE USAGE
+Pilot time: 21.57s
+Total training time: 3470.14s
+Execution time: 3655.99s
+Peak RAM: 1599.23 MiB
+
+VALIDATION
+Passed checks: 16
+Failed checks: 0
+TEST accessed: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK20
+============================================================

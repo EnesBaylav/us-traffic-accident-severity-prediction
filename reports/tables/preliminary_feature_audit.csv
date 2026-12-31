@@ -1,0 +1,47 @@
+﻿column,decision,provisional_candidate,reason,final_selection
+ID,IDENTIFIER,False,"Record identifier, no event context.",PENDING
+Source,METADATA,False,Provider label may encode provider-specific severity policies.,PENDING
+Severity,TARGET,False,"Reported traffic impact level, four-class target.",PENDING
+Start_Time,REVIEW_REQUIRED,False,Local event time; future task may derive time features.,PENDING
+End_Time,POTENTIAL_LEAKAGE,False,End time becomes known after the event begins.,PENDING
+Start_Lat,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Start_Lng,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+End_Lat,POTENTIAL_LEAKAGE,False,Final affected-area extent may be updated later.,PENDING
+End_Lng,POTENTIAL_LEAKAGE,False,Final affected-area extent may be updated later.,PENDING
+Distance(mi),POTENTIAL_LEAKAGE,False,Reported affected distance may be revised later.,PENDING
+Description,POTENTIAL_LEAKAGE,False,"Free text can include impact, closure or later updates.",PENDING
+Street,REVIEW_REQUIRED,False,High-cardinality location; availability and representation review.,PENDING
+City,REVIEW_REQUIRED,False,Location category; representation and availability review.,PENDING
+County,REVIEW_REQUIRED,False,Location category; representation and availability review.,PENDING
+State,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Zipcode,REVIEW_REQUIRED,False,Geographic code; preserve leading zeroes and review granularity.,PENDING
+Country,REVIEW_REQUIRED,False,Check constant content before later feature selection. Observed distinct nonmissing values: 1.,PENDING
+Timezone,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Airport_Code,REVIEW_REQUIRED,False,Weather-station proxy; assignment availability needs review.,PENDING
+Weather_Timestamp,METADATA,False,Weather availability requires comparison to event time.,PENDING
+Temperature(F),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Wind_Chill(F),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Humidity(%),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Pressure(in),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Visibility(mi),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Wind_Direction,CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Wind_Speed(mph),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Precipitation(in),CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Weather_Condition,CANDIDATE,True,Candidate weather measurement; timestamp and publication delay require review.,PENDING
+Amenity,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Bump,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Crossing,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Give_Way,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Junction,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+No_Exit,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Railway,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Roundabout,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Station,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Stop,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Traffic_Calming,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Traffic_Signal,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Turning_Loop,REVIEW_REQUIRED,False,Check observed variance before later feature selection. Observed distinct nonmissing values: 1.,PENDING
+Sunrise_Sunset,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Civil_Twilight,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Nautical_Twilight,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING
+Astronomical_Twilight,CANDIDATE,True,Provisional event context; actual availability requires later review.,PENDING

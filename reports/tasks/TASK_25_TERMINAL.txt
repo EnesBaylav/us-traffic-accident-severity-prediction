@@ -1,0 +1,56 @@
+============================================================
+TASK-25 — FINAL ACADEMIC POWERPOINT PRESENTATION
+============================================================
+Dataset version: WORKING_DATASET_V1 (LOCKED)
+Source tasks: TASK-01–24
+Verified slide evidence paths: 96
+
+PRESENTATION
+PPTX generated: YES
+Main slides: 50
+Appendix slides: 18
+Total slides: 68
+Presentation / speaker notes: EN / TR
+Embedded actual figures: 20
+Editable tables: 33
+Mandatory diagnostic categories / components: 6 / 8
+Visual QA status: POWERPOINT_RENDER_AND_VISUAL_REVIEW_PASS
+
+ACADEMIC COVERAGE
+PASS: 15
+Conditional: 1
+Oral defense pending: 2
+Delivery limitations: Cover placeholders, Word TOC refresh, live defense and conditional 35-feature missingness
+
+FINAL SCIENTIFIC CONCLUSIONS
+Best primary CV-selected model: LightGBM ROS+w0.25, Macro F1 0.268774
+Best observed registered model: unweighted LightGBM ROS, Macro F1 0.278932
+Best observed real-only model: No-Weather LightGBM, Macro F1 0.273161
+Imputation: A1 reconstruction improves, B0 leads fixed downstream control
+Synthetic: SMOTENC closer in fidelity, augmentation outcomes vary by family
+Limits: source/temporal shift, minority ranking, label and weather availability, calibration
+Deployment readiness: NOT_READY_FOR_OPERATIONAL_DEPLOYMENT
+
+DEFENSE PACKAGE
+Defense questions: 45 EN/TR
+Team code guide / reproducibility / delivery checklist: AVAILABLE
+
+RESOURCE USAGE
+Execution time: 2.818 seconds
+PowerPoint render time: 24.653 seconds
+Peak Python process RAM: 100.64 MiB
+PowerPoint process peak RAM: NOT_MEASURED
+PPTX file size: 7128295 bytes
+
+VALIDATION
+Passed checks: 21
+Failed checks: 0
+Pending checks: 0
+Previous artifacts modified: NO
+New model training: NO
+New inference: NO
+TEST partition accessed: NO
+TEST-based tuning: NO
+Final status: COMPLETE_WITH_WARNINGS
+Project milestone: PROJECT_TECHNICAL_AND_PRESENTATION_WORK_COMPLETE
+============================================================

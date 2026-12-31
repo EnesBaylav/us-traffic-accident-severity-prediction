@@ -1,0 +1,4 @@
+﻿experiment_id,source_type,rows_per_class,total_train_rows,macro_f1,balanced_accuracy,macro_average_precision,macro_ovr_roc_auc,delta_macro_f1_vs_u4,relative_pct_vs_u4,tstr_to_trtr_balanced_ratio
+U4_TRTR_BALANCED,REAL_ONLY_BALANCED,631,2524,0.205031,0.330674,0.273957,0.614112,0.0,0.0,1.0
+U5_TSTR_SMOTENC_BALANCED,SYNTHETIC_ONLY_SMOTENC_BALANCED,631,2524,0.22275,0.333687,0.280076,0.671866,0.017718,8.6418,1.086418
+U6_TSTR_CTGAN_BALANCED,SYNTHETIC_ONLY_CTGAN_BALANCED,631,2524,0.19179,0.251066,0.24365,0.501116,-0.013241,-6.458,0.93542

@@ -1,0 +1,1654 @@
+{
+  "version": "TASK10_IMPUTATION_RESULTS_V1",
+  "status": "READY_FOR_TASK11",
+  "dataset_version": "WORKING_DATASET_V1",
+  "source_guarded_manifest_sha256": "e7be02fae56ad4a0c0376ad284f30cf923f5b8cbe8d3912800fc64829bef4c25",
+  "reconstruction_benchmark_manifest_sha256": "b5d056574df539ac62b279f11719e3ce6204dbeccc4edba097cb1afad5c9fb14",
+  "source_academic_manifest_sha256": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+  "methods": {
+    "MVI-B0": {
+      "internal_fit": {
+        "path": "data/interim/imputation_evaluation/fitted/MVI-B0_internal_fit.joblib",
+        "sha256": "18653768b2d7c977438d4367b577c625f922fa8c8f06d096ea7be81ea9025c5f",
+        "fit_scope": "INTERNAL_FIT",
+        "fit_membership": {
+          "path": "data/interim/imputation_evaluation/memberships/MVI-B0_reconstruction_fit.parquet",
+          "rows": 120000,
+          "columns": 1,
+          "bytes": 283155,
+          "sha256": "03b53b9b5c9fb33e88d7700cc7ab3231616b649f5f73c866f769bbc4fad739af",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "source_manifest_sha256": "b5d056574df539ac62b279f11719e3ce6204dbeccc4edba097cb1afad5c9fb14",
+        "library_versions": {
+          "python": "3.11.0",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "sklearn": "1.9.1",
+          "joblib": "1.6.0"
+        },
+        "parameters": {
+          "method_id": "MVI-B0",
+          "fit_rows": 120000,
+          "feature_columns": [
+            "Start_Lat",
+            "Start_Lng",
+            "State",
+            "Timezone",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Direction",
+            "Wind_Speed(mph)",
+            "Precipitation(in)",
+            "Weather_Condition",
+            "Amenity",
+            "Bump",
+            "Crossing",
+            "Give_Way",
+            "Junction",
+            "No_Exit",
+            "Railway",
+            "Roundabout",
+            "Station",
+            "Stop",
+            "Traffic_Calming",
+            "Traffic_Signal",
+            "Sunrise_Sunset",
+            "Civil_Twilight",
+            "Nautical_Twilight",
+            "Astronomical_Twilight"
+          ],
+          "primary_numeric_predictors": [
+            "Start_Lat",
+            "Start_Lng",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Speed(mph)",
+            "Precipitation(in)"
+          ],
+          "numeric_medians": {
+            "Start_Lat": 35.861389,
+            "Start_Lng": -88.21257,
+            "Temperature(F)": 65.7,
+            "Wind_Chill(F)": 43.9,
+            "Humidity(%)": 68.0,
+            "Pressure(in)": 29.994999999999997,
+            "Visibility(mi)": 10.0,
+            "Wind_Speed(mph)": 8.0,
+            "Precipitation(in)": 0.0
+          },
+          "categorical_modes": {
+            "State": "CA",
+            "Timezone": "US/Eastern",
+            "Wind_Direction": "Calm",
+            "Weather_Condition": "Clear",
+            "Amenity": false,
+            "Bump": false,
+            "Crossing": false,
+            "Give_Way": false,
+            "Junction": false,
+            "No_Exit": false,
+            "Railway": false,
+            "Roundabout": false,
+            "Station": false,
+            "Stop": false,
+            "Traffic_Calming": false,
+            "Traffic_Signal": false,
+            "Sunrise_Sunset": "Day",
+            "Civil_Twilight": "Day",
+            "Nautical_Twilight": "Day",
+            "Astronomical_Twilight": "Day"
+          },
+          "categorical_fit_domains": {
+            "State": [
+              "AL",
+              "AR",
+              "AZ",
+              "CA",
+              "CO",
+              "CT",
+              "DC",
+              "DE",
+              "FL",
+              "GA",
+              "IA",
+              "ID",
+              "IL",
+              "IN",
+              "KS",
+              "KY",
+              "LA",
+              "MA",
+              "MD",
+              "ME",
+              "MI",
+              "MN",
+              "MO",
+              "MS",
+              "MT",
+              "NC",
+              "ND",
+              "NE",
+              "NH",
+              "NJ",
+              "NM",
+              "NV",
+              "NY",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VA",
+              "VT",
+              "WA",
+              "WI",
+              "WV",
+              "WY"
+            ],
+            "Timezone": [
+              "US/Central",
+              "US/Eastern",
+              "US/Mountain",
+              "US/Pacific"
+            ],
+            "Wind_Direction": [
+              "CALM",
+              "Calm",
+              "E",
+              "ENE",
+              "ESE",
+              "East",
+              "N",
+              "NE",
+              "NNE",
+              "NNW",
+              "NW",
+              "North",
+              "S",
+              "SE",
+              "SSE",
+              "SSW",
+              "SW",
+              "South",
+              "VAR",
+              "Variable",
+              "W",
+              "WNW",
+              "WSW",
+              "West"
+            ],
+            "Weather_Condition": [
+              "Blowing Dust / Windy",
+              "Blowing Snow",
+              "Clear",
+              "Cloudy",
+              "Cloudy / Windy",
+              "Drizzle",
+              "Fair",
+              "Fair / Windy",
+              "Fog",
+              "Funnel Cloud",
+              "Haze",
+              "Haze / Windy",
+              "Heavy Drizzle",
+              "Heavy Rain",
+              "Heavy Rain / Windy",
+              "Heavy Snow",
+              "Heavy T-Storm",
+              "Heavy T-Storm / Windy",
+              "Heavy Thunderstorms and Rain",
+              "Light Drizzle",
+              "Light Freezing Drizzle",
+              "Light Freezing Fog",
+              "Light Freezing Rain",
+              "Light Ice Pellets",
+              "Light Rain",
+              "Light Rain / Windy",
+              "Light Rain Showers",
+              "Light Rain with Thunder",
+              "Light Snow",
+              "Light Snow / Windy",
+              "Light Snow with Thunder",
+              "Light Thunderstorms and Rain",
+              "Light Thunderstorms and Snow",
+              "Mist",
+              "Mostly Cloudy",
+              "Mostly Cloudy / Windy",
+              "Overcast",
+              "Partly Cloudy",
+              "Partly Cloudy / Windy",
+              "Patches of Fog",
+              "Rain",
+              "Rain / Windy",
+              "Rain Showers",
+              "Sand / Dust Whirlwinds / Windy",
+              "Scattered Clouds",
+              "Shallow Fog",
+              "Showers in the Vicinity",
+              "Smoke",
+              "Snow",
+              "Squalls",
+              "T-Storm",
+              "T-Storm / Windy",
+              "Thunder",
+              "Thunder / Windy",
+              "Thunder in the Vicinity",
+              "Thunderstorm",
+              "Thunderstorms and Rain",
+              "Volcanic Ash",
+              "Widespread Dust",
+              "Wintry Mix"
+            ],
+            "Amenity": [
+              false,
+              true
+            ],
+            "Bump": [
+              false,
+              true
+            ],
+            "Crossing": [
+              false,
+              true
+            ],
+            "Give_Way": [
+              false,
+              true
+            ],
+            "Junction": [
+              false,
+              true
+            ],
+            "No_Exit": [
+              false,
+              true
+            ],
+            "Railway": [
+              false,
+              true
+            ],
+            "Roundabout": [
+              false,
+              true
+            ],
+            "Station": [
+              false,
+              true
+            ],
+            "Stop": [
+              false,
+              true
+            ],
+            "Traffic_Calming": [
+              false,
+              true
+            ],
+            "Traffic_Signal": [
+              false,
+              true
+            ],
+            "Sunrise_Sunset": [
+              "Day",
+              "Night"
+            ],
+            "Civil_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Nautical_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Astronomical_Twilight": [
+              "Day",
+              "Night"
+            ]
+          },
+          "fit_observed_std": {
+            "Start_Lat": 4.950468601759878,
+            "Start_Lng": 17.104640281377147,
+            "Temperature(F)": 18.850187033181683,
+            "Wind_Chill(F)": 26.921335626693807,
+            "Humidity(%)": 22.504336351836233,
+            "Pressure(in)": 0.6301825524818888,
+            "Visibility(mi)": 2.867460599940594,
+            "Wind_Speed(mph)": 5.613921931414713,
+            "Precipitation(in)": 0.2509642626512255
+          },
+          "iterations": 0,
+          "convergence_status": "NOT_APPLICABLE_MEDIAN_MODE",
+          "warnings": [],
+          "pressure_imputed_lower_bound": 1e-06,
+          "observed_policy": "Preserve exactly; including suspicious 703.1 mph",
+          "numeric_configuration": {
+            "strategy": "median"
+          },
+          "imputation_semantics": "Numerical median and deterministic categorical/Boolean mode"
+        },
+        "trusted_local_artifact_only": true,
+        "temporal_cv": "Must refit on each fold-train; never reuse full-TRAIN object across folds"
+      },
+      "academic_train": {
+        "path": "data/interim/imputation_evaluation/fitted/MVI-B0_academic_train.joblib",
+        "sha256": "300f8e66843f194aed53c07389154e635af660bb5f3f3b5e6e521a9e3b585064",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_membership": {
+          "path": "data/interim/imputation_evaluation/memberships/MVI-B0_academic_fit.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "source_manifest_sha256": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+        "library_versions": {
+          "python": "3.11.0",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "sklearn": "1.9.1",
+          "joblib": "1.6.0"
+        },
+        "parameters": {
+          "method_id": "MVI-B0",
+          "fit_rows": 150000,
+          "feature_columns": [
+            "Start_Lat",
+            "Start_Lng",
+            "State",
+            "Timezone",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Direction",
+            "Wind_Speed(mph)",
+            "Precipitation(in)",
+            "Weather_Condition",
+            "Amenity",
+            "Bump",
+            "Crossing",
+            "Give_Way",
+            "Junction",
+            "No_Exit",
+            "Railway",
+            "Roundabout",
+            "Station",
+            "Stop",
+            "Traffic_Calming",
+            "Traffic_Signal",
+            "Sunrise_Sunset",
+            "Civil_Twilight",
+            "Nautical_Twilight",
+            "Astronomical_Twilight"
+          ],
+          "primary_numeric_predictors": [
+            "Start_Lat",
+            "Start_Lng",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Speed(mph)",
+            "Precipitation(in)"
+          ],
+          "numeric_medians": {
+            "Start_Lat": 35.870861,
+            "Start_Lng": -91.024429,
+            "Temperature(F)": 63.0,
+            "Wind_Chill(F)": 54.0,
+            "Humidity(%)": 68.0,
+            "Pressure(in)": 29.96,
+            "Visibility(mi)": 10.0,
+            "Wind_Speed(mph)": 7.0,
+            "Precipitation(in)": 0.0
+          },
+          "categorical_modes": {
+            "State": "CA",
+            "Timezone": "US/Eastern",
+            "Wind_Direction": "Calm",
+            "Weather_Condition": "Clear",
+            "Amenity": false,
+            "Bump": false,
+            "Crossing": false,
+            "Give_Way": false,
+            "Junction": false,
+            "No_Exit": false,
+            "Railway": false,
+            "Roundabout": false,
+            "Station": false,
+            "Stop": false,
+            "Traffic_Calming": false,
+            "Traffic_Signal": false,
+            "Sunrise_Sunset": "Day",
+            "Civil_Twilight": "Day",
+            "Nautical_Twilight": "Day",
+            "Astronomical_Twilight": "Day"
+          },
+          "categorical_fit_domains": {
+            "State": [
+              "AL",
+              "AR",
+              "AZ",
+              "CA",
+              "CO",
+              "CT",
+              "DC",
+              "DE",
+              "FL",
+              "GA",
+              "IA",
+              "ID",
+              "IL",
+              "IN",
+              "KS",
+              "KY",
+              "LA",
+              "MA",
+              "MD",
+              "ME",
+              "MI",
+              "MN",
+              "MO",
+              "MS",
+              "MT",
+              "NC",
+              "ND",
+              "NE",
+              "NH",
+              "NJ",
+              "NM",
+              "NV",
+              "NY",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VA",
+              "VT",
+              "WA",
+              "WI",
+              "WV",
+              "WY"
+            ],
+            "Timezone": [
+              "US/Central",
+              "US/Eastern",
+              "US/Mountain",
+              "US/Pacific"
+            ],
+            "Wind_Direction": [
+              "CALM",
+              "Calm",
+              "E",
+              "ENE",
+              "ESE",
+              "East",
+              "N",
+              "NE",
+              "NNE",
+              "NNW",
+              "NW",
+              "North",
+              "S",
+              "SE",
+              "SSE",
+              "SSW",
+              "SW",
+              "South",
+              "VAR",
+              "Variable",
+              "W",
+              "WNW",
+              "WSW",
+              "West"
+            ],
+            "Weather_Condition": [
+              "Blowing Dust / Windy",
+              "Blowing Snow",
+              "Blowing Snow / Windy",
+              "Clear",
+              "Cloudy",
+              "Cloudy / Windy",
+              "Drizzle",
+              "Fair",
+              "Fair / Windy",
+              "Fog",
+              "Fog / Windy",
+              "Funnel Cloud",
+              "Haze",
+              "Haze / Windy",
+              "Heavy Drizzle",
+              "Heavy Rain",
+              "Heavy Rain / Windy",
+              "Heavy Snow",
+              "Heavy Snow / Windy",
+              "Heavy T-Storm",
+              "Heavy T-Storm / Windy",
+              "Heavy Thunderstorms and Rain",
+              "Light Drizzle",
+              "Light Drizzle / Windy",
+              "Light Freezing Drizzle",
+              "Light Freezing Fog",
+              "Light Freezing Rain",
+              "Light Ice Pellets",
+              "Light Rain",
+              "Light Rain / Windy",
+              "Light Rain Shower",
+              "Light Rain Shower / Windy",
+              "Light Rain Showers",
+              "Light Rain with Thunder",
+              "Light Sleet",
+              "Light Snow",
+              "Light Snow / Windy",
+              "Light Snow with Thunder",
+              "Light Thunderstorms and Rain",
+              "Light Thunderstorms and Snow",
+              "Mist",
+              "Mostly Cloudy",
+              "Mostly Cloudy / Windy",
+              "N/A Precipitation",
+              "Overcast",
+              "Partly Cloudy",
+              "Partly Cloudy / Windy",
+              "Patches of Fog",
+              "Rain",
+              "Rain / Windy",
+              "Rain Showers",
+              "Sand / Dust Whirlwinds / Windy",
+              "Scattered Clouds",
+              "Shallow Fog",
+              "Showers in the Vicinity",
+              "Smoke",
+              "Snow",
+              "Snow / Windy",
+              "Squalls",
+              "T-Storm",
+              "T-Storm / Windy",
+              "Thunder",
+              "Thunder / Windy",
+              "Thunder in the Vicinity",
+              "Thunderstorm",
+              "Thunderstorms and Rain",
+              "Volcanic Ash",
+              "Widespread Dust",
+              "Wintry Mix",
+              "Wintry Mix / Windy"
+            ],
+            "Amenity": [
+              false,
+              true
+            ],
+            "Bump": [
+              false,
+              true
+            ],
+            "Crossing": [
+              false,
+              true
+            ],
+            "Give_Way": [
+              false,
+              true
+            ],
+            "Junction": [
+              false,
+              true
+            ],
+            "No_Exit": [
+              false,
+              true
+            ],
+            "Railway": [
+              false,
+              true
+            ],
+            "Roundabout": [
+              false,
+              true
+            ],
+            "Station": [
+              false,
+              true
+            ],
+            "Stop": [
+              false,
+              true
+            ],
+            "Traffic_Calming": [
+              false,
+              true
+            ],
+            "Traffic_Signal": [
+              false,
+              true
+            ],
+            "Sunrise_Sunset": [
+              "Day",
+              "Night"
+            ],
+            "Civil_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Nautical_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Astronomical_Twilight": [
+              "Day",
+              "Night"
+            ]
+          },
+          "fit_observed_std": {
+            "Start_Lat": 4.897437120991358,
+            "Start_Lng": 17.35938522108239,
+            "Temperature(F)": 18.73534328237129,
+            "Wind_Chill(F)": 23.787157685486207,
+            "Humidity(%)": 22.7226569385956,
+            "Pressure(in)": 0.8046063184207939,
+            "Visibility(mi)": 2.860117705289272,
+            "Wind_Speed(mph)": 5.899509559960214,
+            "Precipitation(in)": 0.19370102484912008
+          },
+          "iterations": 0,
+          "convergence_status": "NOT_APPLICABLE_MEDIAN_MODE",
+          "warnings": [],
+          "pressure_imputed_lower_bound": 1e-06,
+          "observed_policy": "Preserve exactly; including suspicious 703.1 mph",
+          "numeric_configuration": {
+            "strategy": "median"
+          },
+          "imputation_semantics": "Numerical median and deterministic categorical/Boolean mode"
+        },
+        "trusted_local_artifact_only": true,
+        "temporal_cv": "Must refit on each fold-train; never reuse full-TRAIN object across folds"
+      }
+    },
+    "MVI-A1": {
+      "internal_fit": {
+        "path": "data/interim/imputation_evaluation/fitted/MVI-A1_internal_fit.joblib",
+        "sha256": "6bbf8b8946bc22f799012188d36e1428b127b3aefe0e19ab084c08e8a5dc761b",
+        "fit_scope": "INTERNAL_FIT",
+        "fit_membership": {
+          "path": "data/interim/imputation_evaluation/memberships/MVI-A1_reconstruction_fit.parquet",
+          "rows": 120000,
+          "columns": 1,
+          "bytes": 283155,
+          "sha256": "03b53b9b5c9fb33e88d7700cc7ab3231616b649f5f73c866f769bbc4fad739af",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "source_manifest_sha256": "b5d056574df539ac62b279f11719e3ce6204dbeccc4edba097cb1afad5c9fb14",
+        "library_versions": {
+          "python": "3.11.0",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "sklearn": "1.9.1",
+          "joblib": "1.6.0"
+        },
+        "parameters": {
+          "method_id": "MVI-A1",
+          "fit_rows": 120000,
+          "feature_columns": [
+            "Start_Lat",
+            "Start_Lng",
+            "State",
+            "Timezone",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Direction",
+            "Wind_Speed(mph)",
+            "Precipitation(in)",
+            "Weather_Condition",
+            "Amenity",
+            "Bump",
+            "Crossing",
+            "Give_Way",
+            "Junction",
+            "No_Exit",
+            "Railway",
+            "Roundabout",
+            "Station",
+            "Stop",
+            "Traffic_Calming",
+            "Traffic_Signal",
+            "Sunrise_Sunset",
+            "Civil_Twilight",
+            "Nautical_Twilight",
+            "Astronomical_Twilight"
+          ],
+          "primary_numeric_predictors": [
+            "Start_Lat",
+            "Start_Lng",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Speed(mph)",
+            "Precipitation(in)"
+          ],
+          "numeric_medians": {
+            "Start_Lat": 35.861389,
+            "Start_Lng": -88.21257,
+            "Temperature(F)": 65.7,
+            "Wind_Chill(F)": 43.9,
+            "Humidity(%)": 68.0,
+            "Pressure(in)": 29.994999999999997,
+            "Visibility(mi)": 10.0,
+            "Wind_Speed(mph)": 8.0,
+            "Precipitation(in)": 0.0
+          },
+          "categorical_modes": {
+            "State": "CA",
+            "Timezone": "US/Eastern",
+            "Wind_Direction": "Calm",
+            "Weather_Condition": "Clear",
+            "Amenity": false,
+            "Bump": false,
+            "Crossing": false,
+            "Give_Way": false,
+            "Junction": false,
+            "No_Exit": false,
+            "Railway": false,
+            "Roundabout": false,
+            "Station": false,
+            "Stop": false,
+            "Traffic_Calming": false,
+            "Traffic_Signal": false,
+            "Sunrise_Sunset": "Day",
+            "Civil_Twilight": "Day",
+            "Nautical_Twilight": "Day",
+            "Astronomical_Twilight": "Day"
+          },
+          "categorical_fit_domains": {
+            "State": [
+              "AL",
+              "AR",
+              "AZ",
+              "CA",
+              "CO",
+              "CT",
+              "DC",
+              "DE",
+              "FL",
+              "GA",
+              "IA",
+              "ID",
+              "IL",
+              "IN",
+              "KS",
+              "KY",
+              "LA",
+              "MA",
+              "MD",
+              "ME",
+              "MI",
+              "MN",
+              "MO",
+              "MS",
+              "MT",
+              "NC",
+              "ND",
+              "NE",
+              "NH",
+              "NJ",
+              "NM",
+              "NV",
+              "NY",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VA",
+              "VT",
+              "WA",
+              "WI",
+              "WV",
+              "WY"
+            ],
+            "Timezone": [
+              "US/Central",
+              "US/Eastern",
+              "US/Mountain",
+              "US/Pacific"
+            ],
+            "Wind_Direction": [
+              "CALM",
+              "Calm",
+              "E",
+              "ENE",
+              "ESE",
+              "East",
+              "N",
+              "NE",
+              "NNE",
+              "NNW",
+              "NW",
+              "North",
+              "S",
+              "SE",
+              "SSE",
+              "SSW",
+              "SW",
+              "South",
+              "VAR",
+              "Variable",
+              "W",
+              "WNW",
+              "WSW",
+              "West"
+            ],
+            "Weather_Condition": [
+              "Blowing Dust / Windy",
+              "Blowing Snow",
+              "Clear",
+              "Cloudy",
+              "Cloudy / Windy",
+              "Drizzle",
+              "Fair",
+              "Fair / Windy",
+              "Fog",
+              "Funnel Cloud",
+              "Haze",
+              "Haze / Windy",
+              "Heavy Drizzle",
+              "Heavy Rain",
+              "Heavy Rain / Windy",
+              "Heavy Snow",
+              "Heavy T-Storm",
+              "Heavy T-Storm / Windy",
+              "Heavy Thunderstorms and Rain",
+              "Light Drizzle",
+              "Light Freezing Drizzle",
+              "Light Freezing Fog",
+              "Light Freezing Rain",
+              "Light Ice Pellets",
+              "Light Rain",
+              "Light Rain / Windy",
+              "Light Rain Showers",
+              "Light Rain with Thunder",
+              "Light Snow",
+              "Light Snow / Windy",
+              "Light Snow with Thunder",
+              "Light Thunderstorms and Rain",
+              "Light Thunderstorms and Snow",
+              "Mist",
+              "Mostly Cloudy",
+              "Mostly Cloudy / Windy",
+              "Overcast",
+              "Partly Cloudy",
+              "Partly Cloudy / Windy",
+              "Patches of Fog",
+              "Rain",
+              "Rain / Windy",
+              "Rain Showers",
+              "Sand / Dust Whirlwinds / Windy",
+              "Scattered Clouds",
+              "Shallow Fog",
+              "Showers in the Vicinity",
+              "Smoke",
+              "Snow",
+              "Squalls",
+              "T-Storm",
+              "T-Storm / Windy",
+              "Thunder",
+              "Thunder / Windy",
+              "Thunder in the Vicinity",
+              "Thunderstorm",
+              "Thunderstorms and Rain",
+              "Volcanic Ash",
+              "Widespread Dust",
+              "Wintry Mix"
+            ],
+            "Amenity": [
+              false,
+              true
+            ],
+            "Bump": [
+              false,
+              true
+            ],
+            "Crossing": [
+              false,
+              true
+            ],
+            "Give_Way": [
+              false,
+              true
+            ],
+            "Junction": [
+              false,
+              true
+            ],
+            "No_Exit": [
+              false,
+              true
+            ],
+            "Railway": [
+              false,
+              true
+            ],
+            "Roundabout": [
+              false,
+              true
+            ],
+            "Station": [
+              false,
+              true
+            ],
+            "Stop": [
+              false,
+              true
+            ],
+            "Traffic_Calming": [
+              false,
+              true
+            ],
+            "Traffic_Signal": [
+              false,
+              true
+            ],
+            "Sunrise_Sunset": [
+              "Day",
+              "Night"
+            ],
+            "Civil_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Nautical_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Astronomical_Twilight": [
+              "Day",
+              "Night"
+            ]
+          },
+          "fit_observed_std": {
+            "Start_Lat": 4.950468601759878,
+            "Start_Lng": 17.104640281377147,
+            "Temperature(F)": 18.850187033181683,
+            "Wind_Chill(F)": 26.921335626693807,
+            "Humidity(%)": 22.504336351836233,
+            "Pressure(in)": 0.6301825524818888,
+            "Visibility(mi)": 2.867460599940594,
+            "Wind_Speed(mph)": 5.613921931414713,
+            "Precipitation(in)": 0.2509642626512255
+          },
+          "iterations": 5,
+          "convergence_status": "CONVERGED_NO_WARNING",
+          "warnings": [],
+          "pressure_imputed_lower_bound": 1e-06,
+          "observed_policy": "Preserve exactly; including suspicious 703.1 mph",
+          "numeric_configuration": {
+            "add_indicator": "False",
+            "estimator": "BayesianRidge()",
+            "fill_value": "None",
+            "imputation_order": "'ascending'",
+            "initial_strategy": "'median'",
+            "keep_empty_features": "True",
+            "max_iter": "10",
+            "max_value": "array([ 90., 180.,  inf,  inf, 100.,  inf,  inf,  inf,  inf])",
+            "min_value": "array([-9.0e+01, -1.8e+02,     -inf,     -inf,  0.0e+00,  1.0e-06,\n        0.0e+00,  0.0e+00,  0.0e+00])",
+            "missing_values": "nan",
+            "n_nearest_features": "None",
+            "random_state": "42",
+            "sample_posterior": "False",
+            "skip_complete": "False",
+            "tol": "0.001",
+            "verbose": "0"
+          },
+          "imputation_semantics": "MICE-style deterministic single imputation, not pooled multiple imputation"
+        },
+        "trusted_local_artifact_only": true,
+        "temporal_cv": "Must refit on each fold-train; never reuse full-TRAIN object across folds"
+      },
+      "academic_train": {
+        "path": "data/interim/imputation_evaluation/fitted/MVI-A1_academic_train.joblib",
+        "sha256": "d33e08bc036bd3512b7b75b26e01d96d84c1c799778f5ffee60258b8847f4821",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_membership": {
+          "path": "data/interim/imputation_evaluation/memberships/MVI-A1_academic_fit.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "source_manifest_sha256": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+        "library_versions": {
+          "python": "3.11.0",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "sklearn": "1.9.1",
+          "joblib": "1.6.0"
+        },
+        "parameters": {
+          "method_id": "MVI-A1",
+          "fit_rows": 150000,
+          "feature_columns": [
+            "Start_Lat",
+            "Start_Lng",
+            "State",
+            "Timezone",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Direction",
+            "Wind_Speed(mph)",
+            "Precipitation(in)",
+            "Weather_Condition",
+            "Amenity",
+            "Bump",
+            "Crossing",
+            "Give_Way",
+            "Junction",
+            "No_Exit",
+            "Railway",
+            "Roundabout",
+            "Station",
+            "Stop",
+            "Traffic_Calming",
+            "Traffic_Signal",
+            "Sunrise_Sunset",
+            "Civil_Twilight",
+            "Nautical_Twilight",
+            "Astronomical_Twilight"
+          ],
+          "primary_numeric_predictors": [
+            "Start_Lat",
+            "Start_Lng",
+            "Temperature(F)",
+            "Wind_Chill(F)",
+            "Humidity(%)",
+            "Pressure(in)",
+            "Visibility(mi)",
+            "Wind_Speed(mph)",
+            "Precipitation(in)"
+          ],
+          "numeric_medians": {
+            "Start_Lat": 35.870861,
+            "Start_Lng": -91.024429,
+            "Temperature(F)": 63.0,
+            "Wind_Chill(F)": 54.0,
+            "Humidity(%)": 68.0,
+            "Pressure(in)": 29.96,
+            "Visibility(mi)": 10.0,
+            "Wind_Speed(mph)": 7.0,
+            "Precipitation(in)": 0.0
+          },
+          "categorical_modes": {
+            "State": "CA",
+            "Timezone": "US/Eastern",
+            "Wind_Direction": "Calm",
+            "Weather_Condition": "Clear",
+            "Amenity": false,
+            "Bump": false,
+            "Crossing": false,
+            "Give_Way": false,
+            "Junction": false,
+            "No_Exit": false,
+            "Railway": false,
+            "Roundabout": false,
+            "Station": false,
+            "Stop": false,
+            "Traffic_Calming": false,
+            "Traffic_Signal": false,
+            "Sunrise_Sunset": "Day",
+            "Civil_Twilight": "Day",
+            "Nautical_Twilight": "Day",
+            "Astronomical_Twilight": "Day"
+          },
+          "categorical_fit_domains": {
+            "State": [
+              "AL",
+              "AR",
+              "AZ",
+              "CA",
+              "CO",
+              "CT",
+              "DC",
+              "DE",
+              "FL",
+              "GA",
+              "IA",
+              "ID",
+              "IL",
+              "IN",
+              "KS",
+              "KY",
+              "LA",
+              "MA",
+              "MD",
+              "ME",
+              "MI",
+              "MN",
+              "MO",
+              "MS",
+              "MT",
+              "NC",
+              "ND",
+              "NE",
+              "NH",
+              "NJ",
+              "NM",
+              "NV",
+              "NY",
+              "OH",
+              "OK",
+              "OR",
+              "PA",
+              "RI",
+              "SC",
+              "SD",
+              "TN",
+              "TX",
+              "UT",
+              "VA",
+              "VT",
+              "WA",
+              "WI",
+              "WV",
+              "WY"
+            ],
+            "Timezone": [
+              "US/Central",
+              "US/Eastern",
+              "US/Mountain",
+              "US/Pacific"
+            ],
+            "Wind_Direction": [
+              "CALM",
+              "Calm",
+              "E",
+              "ENE",
+              "ESE",
+              "East",
+              "N",
+              "NE",
+              "NNE",
+              "NNW",
+              "NW",
+              "North",
+              "S",
+              "SE",
+              "SSE",
+              "SSW",
+              "SW",
+              "South",
+              "VAR",
+              "Variable",
+              "W",
+              "WNW",
+              "WSW",
+              "West"
+            ],
+            "Weather_Condition": [
+              "Blowing Dust / Windy",
+              "Blowing Snow",
+              "Blowing Snow / Windy",
+              "Clear",
+              "Cloudy",
+              "Cloudy / Windy",
+              "Drizzle",
+              "Fair",
+              "Fair / Windy",
+              "Fog",
+              "Fog / Windy",
+              "Funnel Cloud",
+              "Haze",
+              "Haze / Windy",
+              "Heavy Drizzle",
+              "Heavy Rain",
+              "Heavy Rain / Windy",
+              "Heavy Snow",
+              "Heavy Snow / Windy",
+              "Heavy T-Storm",
+              "Heavy T-Storm / Windy",
+              "Heavy Thunderstorms and Rain",
+              "Light Drizzle",
+              "Light Drizzle / Windy",
+              "Light Freezing Drizzle",
+              "Light Freezing Fog",
+              "Light Freezing Rain",
+              "Light Ice Pellets",
+              "Light Rain",
+              "Light Rain / Windy",
+              "Light Rain Shower",
+              "Light Rain Shower / Windy",
+              "Light Rain Showers",
+              "Light Rain with Thunder",
+              "Light Sleet",
+              "Light Snow",
+              "Light Snow / Windy",
+              "Light Snow with Thunder",
+              "Light Thunderstorms and Rain",
+              "Light Thunderstorms and Snow",
+              "Mist",
+              "Mostly Cloudy",
+              "Mostly Cloudy / Windy",
+              "N/A Precipitation",
+              "Overcast",
+              "Partly Cloudy",
+              "Partly Cloudy / Windy",
+              "Patches of Fog",
+              "Rain",
+              "Rain / Windy",
+              "Rain Showers",
+              "Sand / Dust Whirlwinds / Windy",
+              "Scattered Clouds",
+              "Shallow Fog",
+              "Showers in the Vicinity",
+              "Smoke",
+              "Snow",
+              "Snow / Windy",
+              "Squalls",
+              "T-Storm",
+              "T-Storm / Windy",
+              "Thunder",
+              "Thunder / Windy",
+              "Thunder in the Vicinity",
+              "Thunderstorm",
+              "Thunderstorms and Rain",
+              "Volcanic Ash",
+              "Widespread Dust",
+              "Wintry Mix",
+              "Wintry Mix / Windy"
+            ],
+            "Amenity": [
+              false,
+              true
+            ],
+            "Bump": [
+              false,
+              true
+            ],
+            "Crossing": [
+              false,
+              true
+            ],
+            "Give_Way": [
+              false,
+              true
+            ],
+            "Junction": [
+              false,
+              true
+            ],
+            "No_Exit": [
+              false,
+              true
+            ],
+            "Railway": [
+              false,
+              true
+            ],
+            "Roundabout": [
+              false,
+              true
+            ],
+            "Station": [
+              false,
+              true
+            ],
+            "Stop": [
+              false,
+              true
+            ],
+            "Traffic_Calming": [
+              false,
+              true
+            ],
+            "Traffic_Signal": [
+              false,
+              true
+            ],
+            "Sunrise_Sunset": [
+              "Day",
+              "Night"
+            ],
+            "Civil_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Nautical_Twilight": [
+              "Day",
+              "Night"
+            ],
+            "Astronomical_Twilight": [
+              "Day",
+              "Night"
+            ]
+          },
+          "fit_observed_std": {
+            "Start_Lat": 4.897437120991358,
+            "Start_Lng": 17.35938522108239,
+            "Temperature(F)": 18.73534328237129,
+            "Wind_Chill(F)": 23.787157685486207,
+            "Humidity(%)": 22.7226569385956,
+            "Pressure(in)": 0.8046063184207939,
+            "Visibility(mi)": 2.860117705289272,
+            "Wind_Speed(mph)": 5.899509559960214,
+            "Precipitation(in)": 0.19370102484912008
+          },
+          "iterations": 10,
+          "convergence_status": "NOT_CONVERGED_MAX_ITER",
+          "warnings": [
+            {
+              "category": "ConvergenceWarning",
+              "message": "[IterativeImputer] Early stopping criterion not reached."
+            }
+          ],
+          "pressure_imputed_lower_bound": 1e-06,
+          "observed_policy": "Preserve exactly; including suspicious 703.1 mph",
+          "numeric_configuration": {
+            "add_indicator": "False",
+            "estimator": "BayesianRidge()",
+            "fill_value": "None",
+            "imputation_order": "'ascending'",
+            "initial_strategy": "'median'",
+            "keep_empty_features": "True",
+            "max_iter": "10",
+            "max_value": "array([ 90., 180.,  inf,  inf, 100.,  inf,  inf,  inf,  inf])",
+            "min_value": "array([-9.0e+01, -1.8e+02,     -inf,     -inf,  0.0e+00,  1.0e-06,\n        0.0e+00,  0.0e+00,  0.0e+00])",
+            "missing_values": "nan",
+            "n_nearest_features": "None",
+            "random_state": "42",
+            "sample_posterior": "False",
+            "skip_complete": "False",
+            "tol": "0.001",
+            "verbose": "0"
+          },
+          "imputation_semantics": "MICE-style deterministic single imputation, not pooled multiple imputation"
+        },
+        "trusted_local_artifact_only": true,
+        "temporal_cv": "Must refit on each fold-train; never reuse full-TRAIN object across folds"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "path": "data/interim/imputation_evaluation/all_predictions_locked.json",
+      "bytes": 1892,
+      "sha256": "f5ce170dd28b55877ab6f8ae44581d7a4083a4a050ae18c8feb27a8291526a67"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/evaluation_complete.json",
+      "bytes": 1433,
+      "sha256": "001a196af923a9255b63e8c7d42d2b8efedb5b44469655c6c5354c2a13e76971"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fixture_results.json",
+      "bytes": 505,
+      "sha256": "21c6ab920407a2879131e73d234c4224df0aa6f9ee4a4969658f4bfc02338b64"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/io_compatibility_change.json",
+      "bytes": 363,
+      "sha256": "ec915a1453f77d430b7141971f750cc8cf00d25e7e76fa24a0ffcb43223d0a24"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/pilot_results.json",
+      "bytes": 8485,
+      "sha256": "fe6d2501110b9ce685972e246a87ec5d9c6edf2d95a82b23bc281d6ada51a320"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/task09_gate_compatibility_tests.json",
+      "bytes": 150,
+      "sha256": "e62f862562a7985afe680954b2f8ff269d0d26c1a8a0b4216201921fd0b1cc73"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/downstream/MVI-A1_validation_probabilities.parquet",
+      "bytes": 1353505,
+      "sha256": "f7aaf621250b1cd4c75965187826fa42c924c9eb623b03d0f0611a0930754d8c"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/downstream/MVI-B0_validation_probabilities.parquet",
+      "bytes": 1291964,
+      "sha256": "a9684a0a6e2834bcefc0a591fff23b9de6311a8f422a666ee0a21ea6ce205165"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_academic_train.joblib",
+      "bytes": 52007,
+      "sha256": "d33e08bc036bd3512b7b75b26e01d96d84c1c799778f5ffee60258b8847f4821"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_academic_train.json",
+      "bytes": 8830,
+      "sha256": "4316275dc73a81a13eb317cd510f12b44676f7444b5b9e7524b3bcf3d0f5ee57"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_encoder_policy.json",
+      "bytes": 9899,
+      "sha256": "65d4da5eeb583067f1437661e9ea70420cd92967ca3190293d5326090122b54f"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_internal_fit.joblib",
+      "bytes": 28843,
+      "sha256": "6bbf8b8946bc22f799012188d36e1428b127b3aefe0e19ab084c08e8a5dc761b"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_internal_fit.json",
+      "bytes": 8393,
+      "sha256": "2170559240433f53bb49e554d56b3dd197e061fcf5a839952b2e7fbffddc8255"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_lightgbm_control.txt",
+      "bytes": 1395626,
+      "sha256": "91f18e427772860b4a1b36fd675617b8aa4b1c8879ae4b1baa18ef5aafd74662"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-A1_temporary_encoder.joblib",
+      "bytes": 1604,
+      "sha256": "fc45c762375ff73c636b33557c36591b70ca394c5e7ec191e6fecfc06a7a21bf"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_academic_train.joblib",
+      "bytes": 1752,
+      "sha256": "300f8e66843f194aed53c07389154e635af660bb5f3f3b5e6e521a9e3b585064"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_academic_train.json",
+      "bytes": 8029,
+      "sha256": "f654f9975b04ff1b0f75c351ffce1e7bf56b8fe113e63ead1cc6fe1fe47593cc"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_encoder_policy.json",
+      "bytes": 9899,
+      "sha256": "65d4da5eeb583067f1437661e9ea70420cd92967ca3190293d5326090122b54f"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_internal_fit.joblib",
+      "bytes": 1695,
+      "sha256": "18653768b2d7c977438d4367b577c625f922fa8c8f06d096ea7be81ea9025c5f"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_internal_fit.json",
+      "bytes": 7741,
+      "sha256": "6fba228103090a940050baa23bb40055aa945c7dcb387931927199ab5427d74d"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_lightgbm_control.txt",
+      "bytes": 1399228,
+      "sha256": "9436875cd463165d7822eab151725e8a1b84018c37a3966097598c06816cc984"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/fitted/MVI-B0_temporary_encoder.joblib",
+      "bytes": 1604,
+      "sha256": "fc45c762375ff73c636b33557c36591b70ca394c5e7ec191e6fecfc06a7a21bf"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/memberships/MVI-A1_academic_fit.parquet",
+      "bytes": 180154,
+      "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/memberships/MVI-A1_reconstruction_fit.parquet",
+      "bytes": 283155,
+      "sha256": "03b53b9b5c9fb33e88d7700cc7ab3231616b649f5f73c866f769bbc4fad739af"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/memberships/MVI-B0_academic_fit.parquet",
+      "bytes": 180154,
+      "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/memberships/MVI-B0_reconstruction_fit.parquet",
+      "bytes": 283155,
+      "sha256": "03b53b9b5c9fb33e88d7700cc7ab3231616b649f5f73c866f769bbc4fad739af"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/memberships/pilot_fit_membership.parquet",
+      "bytes": 52140,
+      "sha256": "ab5410d8c4ff794832319fd437ef438aad8c610c316dc8f5e0aa3c48b1f76684"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/predictions/MVI-A1_R1_MCAR_CELL.parquet",
+      "bytes": 217770,
+      "sha256": "c384448470bb7c0e4312b20d8cef6be009c103eff896c72c8077d623a2c1755b"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/predictions/MVI-A1_R2_MAR_CELL.parquet",
+      "bytes": 217663,
+      "sha256": "018d5507a4bce1ee18ee7a4fa149e2afd7bc52e35734bd7e8100e633639658a1"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/predictions/MVI-A1_R3_WEATHER_BLOCK.parquet",
+      "bytes": 205058,
+      "sha256": "a00f4403061a05a0d79363928806cea0d73d52be85b23cf1a07716ec188f067a"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/predictions/MVI-B0_R1_MCAR_CELL.parquet",
+      "bytes": 24678,
+      "sha256": "8ef7ca5e2f0c42667cc149033fffa89509cbcfbffa059dcfb4a0c3721f1e5fb6"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/predictions/MVI-B0_R2_MAR_CELL.parquet",
+      "bytes": 24769,
+      "sha256": "2ee33570b06d993fc5a9aae8fd546fed9da01b43f3e4b5ef84dd97c3207f19da"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/predictions/MVI-B0_R3_WEATHER_BLOCK.parquet",
+      "bytes": 22332,
+      "sha256": "866d2287cb2e9c190ad84f2c6441c908b67f2513576b02f027c07281274b0962"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/receipts/MVI-A1_R1_MCAR_CELL.json",
+      "bytes": 477,
+      "sha256": "5ceac59d96111eec7016a01028169be123a9ade6f8288e1a53dcb8f0a5c5318a"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/receipts/MVI-A1_R2_MAR_CELL.json",
+      "bytes": 475,
+      "sha256": "99b1edc7b4443b3936812fcbaede394904d174a5e9200cfbb05736e0937acb96"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/receipts/MVI-A1_R3_WEATHER_BLOCK.json",
+      "bytes": 485,
+      "sha256": "f5f3a791e2989b90a605669df12ee843b47edf88c94937da70250ef9a89d5d68"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/receipts/MVI-B0_R1_MCAR_CELL.json",
+      "bytes": 477,
+      "sha256": "af222047fb75448ff432ca85bdcb570797942ba7e62ee19f992329df8f1df318"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/receipts/MVI-B0_R2_MAR_CELL.json",
+      "bytes": 475,
+      "sha256": "e768b32d0066d1c054ba09cf0bbab0d318200542beb091ea353e48faf44d4af6"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/receipts/MVI-B0_R3_WEATHER_BLOCK.json",
+      "bytes": 485,
+      "sha256": "f5e9eb308509a4e631ed96635bf35f6aa49cb3290b6b22887479a92b0658dc81"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/worker_results/MVI-A1_downstream.json",
+      "bytes": 14268,
+      "sha256": "375cb2dccf7dc5336d65a962d5fd98976034cae4e73dbc0c7409a3eb917b9361"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/worker_results/MVI-A1_reconstruction.json",
+      "bytes": 38414,
+      "sha256": "6a97eace300fa18f1e35b364ded5fa9c37986829756aa5e4f2889bffc3e73238"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/worker_results/MVI-B0_downstream.json",
+      "bytes": 14548,
+      "sha256": "b026fd67767e57191709bbbf04a501335612d103f2c968ac2f0dc1b65bdd050a"
+    },
+    {
+      "path": "data/interim/imputation_evaluation/worker_results/MVI-B0_reconstruction.json",
+      "bytes": 36814,
+      "sha256": "387c8f6fb96e9519b0915e36e7d511224d2e5f837a3d85aebb25db897b2a1665"
+    }
+  ],
+  "library_versions": {
+    "sklearn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3"
+  },
+  "normalization": "Internal-FIT observed sample std ddof=1; zero/undefined => NOT_ESTIMABLE",
+  "pressure_imputed_lower_bound": 1e-06,
+  "truth_policy": "All six method-specific prediction sets and receipts locked before gated evaluation. Academic truth never opened.",
+  "test_accessed": false,
+  "temporal_cv_policy": "Refit imputer, encoder and all learned transforms per fold-train; never use saved full-TRAIN fit in CV folds",
+  "trusted_local_artifacts_only": true,
+  "task11_encoding_completed": false,
+  "engineered_35_compliance": "PENDING",
+  "no_hyperparameter_optimization": true,
+  "fixed_classifier_control": "Not final model selection; no class weighting, resampling, threshold tuning or TEST decisions"
+}

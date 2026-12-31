@@ -1,0 +1,9 @@
+﻿method_id,experiment_id,numerical_features,estimable_normalized_features,macro_NMAE,macro_NRMSE,aggregation,scenarios
+MVI-B0,R1_MCAR_CELL,7,7,0.702532376662095,1.05978299160309,Equal feature weights within scenario; no pooling of physical-unit errors,NOT_ESTIMABLE
+MVI-B0,R2_MAR_CELL,7,7,0.7169747874292727,1.0762710142900815,Equal feature weights within scenario; no pooling of physical-unit errors,NOT_ESTIMABLE
+MVI-B0,R3_WEATHER_BLOCK,7,7,0.6962917089182384,1.0513947289300503,Equal feature weights within scenario; no pooling of physical-unit errors,NOT_ESTIMABLE
+MVI-A1,R1_MCAR_CELL,7,7,0.5285088193780183,0.8306403182437819,Equal feature weights within scenario; no pooling of physical-unit errors,NOT_ESTIMABLE
+MVI-A1,R2_MAR_CELL,7,7,0.5414535580454276,0.8498834481666078,Equal feature weights within scenario; no pooling of physical-unit errors,NOT_ESTIMABLE
+MVI-A1,R3_WEATHER_BLOCK,7,7,0.6695166036487867,0.9695231274189883,Equal feature weights within scenario; no pooling of physical-unit errors,NOT_ESTIMABLE
+MVI-B0,OVERALL_EQUAL_SCENARIO_WEIGHT,7,7,0.705266291003202,1.0624829116077408,"First equal feature means, then equal weight for each of R1/R2/R3",3.0
+MVI-A1,OVERALL_EQUAL_SCENARIO_WEIGHT,7,7,0.5798263270240775,0.8833489646097927,"First equal feature means, then equal weight for each of R1/R2/R3",3.0

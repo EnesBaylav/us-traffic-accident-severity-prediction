@@ -1,0 +1,771 @@
+{
+  "task": "TASK-07",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "dataset_version": "WORKING_DATASET_V1",
+  "dataset_lock_verified": true,
+  "train_rows": 150000,
+  "validation_rows": 50000,
+  "base_candidate_features": 29,
+  "train_outliers": {
+    "partition": "TRAIN",
+    "total_statistical_outlier_cells": 32988,
+    "unique_rows_with_outliers": 25497,
+    "rows_with_multiple_outlier_cells": 6507,
+    "removed_outlier_rows": 0
+  },
+  "validation_outliers": {
+    "partition": "VALIDATION",
+    "total_statistical_outlier_cells": 14587,
+    "unique_rows_with_outliers": 11212,
+    "rows_with_multiple_outlier_cells": 2744,
+    "removed_outlier_rows": 0
+  },
+  "iqr_zero_features": [
+    "Visibility(mi)",
+    "Precipitation(in)"
+  ],
+  "highest_outlier_ratio_feature": "Visibility(mi)",
+  "hard_invalid_converted_cells": 0,
+  "suspicious_values_observed_after_guard": 1,
+  "suspicious_wind_audit": [
+    {
+      "raw_row_index": 2638812,
+      "partition": "TRAIN",
+      "feature": "Wind_Speed(mph)",
+      "rule_id": "N08S",
+      "category": "SUSPICIOUS",
+      "original_value": "703.1",
+      "reason": "TASK05 unverified diagnostic reference; retain unless timestamp guard blocks availability",
+      "guarded_value_observed": true,
+      "final_missing_cause": "OBSERVED"
+    }
+  ],
+  "weather_guard": [
+    {
+      "partition": "TRAIN",
+      "rows": 150000,
+      "before_start_records": 74081,
+      "at_start_records": 290,
+      "after_start_records": 73763,
+      "unknown_records": 1866,
+      "weather_cells": 1350000,
+      "already_missing_weather_cells": 211520,
+      "natural_missing_weather_cells": 211520,
+      "invalid_weather_cells": 0,
+      "newly_masked_weather_cells": 566379,
+      "remaining_observed_weather_cells": 572101,
+      "blocked_records": 75629,
+      "already_missing_cells_in_blocked_records": 114282,
+      "timestamp_semantics": "Recorded naive timestamps, pandas format=mixed; no timezone conversion; publication/access time unverified"
+    },
+    {
+      "partition": "VALIDATION",
+      "rows": 50000,
+      "before_start_records": 24277,
+      "at_start_records": 385,
+      "after_start_records": 24411,
+      "unknown_records": 927,
+      "weather_cells": 450000,
+      "already_missing_weather_cells": 12348,
+      "natural_missing_weather_cells": 12348,
+      "invalid_weather_cells": 0,
+      "newly_masked_weather_cells": 217679,
+      "remaining_observed_weather_cells": 219973,
+      "blocked_records": 25338,
+      "already_missing_cells_in_blocked_records": 10363,
+      "timestamp_semantics": "Recorded naive timestamps, pandas format=mixed; no timezone conversion; publication/access time unverified"
+    }
+  ],
+  "missingness": [
+    {
+      "partition": "TRAIN",
+      "stage": "RAW_29_NATURAL",
+      "rows": 150000,
+      "features": 29,
+      "missing_cells": 211695,
+      "total_cells": 4350000,
+      "missing_percentage": 4.866551724137931,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "TRAIN",
+      "stage": "AFTER_VALIDITY",
+      "rows": 150000,
+      "features": 29,
+      "missing_cells": 211695,
+      "total_cells": 4350000,
+      "missing_percentage": 4.866551724137931,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "TRAIN",
+      "stage": "AFTER_TIMESTAMP_GUARD",
+      "rows": 150000,
+      "features": 29,
+      "missing_cells": 778074,
+      "total_cells": 4350000,
+      "missing_percentage": 17.886758620689655,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "VALIDATION",
+      "stage": "RAW_29_NATURAL",
+      "rows": 50000,
+      "features": 29,
+      "missing_cells": 12918,
+      "total_cells": 1450000,
+      "missing_percentage": 0.890896551724138,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "VALIDATION",
+      "stage": "AFTER_VALIDITY",
+      "rows": 50000,
+      "features": 29,
+      "missing_cells": 12918,
+      "total_cells": 1450000,
+      "missing_percentage": 0.890896551724138,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "VALIDATION",
+      "stage": "AFTER_TIMESTAMP_GUARD",
+      "rows": 50000,
+      "features": 29,
+      "missing_cells": 230597,
+      "total_cells": 1450000,
+      "missing_percentage": 15.903241379310344,
+      "engineered_35_missingness": "PENDING"
+    }
+  ],
+  "validation": [
+    {
+      "check": "WORKING_DATASET_V1 remains LOCKED; existing TASK06 checksum verifier passes",
+      "status": "PASS"
+    },
+    {
+      "check": "Actual IQR, strict boundary equality, zero-IQR, timestamp and provenance fixtures pass",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN row count and membership preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN approved 29 features only, audit index separate",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN target labels unchanged in separate metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN original working frame not mutated",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN missing causes exclusively reconcile to missing cells",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN natural missing cells retain original provenance",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN no future or unknown weather survives",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN weather cells reconcile without double counting",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION row count and membership preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION approved 29 features only, audit index separate",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION target labels unchanged in separate metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION original working frame not mutated",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION missing causes exclusively reconcile to missing cells",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION natural missing cells retain original provenance",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION no future or unknown weather survives",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION weather cells reconcile without double counting",
+      "status": "PASS"
+    },
+    {
+      "check": "Prepared numeric invalid conversions match zero selected TASK06 invalid cells",
+      "status": "PASS"
+    },
+    {
+      "check": "Test content reader explicitly denied; only TRAIN/VALIDATION content loaded",
+      "status": "PASS"
+    },
+    {
+      "check": "Validation uses identical frozen TRAIN fences and never refits",
+      "status": "PASS"
+    },
+    {
+      "check": "All thresholds fitted only on guarded TRAIN; nine numerical features",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN IQR cell/row counts reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN missing cells never flagged as IQR outliers",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION IQR cell/row counts reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION missing cells never flagged as IQR outliers",
+      "status": "PASS"
+    },
+    {
+      "check": "Every zero-IQR feature explicitly identified and kept",
+      "status": "PASS"
+    },
+    {
+      "check": "Provenance manifest has one exclusive cause per partition/row/feature",
+      "status": "PASS"
+    },
+    {
+      "check": "Total provenance entries equal total guarded missing cells",
+      "status": "PASS"
+    },
+    {
+      "check": "All prepared Parquet files round-trip successfully without lost cells",
+      "status": "PASS"
+    },
+    {
+      "check": "All saved checksums match prepared artifact manifests",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN original sealed Parquet bytes unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION original sealed Parquet bytes unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST original sealed Parquet bytes unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "SAMPLING_MANIFEST original sealed Parquet bytes unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "Earlier task artifacts and existing policy configs preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "All nine requested summary tables and seven scoped figures exist",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 37,
+  "failed_checks": 0,
+  "files": {
+    "TRAIN": {
+      "path": "data/interim/prepared/train_guarded.parquet",
+      "rows": 150000,
+      "columns": 30,
+      "bytes": 2398805,
+      "sha256": "e10a40a79d280a24b7dc3f1819948f8e116a103bb0d281eaf3ab508f9375a6cc",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Start_Lat",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Start_Lng",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Timezone",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Temperature(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Chill(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Humidity(%)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Pressure(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Visibility(mi)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Direction",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Wind_Speed(mph)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Precipitation(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Amenity",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Bump",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Crossing",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Give_Way",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Junction",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "No_Exit",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Railway",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Roundabout",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Station",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Stop",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Calming",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Signal",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Sunrise_Sunset",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Civil_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Nautical_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Astronomical_Twilight",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+    },
+    "TRAIN_METADATA": {
+      "path": "data/interim/prepared/train_metadata.parquet",
+      "rows": 150000,
+      "columns": 6,
+      "bytes": 1447339,
+      "sha256": "65da7bc727ec3c8a1aae29e2b9b2f53f35e8b9fdc486e70ed069a600d798cdec",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Severity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Start_Time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Timestamp",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Availability_Group",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "e84e54427e1e6071fe35c1312aafc6662d3b754cb7fcc9ce1f8cf87d77141b3e"
+    },
+    "VALIDATION": {
+      "path": "data/interim/prepared/validation_guarded.parquet",
+      "rows": 50000,
+      "columns": 30,
+      "bytes": 960237,
+      "sha256": "1ddd0836eb1cf482e5a4168942a865a612cba87e46fa50d096c6c813a1b94c81",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Start_Lat",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Start_Lng",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Timezone",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Temperature(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Chill(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Humidity(%)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Pressure(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Visibility(mi)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Direction",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Wind_Speed(mph)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Precipitation(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Amenity",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Bump",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Crossing",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Give_Way",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Junction",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "No_Exit",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Railway",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Roundabout",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Station",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Stop",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Calming",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Signal",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Sunrise_Sunset",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Civil_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Nautical_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Astronomical_Twilight",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+    },
+    "VALIDATION_METADATA": {
+      "path": "data/interim/prepared/validation_metadata.parquet",
+      "rows": 50000,
+      "columns": 6,
+      "bytes": 546900,
+      "sha256": "4f0e76732b8a8888beb95b128fcd23a77215094ed01967be000eb9f31f1e7c43",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Severity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Start_Time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Timestamp",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Availability_Group",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "e84e54427e1e6071fe35c1312aafc6662d3b754cb7fcc9ce1f8cf87d77141b3e"
+    },
+    "PROVENANCE": {
+      "path": "data/interim/prepared/missingness_provenance.parquet",
+      "rows": 1008671,
+      "columns": 4,
+      "bytes": 1323980,
+      "sha256": "535af4819d7fbc551e492e7f917789f5197de28bd69ac284829bd5e333af9cf8",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cause",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "2e434139481259d9375b79772ff744d9d5cf54b8ff622db03948a878301d7091"
+    },
+    "VALIDITY_FLAGS": {
+      "path": "data/interim/prepared/validity_audit_flags.parquet",
+      "rows": 1,
+      "columns": 9,
+      "bytes": 1739,
+      "sha256": "d85489e623808fe365d27e669eae2850dadbe66ca2780a9c23c3769a78d3bf89",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "rule_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "original_value",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reason",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "guarded_value_observed",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "final_missing_cause",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "5055afbe61d9530567fa9fab5b7d68b5253ab6b0ce44d69fca09f9dccaadcd5e"
+    },
+    "IQR_FLAGS": {
+      "path": "data/interim/prepared/statistical_outlier_flags.parquet",
+      "rows": 47575,
+      "columns": 7,
+      "bytes": 81785,
+      "sha256": "b34af2b007da1c814543048227b0ddfdc3f4fe017cfa37e42a2b4ed796b7cab3",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_extreme_candidate",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "valid_extreme_definition",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "f22c37c8ec6bbf6273b9e27074b95707c6c0232efb5001bb292593e1021d1573"
+    }
+  },
+  "generated_tables": [
+    "train_raw_numerical_distribution",
+    "train_guarded_numerical_distribution",
+    "train_iqr_summary",
+    "validation_iqr_summary",
+    "iqr_zero_analysis",
+    "outlier_decision_summary",
+    "weather_guard_summary",
+    "guarded_missingness_summary",
+    "presentation_iqr_summary"
+  ],
+  "generated_figures": [
+    "numerical_feature_distribution_grid.png",
+    "numerical_feature_boxplot_grid.png",
+    "guarded_feature_boxplot_grid.png",
+    "feature_wise_iqr_outlier_percentages.png",
+    "zero_inflated_feature_distributions.png",
+    "weather_availability_by_development_partition.png",
+    "missingness_before_after_timestamp_guard.png"
+  ],
+  "resources": {
+    "execution_seconds": 48.947,
+    "peak_process_ram_bytes": 1229594624,
+    "peak_process_ram_mib": 1172.63,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "full_raw_dataset_accessed": false,
+  "test_content_analyzed": false,
+  "test_dataset_modified": false,
+  "academic_missingness_status": "Guarded-input missingness only; natural/systematic injection compliance NOT_AUTOMATICALLY_ESTABLISHED",
+  "limitations": [
+    "Recorded weather timestamp is not a verified publication/access time.",
+    "IQR flags statistical rarity, not physical invalidity; zero-IQR fences can flag many valid values.",
+    "No full-population or test analysis; fences describe TRAIN only.",
+    "29-feature guarded missingness does not establish academic natural/injection compliance; engineered 35-feature view PENDING.",
+    "Prepared development features are not imputed or encoded/scaled; temporal features and model fitting remain future tasks."
+  ]
+}

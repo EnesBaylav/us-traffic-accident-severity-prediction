@@ -1,0 +1,180 @@
+
+REAL FIRST 10 RECORDS (all columns)
+  ID  Source Severity          Start_Time            End_Time          Start_Lat          Start_Lng End_Lat End_Lng Distance(mi)                                                                                        Description                    Street         City     County State    Zipcode Country   Timezone Airport_Code   Weather_Timestamp Temperature(F) Wind_Chill(F) Humidity(%) Pressure(in) Visibility(mi) Wind_Direction Wind_Speed(mph) Precipitation(in) Weather_Condition Amenity  Bump Crossing Give_Way Junction No_Exit Railway Roundabout Station  Stop Traffic_Calming Traffic_Signal Turning_Loop Sunrise_Sunset Civil_Twilight Nautical_Twilight Astronomical_Twilight
+ A-1 Source2        3 2016-02-08 05:46:00 2016-02-08 11:00:00          39.865147         -84.058723                         0.01              Right lane blocked due to accident on I-70 Eastbound at Exit 41 OH-235 State Route 4.                    I-70 E       Dayton Montgomery    OH      45424      US US/Eastern         KFFO 2016-02-08 05:58:00           36.9                      91.0        29.68           10.0           Calm                              0.02        Light Rain   False False    False    False    False   False   False      False   False False           False          False        False          Night          Night             Night                 Night
+ A-2 Source2        2 2016-02-08 06:07:59 2016-02-08 06:37:59  39.92805900000001         -82.831184                         0.01                                                 Accident on Brice Rd at Tussing Rd. Expect delays.                  Brice Rd Reynoldsburg   Franklin    OH 43068-3402      US US/Eastern         KCMH 2016-02-08 05:51:00           37.9                     100.0        29.65           10.0           Calm                               0.0        Light Rain   False False    False    False    False   False   False      False   False False           False          False        False          Night          Night             Night                   Day
+ A-3 Source2        2 2016-02-08 06:49:27 2016-02-08 07:19:27          39.063148         -84.032608                         0.01                        Accident on OH-32 State Route 32 Westbound at Dela Palma Rd. Expect delays.            State Route 32 Williamsburg   Clermont    OH      45176      US US/Eastern         KI69 2016-02-08 06:56:00           36.0          33.3       100.0        29.67           10.0             SW             3.5                            Overcast   False False    False    False    False   False   False      False   False False           False           True        False          Night          Night               Day                   Day
+ A-4 Source2        3 2016-02-08 07:23:34 2016-02-08 07:53:34          39.747753 -84.20558199999998                         0.01                                  Accident on I-75 Southbound at Exits 52 52B US-35. Expect delays.                    I-75 S       Dayton Montgomery    OH      45417      US US/Eastern         KDAY 2016-02-08 07:38:00           35.1          31.0        96.0        29.64            9.0             SW             4.6                       Mostly Cloudy   False False    False    False    False   False   False      False   False False           False          False        False          Night            Day               Day                   Day
+ A-5 Source2        2 2016-02-08 07:39:07 2016-02-08 08:09:07          39.627781         -84.188354                         0.01                          Accident on McEwen Rd at OH-725 Miamisburg Centerville Rd. Expect delays. Miamisburg Centerville Rd       Dayton Montgomery    OH      45459      US US/Eastern         KMGY 2016-02-08 07:53:00           36.0          33.3        89.0        29.65            6.0             SW             3.5                       Mostly Cloudy   False False    False    False    False   False   False      False   False False           False           True        False            Day            Day               Day                   Day
+ A-6 Source2        3 2016-02-08 07:44:26 2016-02-08 08:14:26 40.100590000000004 -82.92519399999998                         0.01                  Accident on I-270 Outerbelt Northbound near Exit 29 OH-3 State St. Expect delays.            Westerville Rd  Westerville   Franklin    OH      43081      US US/Eastern         KCMH 2016-02-08 07:51:00           37.9          35.5        97.0        29.63            7.0            SSW             3.5              0.03        Light Rain   False False    False    False    False   False   False      False   False False           False          False        False            Day            Day               Day                   Day
+ A-7 Source2        2 2016-02-08 07:59:35 2016-02-08 08:29:35          39.758274 -84.23050699999997                          0.0                                            Accident on Oakridge Dr at Woodward Ave. Expect delays.            N Woodward Ave       Dayton Montgomery    OH 45417-2476      US US/Eastern         KDAY 2016-02-08 07:56:00           34.0          31.0       100.0        29.66            7.0            WSW             3.5                            Overcast   False False    False    False    False   False   False      False   False False           False          False        False            Day            Day               Day                   Day
+ A-8 Source2        3 2016-02-08 07:59:58 2016-02-08 08:29:58          39.770382         -84.194901                         0.01                                  Accident on I-75 Southbound at Exit 54B Grand Ave. Expect delays.                 N Main St       Dayton Montgomery    OH      45405      US US/Eastern         KDAY 2016-02-08 07:56:00           34.0          31.0       100.0        29.66            7.0            WSW             3.5                            Overcast   False False    False    False    False   False   False      False   False False           False          False        False            Day            Day               Day                   Day
+ A-9 Source2        2 2016-02-08 08:00:40 2016-02-08 08:30:40          39.778061         -84.172005                          0.0                                           Accident on Notre Dame Ave at Warner Ave. Expect delays.            Notre Dame Ave       Dayton Montgomery    OH 45404-1923      US US/Eastern         KFFO 2016-02-08 07:58:00           33.3                      99.0        29.67            5.0             SW             1.2                       Mostly Cloudy   False False    False    False    False   False   False      False   False False           False          False        False            Day            Day               Day                   Day
+A-10 Source2        3 2016-02-08 08:10:04 2016-02-08 08:40:04 40.100590000000004 -82.92519399999998                         0.01 Right hand shoulder blocked due to accident on I-270 Outerbelt Westbound at Exit 29 OH-3 State St.            Westerville Rd  Westerville   Franklin    OH      43081      US US/Eastern         KCMH 2016-02-08 08:28:00           37.4          33.8       100.0        29.62            3.0            SSW             4.6              0.02        Light Rain   False False    False    False    False   False   False      False   False False           False          False        False            Day            Day               Day                   Day
+
+DATASET SHAPE: [7728394, 46]
+
+DATA TYPES (whole-file evidence)
+               column raw_csv_type reader_dtype pandas_compatible_inferred_dtype logical_type  nonmissing_count  numeric_parse_errors  boolean_invalid_tokens  datetime_parse_errors                                           type_evidence
+                   ID   UTF-8 text       object                    object (text)   identifier           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+               Source   UTF-8 text       object                    object (text)  categorical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+             Severity   UTF-8 text       object                            int64    numerical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+           Start_Time   UTF-8 text       object                    object (text)     datetime           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+             End_Time   UTF-8 text       object                    object (text)     datetime           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+            Start_Lat   UTF-8 text       object                          float64    numerical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+            Start_Lng   UTF-8 text       object                          float64    numerical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              End_Lat   UTF-8 text       object                          float64    numerical           4325632                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              End_Lng   UTF-8 text       object                          float64    numerical           4325632                     0                       0                      0 All records scanned, NA tokens excluded from type check
+         Distance(mi)   UTF-8 text       object                          float64    numerical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+          Description   UTF-8 text       object                    object (text)    free_text           7728389                     0                       0                      0 All records scanned, NA tokens excluded from type check
+               Street   UTF-8 text       object                    object (text)  categorical           7717525                     0                       0                      0 All records scanned, NA tokens excluded from type check
+                 City   UTF-8 text       object                    object (text)  categorical           7728141                     0                       0                      0 All records scanned, NA tokens excluded from type check
+               County   UTF-8 text       object                    object (text)  categorical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+                State   UTF-8 text       object                    object (text)  categorical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              Zipcode   UTF-8 text       object                    object (text)  categorical           7726479                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              Country   UTF-8 text       object                    object (text)  categorical           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+             Timezone   UTF-8 text       object                    object (text)  categorical           7720586                     0                       0                      0 All records scanned, NA tokens excluded from type check
+         Airport_Code   UTF-8 text       object                    object (text)  categorical           7705759                     0                       0                      0 All records scanned, NA tokens excluded from type check
+    Weather_Timestamp   UTF-8 text       object                    object (text)     datetime           7608166                     0                       0                      0 All records scanned, NA tokens excluded from type check
+       Temperature(F)   UTF-8 text       object                          float64    numerical           7564541                     0                       0                      0 All records scanned, NA tokens excluded from type check
+        Wind_Chill(F)   UTF-8 text       object                          float64    numerical           5729375                     0                       0                      0 All records scanned, NA tokens excluded from type check
+          Humidity(%)   UTF-8 text       object                          float64    numerical           7554250                     0                       0                      0 All records scanned, NA tokens excluded from type check
+         Pressure(in)   UTF-8 text       object                          float64    numerical           7587715                     0                       0                      0 All records scanned, NA tokens excluded from type check
+       Visibility(mi)   UTF-8 text       object                          float64    numerical           7551296                     0                       0                      0 All records scanned, NA tokens excluded from type check
+       Wind_Direction   UTF-8 text       object                    object (text)  categorical           7553188                     0                       0                      0 All records scanned, NA tokens excluded from type check
+      Wind_Speed(mph)   UTF-8 text       object                          float64    numerical           7157161                     0                       0                      0 All records scanned, NA tokens excluded from type check
+    Precipitation(in)   UTF-8 text       object                          float64    numerical           5524808                     0                       0                      0 All records scanned, NA tokens excluded from type check
+    Weather_Condition   UTF-8 text       object                    object (text)  categorical           7554935                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              Amenity   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+                 Bump   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+             Crossing   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+             Give_Way   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+             Junction   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              No_Exit   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              Railway   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+           Roundabout   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+              Station   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+                 Stop   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+      Traffic_Calming   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+       Traffic_Signal   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+         Turning_Loop   UTF-8 text       object                             bool      boolean           7728394                     0                       0                      0 All records scanned, NA tokens excluded from type check
+       Sunrise_Sunset   UTF-8 text       object                    object (text)  categorical           7705148                     0                       0                      0 All records scanned, NA tokens excluded from type check
+       Civil_Twilight   UTF-8 text       object                    object (text)  categorical           7705148                     0                       0                      0 All records scanned, NA tokens excluded from type check
+    Nautical_Twilight   UTF-8 text       object                    object (text)  categorical           7705148                     0                       0                      0 All records scanned, NA tokens excluded from type check
+Astronomical_Twilight   UTF-8 text       object                    object (text)  categorical           7705148                     0                       0                      0 All records scanned, NA tokens excluded from type check
+
+DESCRIBE (sample; details in describe_output.txt)
+{
+  "scope": "SAMPLE",
+  "rows": 20000,
+  "population_rows": 7728394,
+  "seed": 42,
+  "method": "Uniform random priorities for all rows; keep smallest 20,000 keys",
+  "order": "CSV record order; deterministic given same CSV, seed and package versions",
+  "full_dataset_numeric_min_max": "See variable_values.csv; describe extrema are sample extrema"
+}
+
+>>> sample_numeric.describe()
+           Severity     Start_Lat     Start_Lng       End_Lat       End_Lng  Distance(mi)  Temperature(F)  Wind_Chill(F)   Humidity(%)  Pressure(in)  Visibility(mi)  Wind_Speed(mph)  Precipitation(in)
+count  20000.000000  20000.000000  20000.000000  11224.000000  11224.000000  20000.000000    19572.000000   14772.000000  19545.000000  19619.000000    19524.000000     18504.000000       14252.000000
+mean       2.211650     36.188701    -94.660316     36.256348    -95.737271      0.565504       61.479655      58.021805     64.870862     29.542192        9.091256         7.710365           0.007686
+std        0.491901      5.087019     17.388958      5.279407     18.131674      1.699318       19.014071      22.503830     22.683932      0.996166        2.575115         5.307462           0.095810
+min        1.000000     24.628311   -124.415065     24.603241   -124.415299      0.000000      -26.500000     -40.000000      2.000000     20.010000        0.000000         0.000000           0.000000
+25%        2.000000     33.410865   -117.227762     33.504519   -117.742555      0.000000       49.000000      43.000000     48.000000     29.370000       10.000000         4.600000           0.000000
+50%        2.000000     35.812127    -87.711289     36.166688    -87.945744      0.030000       63.000000      62.000000     67.000000     29.860000       10.000000         7.000000           0.000000
+75%        2.000000     40.079861    -80.358215     40.188538    -80.249932      0.474000       76.000000      75.000000     84.000000     30.030000       10.000000        10.400000           0.000000
+max        4.000000     48.986752    -69.706897     48.883740    -69.703290     53.433000      113.000000     109.000000    100.000000     30.830000       80.000000        47.000000          10.000000
+
+
+SEVERITY DISTRIBUTION
+Severity   count   percent
+       1   67366  0.871669
+       2 6156981 79.667017
+       3 1299337 16.812510
+       4  204710  2.648804
+
+MISSING VALUE SUMMARY (full dataset)
+               column  total_rows  empty_string_count  pandas_na_literal_count  pandas_default_missing_count  pandas_default_missing_percent  whitespace_only_count  ambiguous_sentinel_count ambiguous_sentinel_values_json
+                   ID     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+               Source     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+             Severity     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+           Start_Time     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+             End_Time     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+            Start_Lat     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+            Start_Lng     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+              End_Lat     7728394             3402762                        0                       3402762                       44.029355                      0                         0                             {}
+              End_Lng     7728394             3402762                        0                       3402762                       44.029355                      0                         0                             {}
+         Distance(mi)     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+          Description     7728394                   5                        0                             5                        0.000065                      0                        34                {"Unknown": 34}
+               Street     7728394               10869                        0                         10869                        0.140637                      0                         2                     {"Unk": 2}
+                 City     7728394                 253                        0                           253                        0.003274                      0                         0                             {}
+               County     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+                State     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+              Zipcode     7728394                1915                        0                          1915                        0.024779                      0                         0                             {}
+              Country     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+             Timezone     7728394                7808                        0                          7808                        0.101030                      0                         0                             {}
+         Airport_Code     7728394               22635                        0                         22635                        0.292881                      0                         0                             {}
+    Weather_Timestamp     7728394              120228                        0                        120228                        1.555666                      0                         0                             {}
+       Temperature(F)     7728394              163853                        0                        163853                        2.120143                      0                         0                             {}
+        Wind_Chill(F)     7728394             1999019                        0                       1999019                       25.865904                      0                         0                             {}
+          Humidity(%)     7728394              174144                        0                        174144                        2.253301                      0                         0                             {}
+         Pressure(in)     7728394              140679                        0                        140679                        1.820288                      0                         0                             {}
+       Visibility(mi)     7728394              177098                        0                        177098                        2.291524                      0                         0                             {}
+       Wind_Direction     7728394              175206                        0                        175206                        2.267043                      0                         0                             {}
+      Wind_Speed(mph)     7728394              571233                        0                        571233                        7.391355                      0                         0                             {}
+    Precipitation(in)     7728394             2203586                        0                       2203586                       28.512858                      0                         0                             {}
+    Weather_Condition     7728394              173459                        0                        173459                        2.244438                      0                         0                             {}
+              Amenity     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+                 Bump     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+             Crossing     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+             Give_Way     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+             Junction     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+              No_Exit     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+              Railway     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+           Roundabout     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+              Station     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+                 Stop     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+      Traffic_Calming     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+       Traffic_Signal     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+         Turning_Loop     7728394                   0                        0                             0                        0.000000                      0                         0                             {}
+       Sunrise_Sunset     7728394               23246                        0                         23246                        0.300787                      0                         0                             {}
+       Civil_Twilight     7728394               23246                        0                         23246                        0.300787                      0                         0                             {}
+    Nautical_Twilight     7728394               23246                        0                         23246                        0.300787                      0                         0                             {}
+Astronomical_Twilight     7728394               23246                        0                         23246                        0.300787                      0                         0                             {}
+
+============================================================
+TASK-01 — RAW DATASET VALIDATION
+============================================================
+Dataset file: C:\Users\Enes\Desktop\archive\US_Accidents_March23.csv
+Dataset size: 3058183727 bytes / 2.848156 GiB
+SHA-256: e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204
+Total rows: 7728394
+Total columns: 46
+Candidate features: 29 (provisional)
+Categorical / preprocessing-required feature ratio: 68.965517%
+Raw missing percentage: 3.611892%
+Candidate missing percentage: 2.623139%
+Target: Severity
+Target classes: ['1', '2', '3', '4']
+Class distribution: [{'Severity': '1', 'count': 67366, 'percent': 0.8716688098458748}, {'Severity': '2', 'count': 6156981, 'percent': 79.6670174941909}, {'Severity': '3', 'count': 1299337, 'percent': 16.81250981769304}, {'Severity': '4', 'count': 204710, 'percent': 2.6488038782701815}]
+First observed date: 2016-01-14T20:18:33
+Last observed date: 2023-03-31T23:30:00
+
+ACADEMIC CONSTRAINTS
+Minimum 20,000 rows: PASS
+Minimum 20 features: PASS
+Minimum 30% categorical/preprocessing: PASS
+Minimum 5% missingness: FAIL
+Minimum 3 classes: PASS
+
+TEMPORAL SPLIT FEASIBILITY
+Train rows: 4155556; all four classes: True
+Validation rows: 1563753; all four classes: True
+Test rows: 2009085; all four classes: True
+
+RESOURCE USAGE
+Execution time: 861.067 seconds
+Peak RAM usage: 542.14 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

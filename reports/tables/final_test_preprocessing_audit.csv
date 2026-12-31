@@ -1,0 +1,14 @@
+﻿metric,value,note
+test_rows_total,50000,0 rows removed
+overlap_with_train_rows,0,Strict disjointness
+overlap_with_validation_rows,0,Strict disjointness
+natural_missing_cells_29_base,13341,Before timestamp guard
+invalid_to_missing_cells_29_base,0,Existing TASK-07 rules only
+timestamp_masked_weather_cells,217499,Weather_Timestamp > Start_Time or unknown
+post_imputation_missing_cells_p0,0,After frozen P0_PRIMARY_B0 imputer
+unknown_categories_p0_total,17,"{'State': 0, 'Timezone': 0, 'Wind_Direction': 0, 'Weather_Condition': 17, 'Sunrise_Sunset': 0, 'Civil_Twilight': 0, 'Nautical_Twilight': 0, 'Astronomical_Twilight': 0}"
+unknown_categories_c0_total,0,"{'State': 0, 'Timezone': 0, 'Sunrise_Sunset': 0, 'Civil_Twilight': 0, 'Nautical_Twilight': 0, 'Astronomical_Twilight': 0}"
+x_test_perceptron_cols,182,Expected 182 CSR
+x_test_lightgbm_p0_cols,182,Expected 182 CSR
+x_test_lightgbm_c0_cols,81,Expected 81 CSR
+x_test_tabnet_p0_cols,35,Expected 35 Dense float32

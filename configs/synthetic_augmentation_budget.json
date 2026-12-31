@@ -1,0 +1,52 @@
+{
+  "version": "SYNTHETIC_AUGMENTATION_BUDGET_V1",
+  "experiment_id": "SYN-SMOTENC-V1",
+  "status": "PREDECLARED_BEFORE_GENERATION",
+  "budgets": {
+    "FULL_TRAIN": {
+      "1": 2524,
+      "4": 9232
+    },
+    "FOLD_1": {
+      "1": 100,
+      "4": 4060
+    },
+    "FOLD_2": {
+      "1": 120,
+      "4": 5686
+    },
+    "FOLD_3": {
+      "1": 128,
+      "4": 7588
+    }
+  },
+  "class_multipliers": {
+    "1": 5,
+    "4": 3,
+    "2": 1,
+    "3": 1
+  },
+  "sampler_strategy_semantics": "Eligible sampler input class count plus fixed synthetic budget, not number to add",
+  "donor_policy": {
+    "exclude_raw_row_index": 2638812,
+    "known_observed_wind": 703.1,
+    "reason": "Generator-only precaution, not physical invalidity or real row removal",
+    "apply_to": [
+      "SMOTENC",
+      "CTGAN"
+    ],
+    "other_statistical_outliers_excluded": false,
+    "frozen_scaler_refitted": false
+  },
+  "utility_pool": {
+    "status": "PLANNED_NOT_GENERATED",
+    "scope": "Separate four-class equally-budgeted synthetic-only pool for TASK16; finalize scope/donor sampling and budgets later",
+    "minority_augmentation_is_four_class_TSTR": false
+  },
+  "seed": 42,
+  "k_default": 5,
+  "k_fallback": "Per target class min(5,eligible_count-1); group targets by k if different; <2 donors unsupported",
+  "inverse_roundoff_tolerance_original_units": 1e-10,
+  "ctgan_budgets_identical": true,
+  "no_full_balancing": true
+}

@@ -1,0 +1,255 @@
+{
+  "task": "TASK-09",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "ready_for_task10": true,
+  "dataset_version": "WORKING_DATASET_V1",
+  "dataset_lock_verified": true,
+  "eligible_cells": 424324,
+  "academic_injected_cells": 124546,
+  "total_train_missing_cells": 902620,
+  "train_missing_percentage": 20.749885057471264,
+  "working_29_natural_plus_injected_percentage": 5.0,
+  "internal_fit_rows": 120000,
+  "internal_evaluation_rows": 30000,
+  "boundary_timestamp": "2019-09-20T09:09:13",
+  "r1_masked_cells": 10242,
+  "r2_masked_cells": 10242,
+  "r3_complete_eligible_rows": 13899,
+  "r3_masked_rows": 1389,
+  "r3_masked_cells": 12501,
+  "incident_group_risk": {
+    "existing_strict_candidate_manifest": "data/interim/quality/potential_repeated_incidents.parquet",
+    "manifest_sha256": "97b349ddc7629e2d9aaea3f76d2cdf695220c258cad3bde94b0ac2c741f0af0b",
+    "selected_train_candidate_members": 2272,
+    "touched_groups": 2218,
+    "cross_internal_partition_strict_candidate_groups": 0,
+    "full_relaxed_internal_boundary_matching": "NOT_MEASURED; existing TASK05 relaxed windows cover global split boundaries only",
+    "interpretation": "Potential incident similarity is not confirmed identity; no exclusion, relocation or new fuzzy matching performed"
+  },
+  "validation": [
+    {
+      "check": "WORKING_DATASET_V1 remains LOCKED and guarded source manifest matches",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN source and audit checksums match guarded manifest",
+      "status": "PASS"
+    },
+    {
+      "check": "Eligibility, mask uniqueness, provenance, timestamp ties, blocks and truth-gate fixtures pass",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN has 150000 unique rows and exactly 29 approved features",
+      "status": "PASS"
+    },
+    {
+      "check": "Original natural/invalid/timestamp counts match prior tasks",
+      "status": "PASS"
+    },
+    {
+      "check": "Eligible numerical weather pool exactly 424324 observed valid cells",
+      "status": "PASS"
+    },
+    {
+      "check": "703.1 mph suspicious wind and all flagged cells excluded from eligible truth",
+      "status": "PASS"
+    },
+    {
+      "check": "Academic masks deterministic with seed 42",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly 124546 unique academic mask keys, only seven allowed weather features",
+      "status": "PASS"
+    },
+    {
+      "check": "Academic observed/eligible values and original rows preserved; truth round-trips",
+      "status": "PASS"
+    },
+    {
+      "check": "All academic missingness causes exclusive and reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "Natural/invalid/timestamp missingness untouched by injection",
+      "status": "PASS"
+    },
+    {
+      "check": "Academic feature masking counts sum to global injection count",
+      "status": "PASS"
+    },
+    {
+      "check": "Working 29-feature natural+injected missingness exactly 362500 / 7250000 = 5%",
+      "status": "PASS"
+    },
+    {
+      "check": "Internal fit/evaluation disjoint and complete TRAIN partition",
+      "status": "PASS"
+    },
+    {
+      "check": "Internal chronology strict and identical timestamps never split",
+      "status": "PASS"
+    },
+    {
+      "check": "R1 and R2 preserve exactly identical per-feature budgets",
+      "status": "PASS"
+    },
+    {
+      "check": "R1 deterministic per-feature seed streams",
+      "status": "PASS"
+    },
+    {
+      "check": "R2 deterministic weighted per-feature seed streams",
+      "status": "PASS"
+    },
+    {
+      "check": "R3 deterministic complete-weather row selection",
+      "status": "PASS"
+    },
+    {
+      "check": "R3 selected rows complete, eligible and nine cells per selected row",
+      "status": "PASS"
+    },
+    {
+      "check": "R1_MCAR_CELL eligible original truth and only selected cells changed",
+      "status": "PASS"
+    },
+    {
+      "check": "R1_MCAR_CELL no academic or other scenario masks accumulated",
+      "status": "PASS"
+    },
+    {
+      "check": "R2_MAR_CELL eligible original truth and only selected cells changed",
+      "status": "PASS"
+    },
+    {
+      "check": "R2_MAR_CELL no academic or other scenario masks accumulated",
+      "status": "PASS"
+    },
+    {
+      "check": "R3_WEATHER_BLOCK eligible original truth and only selected cells changed",
+      "status": "PASS"
+    },
+    {
+      "check": "R3_WEATHER_BLOCK no academic or other scenario masks accumulated",
+      "status": "PASS"
+    },
+    {
+      "check": "Every R1/R2 feature has floor(10% of eligible cells) masks",
+      "status": "PASS"
+    },
+    {
+      "check": "R3 evaluation rows have all nine weather fields masked",
+      "status": "PASS"
+    },
+    {
+      "check": "R1_MCAR_CELL truth denied to fit/transform whitelist",
+      "status": "PASS"
+    },
+    {
+      "check": "R1_MCAR_CELL evaluator truth denied before predictions are locked",
+      "status": "PASS"
+    },
+    {
+      "check": "R2_MAR_CELL truth denied to fit/transform whitelist",
+      "status": "PASS"
+    },
+    {
+      "check": "R2_MAR_CELL evaluator truth denied before predictions are locked",
+      "status": "PASS"
+    },
+    {
+      "check": "R3_WEATHER_BLOCK truth denied to fit/transform whitelist",
+      "status": "PASS"
+    },
+    {
+      "check": "R3_WEATHER_BLOCK evaluator truth denied before predictions are locked",
+      "status": "PASS"
+    },
+    {
+      "check": "Academic truth excluded from feature input registry",
+      "status": "PASS"
+    },
+    {
+      "check": "All exported Parquet checksums verified after lossless round-trip",
+      "status": "PASS"
+    },
+    {
+      "check": "Original TRAIN metadata and features unchanged: labels stay linked by immutable source row index",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION/TEST and all source file stats unchanged without content opens",
+      "status": "PASS"
+    },
+    {
+      "check": "Prior task artifacts and configs preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "Seven requested tables and four figures exist",
+      "status": "PASS"
+    },
+    {
+      "check": "Membership-aware fit reader exposes no original evaluation truth or metadata columns",
+      "status": "PASS"
+    },
+    {
+      "check": "Membership-aware evaluation reader exposes masked scenario features only",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 43,
+  "failed_checks": 0,
+  "generated_tables": [
+    "academic_injection_summary",
+    "injection_feature_distribution",
+    "injection_missingness_reconciliation",
+    "academic_missingness_compliance",
+    "reconstruction_split_summary",
+    "reconstruction_scenario_summary",
+    "reconstruction_feature_support"
+  ],
+  "generated_figures": [
+    "natural_vs_injected_missingness.png",
+    "feature_level_injection_distribution.png",
+    "before_after_academic_injection.png",
+    "mcar_mar_block_missingness_patterns.png"
+  ],
+  "resources": {
+    "execution_seconds": 15.833,
+    "peak_process_ram_bytes": 1030217728,
+    "peak_process_ram_mib": 982.49,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "source_train_modified": false,
+  "validation_content_accessed": false,
+  "test_content_accessed": false,
+  "imputation_executed": false,
+  "model_training_executed": false,
+  "limitations": [
+    "29-feature compliance is scoped; 35-feature actual missingness remains PENDING, conditional additional shortfall 75000.",
+    "MCAR/MAR experiments concern eligible observed measurements, not verified natural missingness mechanisms.",
+    "R3 is a simulation on eligible observed complete weather rows; it cannot establish accuracy for genuinely unobserved future/unknown weather.",
+    "Strict candidate group intersection checked; full relaxed risk at internal boundary NOT_MEASURED.",
+    "Truth isolation uses registered IO and receipt gates; filesystem permissions are not a separate user-security boundary.",
+    "No reconstruction performance, imputer fit/transform runtime or model performance measured."
+  ],
+  "io_verification": {
+    "seconds": 0.736,
+    "source": "TRAIN prepared and existing memberships/masked views only; no reselection or data changes",
+    "checks": [
+      {
+        "check": "Membership-aware fit reader exposes no original evaluation truth or metadata columns",
+        "status": "PASS"
+      },
+      {
+        "check": "Membership-aware evaluation reader exposes masked scenario features only",
+        "status": "PASS"
+      }
+    ]
+  },
+  "fixture_count": 5
+}

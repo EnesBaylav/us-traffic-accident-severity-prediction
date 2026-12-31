@@ -1,0 +1,811 @@
+{
+  "version": "TASK20_IMBALANCE_DECISION_POLICY_V1",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK21",
+  "ready_for_task21": true,
+  "policy_grid": [
+    {
+      "policy_order": 1,
+      "policy_id": "P01_m1_1_m4_0.5",
+      "m1": 1.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 0.5,
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 2,
+      "policy_id": "P_IDENTITY",
+      "m1": 1.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.0,
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "is_identity": true
+    },
+    {
+      "policy_order": 3,
+      "policy_id": "P03_m1_1_m4_1.5",
+      "m1": 1.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.5,
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 4,
+      "policy_id": "P04_m1_1_m4_2",
+      "m1": 1.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 2.0,
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 5,
+      "policy_id": "P05_m1_1_m4_3",
+      "m1": 1.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 3.0,
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        3.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 6,
+      "policy_id": "P06_m1_2_m4_0.5",
+      "m1": 2.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 0.5,
+      "multipliers": [
+        2.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 7,
+      "policy_id": "P07_m1_2_m4_1",
+      "m1": 2.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.0,
+      "multipliers": [
+        2.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 8,
+      "policy_id": "P08_m1_2_m4_1.5",
+      "m1": 2.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.5,
+      "multipliers": [
+        2.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 9,
+      "policy_id": "P09_m1_2_m4_2",
+      "m1": 2.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 2.0,
+      "multipliers": [
+        2.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 10,
+      "policy_id": "P10_m1_2_m4_3",
+      "m1": 2.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 3.0,
+      "multipliers": [
+        2.0,
+        1.0,
+        1.0,
+        3.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 11,
+      "policy_id": "P11_m1_4_m4_0.5",
+      "m1": 4.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 0.5,
+      "multipliers": [
+        4.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 12,
+      "policy_id": "P12_m1_4_m4_1",
+      "m1": 4.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.0,
+      "multipliers": [
+        4.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 13,
+      "policy_id": "P13_m1_4_m4_1.5",
+      "m1": 4.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.5,
+      "multipliers": [
+        4.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 14,
+      "policy_id": "P14_m1_4_m4_2",
+      "m1": 4.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 2.0,
+      "multipliers": [
+        4.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 15,
+      "policy_id": "P15_m1_4_m4_3",
+      "m1": 4.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 3.0,
+      "multipliers": [
+        4.0,
+        1.0,
+        1.0,
+        3.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 16,
+      "policy_id": "P16_m1_8_m4_0.5",
+      "m1": 8.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 0.5,
+      "multipliers": [
+        8.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 17,
+      "policy_id": "P17_m1_8_m4_1",
+      "m1": 8.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.0,
+      "multipliers": [
+        8.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 18,
+      "policy_id": "P18_m1_8_m4_1.5",
+      "m1": 8.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.5,
+      "multipliers": [
+        8.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 19,
+      "policy_id": "P19_m1_8_m4_2",
+      "m1": 8.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 2.0,
+      "multipliers": [
+        8.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 20,
+      "policy_id": "P20_m1_8_m4_3",
+      "m1": 8.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 3.0,
+      "multipliers": [
+        8.0,
+        1.0,
+        1.0,
+        3.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 21,
+      "policy_id": "P21_m1_16_m4_0.5",
+      "m1": 16.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 0.5,
+      "multipliers": [
+        16.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 22,
+      "policy_id": "P22_m1_16_m4_1",
+      "m1": 16.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.0,
+      "multipliers": [
+        16.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 23,
+      "policy_id": "P23_m1_16_m4_1.5",
+      "m1": 16.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.5,
+      "multipliers": [
+        16.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 24,
+      "policy_id": "P24_m1_16_m4_2",
+      "m1": 16.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 2.0,
+      "multipliers": [
+        16.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 25,
+      "policy_id": "P25_m1_16_m4_3",
+      "m1": 16.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 3.0,
+      "multipliers": [
+        16.0,
+        1.0,
+        1.0,
+        3.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 26,
+      "policy_id": "P26_m1_32_m4_0.5",
+      "m1": 32.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 0.5,
+      "multipliers": [
+        32.0,
+        1.0,
+        1.0,
+        0.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 27,
+      "policy_id": "P27_m1_32_m4_1",
+      "m1": 32.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.0,
+      "multipliers": [
+        32.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 28,
+      "policy_id": "P28_m1_32_m4_1.5",
+      "m1": 32.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 1.5,
+      "multipliers": [
+        32.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 29,
+      "policy_id": "P29_m1_32_m4_2",
+      "m1": 32.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 2.0,
+      "multipliers": [
+        32.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "is_identity": false
+    },
+    {
+      "policy_order": 30,
+      "policy_id": "P30_m1_32_m4_3",
+      "m1": 32.0,
+      "m2": 1.0,
+      "m3": 1.0,
+      "m4": 3.0,
+      "multipliers": [
+        32.0,
+        1.0,
+        1.0,
+        3.0
+      ],
+      "is_identity": false
+    }
+  ],
+  "pre_validation_selections": {
+    "lightgbm": {
+      "experiment_id": "I20-L02_LGBM_ROS_W025",
+      "policy": "P_IDENTITY",
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "tabnet": {
+      "experiment_id": "I20-T02_TABNET_ROS_W025",
+      "policy": "P_IDENTITY",
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "perceptron": {
+      "experiment_id": "P17-06_ROS",
+      "policy": "P_IDENTITY",
+      "multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "new_models": {
+    "I20-L01_LGBM_SMOTENC_W025": {
+      "experiment_id": "I20-L01_LGBM_SMOTENC_W025",
+      "model_family": "LightGBM",
+      "strategy": "SMOTENC_W025",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "n_features": 182,
+      "model_path": "data/interim/models/imbalance/I20-L01_LGBM_SMOTENC_W025/lgbm_model.joblib",
+      "model_sha256": "2767a848a1d9999bc7b4743f7a434e5a622eef5e3602150fb71276413b45d840",
+      "predictions_artifact": {
+        "path": "data/interim/models/imbalance/I20-L01_LGBM_SMOTENC_W025/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 1596243,
+        "sha256": "5ee8df6ed5e9b2f16e53f666e83b54167799264df900784bb90b9adc8b898a38",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "oof_path": "data/interim/models/imbalance/oof/I20-L01_LGBM_SMOTENC_W025_oof_predictions.parquet",
+      "class_weights": {
+        "1": 2.0789632238433535,
+        "2": 0.8725577301331741,
+        "3": 1.081509265369071,
+        "4": 1.4363156219222744
+      }
+    },
+    "I20-L02_LGBM_ROS_W025": {
+      "experiment_id": "I20-L02_LGBM_ROS_W025",
+      "model_family": "LightGBM",
+      "strategy": "ROS_W025",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "n_features": 182,
+      "model_path": "data/interim/models/imbalance/I20-L02_LGBM_ROS_W025/lgbm_model.joblib",
+      "model_sha256": "cf1804429036087c3c663d466a8770c908e6e913f78b66b7531ceff8a569169e",
+      "predictions_artifact": {
+        "path": "data/interim/models/imbalance/I20-L02_LGBM_ROS_W025/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 1596456,
+        "sha256": "051964574725fcb009c2ad6711d3edd0245500b92d7d6a1abf699db65a9ae024",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "oof_path": "data/interim/models/imbalance/oof/I20-L02_LGBM_ROS_W025_oof_predictions.parquet",
+      "class_weights": {
+        "1": 2.0789632238433535,
+        "2": 0.8725577301331741,
+        "3": 1.081509265369071,
+        "4": 1.4363156219222744
+      }
+    },
+    "I20-T01_TABNET_SMOTENC_W025": {
+      "experiment_id": "I20-T01_TABNET_SMOTENC_W025",
+      "model_family": "TabNet",
+      "strategy": "SMOTENC_W025",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "n_features": 35,
+      "model_path": "data/interim/models/imbalance/I20-T01_TABNET_SMOTENC_W025/tabnet_model.zip",
+      "model_sha256": "c3e27d099ee872b95a3642c6900b97fdbfb54e2d9cfeb2fb4660d025b352d1c3",
+      "predictions_artifact": {
+        "path": "data/interim/models/imbalance/I20-T01_TABNET_SMOTENC_W025/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 919485,
+        "sha256": "743163f5052c0ade94ffcb93a957a8179231c7ad61ecf8dd873162e2b18ffa5d",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "oof_path": "data/interim/models/imbalance/oof/I20-T01_TABNET_SMOTENC_W025_oof_predictions.parquet",
+      "class_weights": {
+        "1": 2.0789632238433535,
+        "2": 0.8725577301331741,
+        "3": 1.081509265369071,
+        "4": 1.4363156219222744
+      }
+    },
+    "I20-T02_TABNET_ROS_W025": {
+      "experiment_id": "I20-T02_TABNET_ROS_W025",
+      "model_family": "TabNet",
+      "strategy": "ROS_W025",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "n_features": 35,
+      "model_path": "data/interim/models/imbalance/I20-T02_TABNET_ROS_W025/tabnet_model.zip",
+      "model_sha256": "547b7ae134f80c9c442aeb139a3ccfcd1e8f752e9bc6d114d73e845ecf74eb06",
+      "predictions_artifact": {
+        "path": "data/interim/models/imbalance/I20-T02_TABNET_ROS_W025/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 914841,
+        "sha256": "a02ae55e85aa84d46ca5426f6893d6f31c3ae3516fc3cd65403b9e0e05091a51",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "oof_path": "data/interim/models/imbalance/oof/I20-T02_TABNET_ROS_W025_oof_predictions.parquet",
+      "class_weights": {
+        "1": 2.0789632238433535,
+        "2": 0.8725577301331741,
+        "3": 1.081509265369071,
+        "4": 1.4363156219222744
+      }
+    }
+  },
+  "final_test_registry": {
+    "path": "configs/final_test_candidate_registry.json",
+    "sha256": "9a209c0904f00dab9c5d25b6f60f569c0c96a260ebcf225197692518b93b2e20"
+  },
+  "tables": [
+    {
+      "path": "reports/tables/imbalance_combination_experiments.csv",
+      "bytes": 1296,
+      "sha256": "00a5011550dcd1a994dd3faccb7d7aac0407c18dab850e28999685c1925b6666"
+    },
+    {
+      "path": "reports/tables/imbalance_fold_metrics.csv",
+      "bytes": 1589,
+      "sha256": "cb9c9ad3a981b0019bfb1724e6273b4673534afb269cd93f7557204104b28e6a"
+    },
+    {
+      "path": "reports/tables/imbalance_validation_metrics.csv",
+      "bytes": 773,
+      "sha256": "4031a7d25f1570e93c7eb1872bfa9425fb3fbde81d6973e0977ea5b4836a3c9e"
+    },
+    {
+      "path": "reports/tables/decision_policy_search.csv",
+      "bytes": 173284,
+      "sha256": "ece92e0bb5051d61abcf41f395a6442a0ee9d259f48c9dbe05c583bb585c2947"
+    },
+    {
+      "path": "reports/tables/decision_policy_selected_candidates.csv",
+      "bytes": 2774,
+      "sha256": "fd69ab5cd759701c62f36be12df75d822190c8dceb0c4bf637465c16be93f341"
+    },
+    {
+      "path": "reports/tables/decision_policy_fold_stability.csv",
+      "bytes": 3123,
+      "sha256": "9e90462145e18f3314860082134c2fe718082e78b8db6a08db7ab4d9689a0431"
+    },
+    {
+      "path": "reports/tables/decision_policy_validation_comparison.csv",
+      "bytes": 3917,
+      "sha256": "a126ca0ac1f9c1410f7774fc43c57f817eb5dcb23363ac17f5e7a8173c52ead1"
+    },
+    {
+      "path": "reports/tables/minority_precision_recall_tradeoff.csv",
+      "bytes": 1653,
+      "sha256": "78759b0bba9b39fc77d248d9daae7c6c842f4e24a06281a53444c108ff906427"
+    },
+    {
+      "path": "reports/tables/final_test_candidate_registry.csv",
+      "bytes": 1622,
+      "sha256": "a6d7dcd049fc71f2c4cf338c329edcb05168366ca3cf2e5ac439fb3953a12528"
+    },
+    {
+      "path": "reports/tables/imbalance_resource_usage.csv",
+      "bytes": 317,
+      "sha256": "f18d85b6601e5af0228645226bae594879a28b6456a362cbb3ca257f94f1f756"
+    }
+  ],
+  "figures": [
+    {
+      "path": "reports/figures/imbalance_policy/01_class_imbalance_optimization_architecture.png",
+      "bytes": 486671,
+      "sha256": "07fc5c58fd1de65213e4eef05857b39be06300e27454f4304d4f53af6f157bc0"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/02_weighting_and_augmentation_combination_results.png",
+      "bytes": 180764,
+      "sha256": "3e10b11b6ca631d774730dcc6b56ddd421966090ae72bba3f188d9d031f20ee9"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/03_severity1_precision_recall_tradeoff.png",
+      "bytes": 183137,
+      "sha256": "380f5ceec229e82ce6615fa24a5d1fa7963b4ee77dd67a4a68f79c6e8b05bfec"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/04_decision_multiplier_search_heatmap.png",
+      "bytes": 326818,
+      "sha256": "56e2ca2740116706019bc9d37c12e5ac885b6f54309ea78602598b717a648382"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/05_macro_f1_before_and_after_decision_policy.png",
+      "bytes": 314826,
+      "sha256": "28ff55b720036da1ba1d1038ca55c35c56442ed0e4bfd15cdf40d0acd49e59e4"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/06_minority_true_positives_vs_false_positives.png",
+      "bytes": 207948,
+      "sha256": "636c19791581473d84712706028e648307a0a515e9f2a89d65843649644ba06a"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/07_temporal_policy_stability.png",
+      "bytes": 141882,
+      "sha256": "518537116b1d537b9273d778ea026bb15063d4703a97499fb9b65dc32a12f25b"
+    },
+    {
+      "path": "reports/figures/imbalance_policy/08_final_model_candidate_comparison.png",
+      "bytes": 232320,
+      "sha256": "1328f43dbf457233e13c3aba7eedec3c0c213485549763a273e9cce704ec1d41"
+    }
+  ],
+  "implementation_checksums": {
+    "src/20_imbalance_decision_policy.py": "11818a75cf32d329ab8903e5562817c9d2e67388f9a646d3ea3021537abadb76",
+    "src/decision_policy_utils.py": "1be7504d81bc32187a7b1fcfb61bea44843a57f19a6bcc78256ded716ac802f1",
+    "src/imbalance_materials.py": "e3d4fb565a34da8bebcb20e09b153c023efa531c63b3134548479f5159b37536",
+    "tests/test_task20_policy.py": "4104cadb0376869fd1305b2388c31552fe32529230bb4b98bbf467c25462bcf3"
+  }
+}

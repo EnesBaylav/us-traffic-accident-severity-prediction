@@ -1,0 +1,9 @@
+﻿target_class,requested_synthetic_rows,generated_candidate_rows,rejected_wrong_class_rows,rejected_invalid_domain_rows,valid_candidates,accepted_final_rows,unused_valid_surplus,acceptance_rate,budget_shortfall,sampling_batches,sampling_seconds,timed_out,scope
+1,2524,126200,122811,1435,1954,1954,0,0.015483,570,46,11.1012,False,FULL_TRAIN
+4,9232,106317,91368,5642,9307,9232,75,0.08754,0,15,6.0739,False,FULL_TRAIN
+1,100,5000,4996,0,4,4,0,0.0008,96,10,1.2995,False,FOLD_1
+4,4060,52707,48156,218,4333,4060,273,0.082209,0,12,3.5196,False,FOLD_1
+1,120,6000,5997,0,3,3,0,0.0005,117,12,1.6178,False,FOLD_2
+4,5686,67979,61902,161,5916,5686,230,0.087027,0,12,4.9091,False,FOLD_2
+1,128,6400,6397,1,2,2,0,0.000313,126,13,1.8308,False,FOLD_3
+4,7588,145814,135965,2147,7702,7588,114,0.052821,0,23,9.3497,False,FOLD_3

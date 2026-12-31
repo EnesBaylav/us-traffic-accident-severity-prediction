@@ -1,0 +1,27 @@
+{
+  "version": "SYNTHETIC_UTILITY_BUDGET_V1",
+  "status": "PREDECLARED_NOT_GENERATED",
+  "planned_task": "TASK-16",
+  "target_column": "Severity",
+  "utility_class_budgets": {
+    "1": 2000,
+    "2": 2000,
+    "3": 2000,
+    "4": 2000
+  },
+  "total_synthetic_only_rows": 8000,
+  "identical_budgets_for_smotenc_and_ctgan": true,
+  "minority_augmentation_is_four_class_tstr": false,
+  "ctgan_generator_reuse_policy": "Existing FULL_TRAIN fitted CTGAN generator from TASK-14 (SYN-CTGAN-V1) may be reloaded and reused for conditional four-class utility generation in TASK-16 without refitting.",
+  "smotenc_utility_generation_policy": "SMOTENC requires separate four-class utility generation in TASK-16; sampler final-count semantics must be applied (eligible_class_count + 2000 per class) so exactly 2000 synthetic-only suffix records are extracted for each of the four classes.",
+  "trtr_support_caution": {
+    "severity_1_real_train_rows": 631,
+    "severity_2_real_train_rows": 101674,
+    "severity_3_real_train_rows": 43079,
+    "severity_4_real_train_rows": 4616,
+    "replacement_sampling_forbidden": true,
+    "policy": "2000 real records per class may only be used where real support is >= 2000. Because Severity 1 has only 631 real TRAIN records, never oversample with replacement to claim 2000 independent real Severity 1 rows. Full-real TRTR and sample-size-controlled TRTR must be evaluated separately in TASK-16."
+  },
+  "utility_pool_generated_in_task14": false,
+  "classifier_training_executed_in_task14": false
+}

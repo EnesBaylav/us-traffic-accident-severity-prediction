@@ -1,0 +1,56 @@
+============================================================
+TASK-10 — IMPUTATION EVALUATION
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Internal FIT rows: 120000
+Internal EVALUATION rows: 30000
+Actual B0 / A1 FIT rows: 120000 / 120000
+
+RECONSTRUCTION
+R1 B0 / A1 macro_NMAE: 0.702532 / 0.528509
+R2 B0 / A1 macro_NMAE: 0.716975 / 0.541454
+R3 B0 / A1 macro_NMAE: 0.696292 / 0.669517
+R1 B0 / A1 macro_NRMSE: 1.059783 / 0.830640
+R2 B0 / A1 macro_NRMSE: 1.076271 / 0.849883
+R3 B0 / A1 macro_NRMSE: 1.051395 / 0.969523
+Overall relative improvement NMAE / NRMSE: 17.7862% / 16.8599%
+Feature-scenario RMSE comparisons improved / degraded / equal: 15 / 6 / 0
+
+CATEGORICAL
+Wind_Direction accuracy (both methods): 0.000000
+Weather_Condition accuracy (both methods): 0.000000
+
+PHYSICAL VALIDITY
+Invalid B0 / A1 outputs: 0 / 0
+Observed values modified: 0
+Remaining missing cells: 0
+
+DOWNSTREAM VALIDATION
+D0_MAJORITY Macro F1: 0.231388
+MVI-B0 Macro F1: 0.311848
+MVI-A1 Macro F1: 0.304160
+B0 / A1 weighted_f1: 0.788776 / 0.789757
+B0 / A1 balanced_accuracy: 0.311280 / 0.306633
+
+RESOURCE USAGE
+MVI-B0: FIT 0.364000s; all three transforms 0.152858s; iterations 0; NOT_APPLICABLE_MEDIAN_MODE; child peak 310.71 MiB
+MVI-A1: FIT 2.597684s; all three transforms 0.376366s; iterations 5; CONVERGED_NO_WARNING; child peak 311.66 MiB
+Academic A1: 10 iterations; NOT_CONVERGED_MAX_ITER
+Total execution time across invocations: NOT_MEASURED
+Current successful parent invocation only; method-specific child fits/transforms retain their original measured times and RAM. Overall multi-invocation wall time NOT_MEASURED.
+
+RECOMMENDATION
+Preferred reconstruction method: MVI-A1
+Preferred downstream method: MVI-B0
+Retain both as controlled alternatives until TASK11/12 and model validation; prefer measured reconstruction winner for reconstruction, downstream winner for this fixed learner. No automatic universal winner.
+
+VALIDATION
+Passed checks: 21
+Failed checks: 0
+Test accessed: NO
+Academic truth accessed: NO
+Original data modified: NO
+Hyperparameter tuning executed: NO
+TASK11 executed: NO
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK11
+============================================================

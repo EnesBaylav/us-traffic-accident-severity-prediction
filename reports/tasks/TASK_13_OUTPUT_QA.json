@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "main_checks": 59,
+  "failed_checks": 0,
+  "behavior_fixtures": 6,
+  "prior_task12_outputs_unchanged": true,
+  "artifact_checksums_verified": 22,
+  "scope_checks": [
+    {
+      "scope": "FULL_TRAIN",
+      "rows": 11756,
+      "synthetic_only_load": "PASS",
+      "completed_transform": "PASS"
+    },
+    {
+      "scope": "FOLD_1",
+      "rows": 4160,
+      "synthetic_only_load": "PASS",
+      "completed_transform": "PASS"
+    },
+    {
+      "scope": "FOLD_2",
+      "rows": 5806,
+      "synthetic_only_load": "PASS",
+      "completed_transform": "PASS"
+    },
+    {
+      "scope": "FOLD_3",
+      "rows": 7716,
+      "synthetic_only_load": "PASS",
+      "completed_transform": "PASS"
+    }
+  ],
+  "on_demand_full_augmentation": {
+    "shape": [
+      161756,
+      182
+    ],
+    "class_counts": {
+      "1": 3155,
+      "2": 101674,
+      "3": 43079,
+      "4": 13848
+    },
+    "all_real_records_retained": true,
+    "suspicious_real_record_retained": true
+  },
+  "provenance_rows": 29438,
+  "figures": [
+    {
+      "path": "reports/figures/smotenc/class_distribution_before_after_smotenc.png",
+      "bytes": 178140,
+      "sha256": "686ee628bf8fca52ac12a48b989e30d95c743de64b5b1567a10a59eefb6b392a",
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "reports/figures/smotenc/smotenc_synthetic_generation_methodology.png",
+      "bytes": 285071,
+      "sha256": "5249a48bf2d75500e4f484dccac94856d40a06796c2d83284ad982b28ccfb08c",
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "reports/figures/smotenc/real_vs_synthetic_record_counts.png",
+      "bytes": 149577,
+      "sha256": "24525167953bbae1783ede415aa0e2fa38fabc0a79b2813c6d9474317d776bff",
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "reports/figures/smotenc/fold_specific_augmentation.png",
+      "bytes": 152381,
+      "sha256": "05f07398e53e99f41db86a1ed8a2e4ffd723be34ec87646d85a561be924023f9",
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "path": "reports/figures/smotenc/synthetic_feature_validity.png",
+      "bytes": 206506,
+      "sha256": "c4aebb50ad8418f8cc3182535a71820666e9ab990babce566240472fb69193bc",
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "path": "reports/tasks/TASK_13_REPORT.md",
+      "bytes": 21014,
+      "sha256": "6d70c0019cd30178a8f70950ab5bbbdc07beca0dde4d2ec277787032c16d4065"
+    },
+    {
+      "path": "reports/tasks/TASK_13_SUMMARY.json",
+      "bytes": 76935,
+      "sha256": "4d9e9c6af6a77b40279e477496bf909e55bd1cdd1a0b4a1f31bc9d9309792716"
+    },
+    {
+      "path": "reports/tasks/TASK_13_TERMINAL.txt",
+      "bytes": 2228,
+      "sha256": "6ce1bef1a396ce477d196d3b69b43a4f4601484e6f9f9bd4c82393b40ab8c43a"
+    },
+    {
+      "path": "reports/tasks/TASK_13_RUN.log",
+      "bytes": 632,
+      "sha256": "8bac9834ebe3b50f06a55a0199791726cb62e93cbae514de430138f2fba6c36e"
+    },
+    {
+      "path": "reports/tasks/TASK_13_PRESENTATION_NOTES.md",
+      "bytes": 2515,
+      "sha256": "4e7510c2e3a9716ee059b09c4b0b05d38122379e51144810a7b94e657ddcdce6"
+    },
+    {
+      "path": "reports/tables/smotenc_class_distribution.csv",
+      "bytes": 563,
+      "sha256": "d4a85f919c7637ca38a9bd2d95a3263659ba75ae62cebdbc4bb2cd9959c317a3"
+    },
+    {
+      "path": "reports/tables/smotenc_generation_summary.csv",
+      "bytes": 1350,
+      "sha256": "f3b0887371c9b746414ea2e744d06a00ef2d97b1561ac49ad7048a8de6c3edf2"
+    },
+    {
+      "path": "reports/tables/smotenc_feature_validity.csv",
+      "bytes": 6217,
+      "sha256": "1adfce0a929cebe401dfaa2ac2a828813c8be01e26f99236c9a06c3cdc85114e"
+    },
+    {
+      "path": "reports/tables/smotenc_duplicate_analysis.csv",
+      "bytes": 1395,
+      "sha256": "c6260af55a0cc6ec0900bde9f273d582069825b6d731dbba3790e0a553edcf3f"
+    },
+    {
+      "path": "reports/tables/smotenc_fold_summary.csv",
+      "bytes": 1099,
+      "sha256": "03a653a9f03e8db23ef61f611f1078e8a9d391feaa614bcc928be3e2fdfaa9c8"
+    },
+    {
+      "path": "reports/tables/smotenc_representation_summary.csv",
+      "bytes": 916,
+      "sha256": "63d14dbda53d67e8c3849bf0f54c4e22fa8ffd200014e60c90822b6f08e317cd"
+    },
+    {
+      "path": "reports/tables/smotenc_resource_usage.csv",
+      "bytes": 771,
+      "sha256": "bfa54e4f19416d1873880708ec81d9f5ec370b6f08c022c9c29b05f06462bd56"
+    },
+    {
+      "path": "reports/tables/smotenc_presentation_examples.csv",
+      "bytes": 3822,
+      "sha256": "1fce057a8801c8e347f9f38aff7d0efbced04bb99ecfe0ba87f737704eb7f9f9"
+    },
+    {
+      "path": "configs/smotenc_generation_manifest.json",
+      "bytes": 144614,
+      "sha256": "04ddf9c5143a47d1b184d6d1b37548d0269cdad03877be8865e16790d953ed78"
+    },
+    {
+      "path": "configs/synthetic_augmentation_budget.json",
+      "bytes": 1468,
+      "sha256": "af75b6972b59b47ab93d7d1b5e77ac90519cd90d7da6829b362e90157a353ae2"
+    },
+    {
+      "path": "src/13_smotenc_generation.py",
+      "bytes": 20143,
+      "sha256": "7a9e70ef7a00d1dad1f8bea4ae37a22b974daba37914ba8e1a8fd9679debaec3"
+    },
+    {
+      "path": "src/smotenc_adapter.py",
+      "bytes": 12440,
+      "sha256": "93f550dd77771b933a02020717a97432b99f1e100ee854e628121c6e765a2b8a"
+    },
+    {
+      "path": "src/smotenc_worker.py",
+      "bytes": 14288,
+      "sha256": "cc7feb85a79e6ba8ed7750aa9a17cd7278721039659c3753618666841c399ef0"
+    },
+    {
+      "path": "src/smotenc_materials.py",
+      "bytes": 26355,
+      "sha256": "a9cab604eaf46d787c6f8ecf44b393610972bb1aa322db2ab099697d4b1dc6d2"
+    },
+    {
+      "path": "src/smotenc_dataset.py",
+      "bytes": 3560,
+      "sha256": "baa05dc4fcdd264b1e30c8dd0512fca149392afa3caf67b98da6ca05c58c3d3c"
+    },
+    {
+      "path": "src/smotenc_output_qa.py",
+      "bytes": 5731,
+      "sha256": "30927865f7b440d406c0549042dce00e15f6d7ea324d929c583eb3e662746d57"
+    },
+    {
+      "path": "tests/test_task13_smotenc.py",
+      "bytes": 3098,
+      "sha256": "aed643ededfebd10e8b0384fbae5110c3ab6133533778c4151b5da04b896a6d6"
+    },
+    {
+      "path": "README_TASK13.md",
+      "bytes": 3410,
+      "sha256": "c155a273bc689b91d2985bdb828f339030a170d1bf0b29a2f470220ac63ca2d3"
+    },
+    {
+      "path": "requirements-task13.txt",
+      "bytes": 67,
+      "sha256": "e49079efbcc147a6977f7517da79e815dc5f9000c6cf20a89137c322f9610f8e"
+    }
+  ],
+  "final_qa_seconds": 6.289007599989418,
+  "generation_executed": false,
+  "preprocessing_fit_executed": false,
+  "classifier_training_executed": false,
+  "validation_test_truth_accessed": false,
+  "task14_executed": false
+}

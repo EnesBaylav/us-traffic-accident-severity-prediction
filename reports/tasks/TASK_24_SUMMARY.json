@@ -1,0 +1,35 @@
+{
+  "task": "TASK-24",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK25",
+  "ready_for_task25": true,
+  "checks": {
+    "working_dataset_locked": true,
+    "registry_sha256_unchanged": true,
+    "all_10_task21_predictions_unchanged": true,
+    "task22_and_task23_ready": true,
+    "instructor_hw_docx_verified": true,
+    "all_6_mandatory_hw_plots_present": true,
+    "all_curated_tables_present": true,
+    "missingness_conditional_preserved": true,
+    "oral_defense_pending_preserved": true,
+    "docx_generated_and_verified": true,
+    "all_13_final_outputs_present": true
+  },
+  "compliance_counts": {
+    "PASS": 15,
+    "CONDITIONAL": 1,
+    "PARTIAL_OR_FAIL": 0,
+    "NOT_VERIFIED": 0,
+    "PENDING_ORAL_DEFENSE": 2
+  },
+  "docx_verification": {
+    "path": "reports/final/FINAL_ACADEMIC_REPORT_EN.docx",
+    "inline_figures": 11,
+    "tables": 3,
+    "bytes": 3840117
+  },
+  "planned_slides": 50,
+  "defense_questions": 45,
+  "execution_seconds": 0.54,
+  "peak_process_ram_mib": 118.72
+}

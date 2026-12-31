@@ -1,0 +1,17 @@
+﻿scope,Severity,real_count,original_ctgan_v1_synthetic,recovery_additional_synthetic,extended_ctgan_synthetic,extended_augmented_count,matched_smotenc_budget
+FULL_TRAIN,1,631,1954,570,2524,3155,True
+FULL_TRAIN,2,101674,0,0,0,101674,True
+FULL_TRAIN,3,43079,0,0,0,43079,True
+FULL_TRAIN,4,4616,9232,0,9232,13848,True
+FOLD_1,1,25,4,96,100,125,True
+FOLD_1,2,38700,0,0,0,38700,True
+FOLD_1,3,19245,0,0,0,19245,True
+FOLD_1,4,2030,4060,0,4060,6090,True
+FOLD_2,1,30,3,117,120,150,True
+FOLD_2,2,58214,0,0,0,58214,True
+FOLD_2,3,28913,0,0,0,28913,True
+FOLD_2,4,2843,5686,0,5686,8529,True
+FOLD_3,1,32,2,126,128,160,True
+FOLD_3,2,78950,0,0,0,78950,True
+FOLD_3,3,37224,0,0,0,37224,True
+FOLD_3,4,3794,7588,0,7588,11382,True

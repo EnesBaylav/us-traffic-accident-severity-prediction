@@ -1,0 +1,47 @@
+============================================================
+TASK-09 — CONTROLLED MISSINGNESS INJECTION
+============================================================
+Dataset version: WORKING_DATASET_V1
+Dataset lock verified: YES
+
+ACADEMIC INJECTION
+Eligible numerical weather cells: 424324
+Injected cells: 124546
+Natural missing cells: 211695
+Timestamp masked cells: 566379
+Total TRAIN missing cells: 902620
+TRAIN guarded + injected missing percentage: 20.749885%
+Working 29-feature natural + injected percentage: 5.000000%
+29-feature compliance status: PASS_SCOPED_29_PRE_ENGINEERING
+35-feature compliance status: PENDING actual view; conditional 75000-cell shortfall
+
+RECONSTRUCTION BENCHMARK
+Internal fit rows: 120000
+Internal evaluation rows: 30000
+Chronological split verified: YES
+R1 MCAR masked cells: 10242
+R2 MAR masked cells: 10242
+R3 block masked rows: 1389
+R3 block masked cells: 12501
+Truth isolation verified: YES (whitelisted inputs and pre-prediction truth denial)
+
+VALIDATION
+Passed checks: 43
+Failed checks: 0
+Guarded source modified: NO
+Validation content accessed: NO
+Test content accessed: NO
+Imputation executed: NO
+Model training executed: NO
+
+ARTIFACTS
+Generated tables: 7
+Generated figures: 4
+Generated benchmark scenarios: 3
+
+RESOURCE USAGE
+Execution time: 15.833 seconds
+Peak RAM usage: 982.49 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

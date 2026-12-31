@@ -1,0 +1,3 @@
+﻿partition,total_rows,complete_rows,rows_with_at_least_one_missing,rows_1_to_3_missing,rows_4_to_8_missing,rows_9_or_more_missing,mean_missing_features_per_row,median_missing_features_per_row,max_missing_features_per_row,all_nine_weather_missing_rows,at_least_one_observed_weather_rows
+TRAIN,150000,25149,124851,48510,711,75630,5.18716,9.0,13,75630,74370
+VALIDATION,50000,23461,26539,1057,143,25339,4.61194,9.0,14,25339,24661

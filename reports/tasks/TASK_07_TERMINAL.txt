@@ -1,0 +1,55 @@
+============================================================
+TASK-07 — DISTRIBUTION & OUTLIER ANALYSIS
+============================================================
+Dataset version: WORKING_DATASET_V1
+Dataset lock verified: YES
+Train rows: 150000
+Validation rows: 50000
+Base candidate features: 29
+Full raw dataset accessed: NO
+
+WEATHER TIMESTAMP GUARD
+Train before/at start: 74371
+Train after start: 73763
+Train unknown: 1866
+Train newly masked cells: 566379
+Validation newly masked cells: 217679
+
+MISSINGNESS
+Train natural missing percentage: 4.866552%
+Train after validity percentage: 4.866552%
+Train after guard percentage: 17.886759%
+Validation after guard percentage: 15.903241%
+Academic missingness status: Guarded-input missingness only; natural/systematic injection compliance NOT_AUTOMATICALLY_ESTABLISHED
+
+IQR ANALYSIS
+Numerical features analyzed: 9
+IQR zero features: ['Visibility(mi)', 'Precipitation(in)']
+Highest outlier ratio feature: Visibility(mi)
+Total outlier cells: 32988
+Unique rows with outliers: 25497
+Removed outlier rows: 0
+
+PREPARATION
+Hard-invalid converted cells: 0
+Suspicious values retained (observed after guard): 1
+Prepared train rows: 150000
+Prepared validation rows: 50000
+Test content analyzed: NO
+Test dataset modified: NO
+
+VALIDATION
+Passed checks: 37
+Failed checks: 0
+
+ARTIFACTS
+Generated tables: 9
+Generated figures: 7
+Prepared dataset files: 2 feature files + 2 metadata + provenance/flags
+
+RESOURCE USAGE
+Execution time: 48.947 seconds
+Peak RAM usage: 1172.63 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

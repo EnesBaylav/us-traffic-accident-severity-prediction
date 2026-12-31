@@ -1,0 +1,288 @@
+{
+  "version": "FINAL_TEST_CANDIDATE_REGISTRY_V1",
+  "status": "LOCKED_FOR_TASK21_SINGLE_SHOT_TEST",
+  "test_accessed": false,
+  "candidate_count": 10,
+  "candidates": [
+    {
+      "candidate_id": "PRIM_PERC_P17-06_ROS",
+      "model_family": "Perceptron",
+      "model_path": "data/interim/models/perceptron/P17-06_ROS/perceptron_model.joblib",
+      "model_sha256": "0d46d19f52b7411d0dc4d3ddd578db35d23f06ce04f34c9ebc02eca8cbf846b7",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "RAW_DECISION_SCORES",
+      "selection_basis": "PRIMARY_CV_SELECTED",
+      "expected_feature_dimensions": 182,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "P17-06_ROS",
+      "val_macro_f1": 0.241933
+    },
+    {
+      "candidate_id": "PRIM_LGBM_I20-L02_LGBM_ROS_W025",
+      "model_family": "LightGBM",
+      "model_path": "data/interim/models/imbalance/I20-L02_LGBM_ROS_W025/lgbm_model.joblib",
+      "model_sha256": "cf1804429036087c3c663d466a8770c908e6e913f78b66b7531ceff8a569169e",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "PRIMARY_CV_SELECTED",
+      "expected_feature_dimensions": 182,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "I20-L02_LGBM_ROS_W025",
+      "val_macro_f1": 0.310656
+    },
+    {
+      "candidate_id": "PRIM_TABN_I20-T02_TABNET_ROS_W025",
+      "model_family": "TabNet",
+      "model_path": "data/interim/models/imbalance/I20-T02_TABNET_ROS_W025/tabnet_model.zip",
+      "model_sha256": "547b7ae134f80c9c442aeb139a3ccfcd1e8f752e9bc6d114d73e845ecf74eb06",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "PRIMARY_CV_SELECTED",
+      "expected_feature_dimensions": 35,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "I20-T02_TABNET_ROS_W025",
+      "val_macro_f1": 0.286371
+    },
+    {
+      "candidate_id": "REF_DUMMY_MAJORITY",
+      "model_family": "Dummy",
+      "model_path": "data/interim/synthetic/utility/experiments/U0_DUMMY/classifier.joblib",
+      "model_sha256": "4da9b37038b3bf8a6976ffe2b99028b4cad022b01a5672021b32d2d1abf05797",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "CONTROLLED_REFERENCE",
+      "expected_feature_dimensions": 182,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "U0_DUMMY",
+      "val_macro_f1": 0.231388
+    },
+    {
+      "candidate_id": "REF_P17_01_REAL_B0",
+      "model_family": "Perceptron",
+      "model_path": "data/interim/models/perceptron/P17-01_REAL_B0/perceptron_model.joblib",
+      "model_sha256": "b2c7bde0be4ccab92350dedcd22103608ab9602eb3d60da193bd03c39c228418",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "RAW_DECISION_SCORES",
+      "selection_basis": "CONTROLLED_REFERENCE",
+      "expected_feature_dimensions": 182,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "P17-01_REAL_B0",
+      "val_macro_f1": 0.263042
+    },
+    {
+      "candidate_id": "REF_L18_01_REAL_B0",
+      "model_family": "LightGBM",
+      "model_path": "data/interim/models/lightgbm/L18-01_REAL_B0/lgbm_model.joblib",
+      "model_sha256": "db4c6e51696eaf2789f6b74c0e07fae8d6455a0d87c93362508d7519605ed4a2",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "CONTROLLED_REFERENCE",
+      "expected_feature_dimensions": 182,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "L18-01_REAL_B0",
+      "val_macro_f1": 0.313957
+    },
+    {
+      "candidate_id": "REF_T19_01_REAL_B0",
+      "model_family": "TabNet",
+      "model_path": "data/interim/models/tabnet/T19-01_REAL_B0/tabnet_model.zip",
+      "model_sha256": "33574480ab33e50c9f6e4212803bfa66780b53884c41a6cb2488411929022251",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "CONTROLLED_REFERENCE",
+      "expected_feature_dimensions": 35,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "T19-01_REAL_B0",
+      "val_macro_f1": 0.266388
+    },
+    {
+      "candidate_id": "REF_L18_10_NO_WEATHER",
+      "model_family": "LightGBM",
+      "model_path": "data/interim/models/lightgbm/L18-10_NO_WEATHER/lgbm_model.joblib",
+      "model_sha256": "2630c1047dc72a7696ed21ca7ec9f9dbcf74242d8e9bb8296afd97648c68f89b",
+      "pipeline_id": "C0_NO_WEATHER",
+      "pipeline_sha256": "08593b5b87b99cd4a22490979aee04876264c49ac151602b2f79e9cddb8cd426",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "CONTROLLED_REFERENCE",
+      "expected_feature_dimensions": 81,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "L18-10_NO_WEATHER",
+      "val_macro_f1": 0.313967
+    },
+    {
+      "candidate_id": "SEC_DEV_L18_08_ROS",
+      "model_family": "LightGBM",
+      "model_path": "data/interim/models/lightgbm/L18-08_ROS/lgbm_model.joblib",
+      "model_sha256": "f6e81242c54dbdb7a9adaafbc697341ba8f3e8fcb37b4d53899090739e95f276",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "SECONDARY_DEVELOPMENT_REFERENCE",
+      "expected_feature_dimensions": 182,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "L18-08_ROS",
+      "val_macro_f1": 0.315822
+    },
+    {
+      "candidate_id": "SEC_DEV_T19_04_SMOTENC",
+      "model_family": "TabNet",
+      "model_path": "data/interim/models/tabnet/T19-04_SMOTENC/tabnet_model.zip",
+      "model_sha256": "f4c284c0f6ae3b0594454594d6700222f5c7fc3d51d7fcfca2c6d17d7e289035",
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "decision_policy": {
+        "policy_id": "P_IDENTITY",
+        "multipliers": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "score_type": "PROBABILITIES",
+      "selection_basis": "SECONDARY_DEVELOPMENT_REFERENCE",
+      "expected_feature_dimensions": 35,
+      "expected_class_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_experiment_id": "T19-04_SMOTENC",
+      "val_macro_f1": 0.33222
+    }
+  ]
+}

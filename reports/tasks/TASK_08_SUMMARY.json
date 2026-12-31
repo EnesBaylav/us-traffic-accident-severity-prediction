@@ -1,0 +1,298 @@
+{
+  "task": "TASK-08",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "dataset_version": "WORKING_DATASET_V1",
+  "dataset_lock_verified": true,
+  "train_rows": 150000,
+  "validation_rows": 50000,
+  "candidate_features": 29,
+  "train_natural_missing_cells": 211695,
+  "train_timestamp_masked_cells": 566379,
+  "train_guarded_missing_cells": 778074,
+  "validation_guarded_missing_cells": 230597,
+  "eligible_train_counts": {
+    "all_29": 3571925,
+    "numerical_9": 724324,
+    "numerical_weather_7": 424324
+  },
+  "top_natural_group_associations": [
+    {
+      "partition": "TRAIN",
+      "view": "NATURAL",
+      "group_variable": "Year",
+      "feature": "Wind_Chill(F)",
+      "cramers_v": 0.7151904770534747,
+      "status": "DESCRIPTIVE_ASSOCIATION_ONLY",
+      "expected_cells_below_5": 0.0,
+      "max_minus_min_group_percentage_points": 87.41767143362647,
+      "low_sample_group_count": 0,
+      "evidence": "Association only; guard group relationships are partly deterministic by design"
+    },
+    {
+      "partition": "TRAIN",
+      "view": "NATURAL",
+      "group_variable": "Year",
+      "feature": "Precipitation(in)",
+      "cramers_v": 0.7017115791597538,
+      "status": "DESCRIPTIVE_ASSOCIATION_ONLY",
+      "expected_cells_below_5": 0.0,
+      "max_minus_min_group_percentage_points": 85.87112468671722,
+      "low_sample_group_count": 0,
+      "evidence": "Association only; guard group relationships are partly deterministic by design"
+    },
+    {
+      "partition": "TRAIN",
+      "view": "NATURAL",
+      "group_variable": "Month",
+      "feature": "Wind_Chill(F)",
+      "cramers_v": 0.2531864761822642,
+      "status": "DESCRIPTIVE_ASSOCIATION_ONLY",
+      "expected_cells_below_5": 0.0,
+      "max_minus_min_group_percentage_points": 33.866339058356346,
+      "low_sample_group_count": 0,
+      "evidence": "Association only; guard group relationships are partly deterministic by design"
+    },
+    {
+      "partition": "TRAIN",
+      "view": "NATURAL",
+      "group_variable": "State",
+      "feature": "Wind_Chill(F)",
+      "cramers_v": 0.21933779322596253,
+      "status": "DESCRIPTIVE_ASSOCIATION_ONLY",
+      "expected_cells_below_5": 4.0,
+      "max_minus_min_group_percentage_points": 100.0,
+      "low_sample_group_count": 7,
+      "evidence": "Association only; guard group relationships are partly deterministic by design"
+    },
+    {
+      "partition": "TRAIN",
+      "view": "NATURAL",
+      "group_variable": "State",
+      "feature": "Weather_Condition",
+      "cramers_v": 0.21378108230549758,
+      "status": "DESCRIPTIVE_ASSOCIATION_ONLY",
+      "expected_cells_below_5": 12.0,
+      "max_minus_min_group_percentage_points": 33.01282051282051,
+      "low_sample_group_count": 7,
+      "evidence": "Association only; guard group relationships are partly deterministic by design"
+    }
+  ],
+  "largest_natural_shift": {
+    "feature": "Precipitation(in)",
+    "train_natural_percentage": 60.45466666666667,
+    "validation_natural_percentage": 4.582,
+    "natural_difference_percentage_points": -55.87266666666667,
+    "train_guarded_percentage": 79.96533333333333,
+    "validation_guarded_percentage": 52.014,
+    "guarded_difference_percentage_points": -27.95133333333333,
+    "train_observed_support": 30052,
+    "validation_observed_support": 23993,
+    "difference_direction": "VALIDATION_MINUS_TRAIN"
+  },
+  "largest_guarded_shift": {
+    "feature": "Precipitation(in)",
+    "train_natural_percentage": 60.45466666666667,
+    "validation_natural_percentage": 4.582,
+    "natural_difference_percentage_points": -55.87266666666667,
+    "train_guarded_percentage": 79.96533333333333,
+    "validation_guarded_percentage": 52.014,
+    "guarded_difference_percentage_points": -27.95133333333333,
+    "train_observed_support": 30052,
+    "validation_observed_support": 23993,
+    "difference_direction": "VALIDATION_MINUS_TRAIN"
+  },
+  "generated_tables": [
+    "feature_missingness_analysis",
+    "row_missingness_distribution",
+    "missingness_cause_summary",
+    "natural_missingness_correlation",
+    "guarded_missingness_correlation",
+    "missingness_cooccurrence",
+    "missingness_patterns",
+    "missingness_by_source",
+    "missingness_by_time",
+    "missingness_by_state",
+    "missingness_by_severity",
+    "missingness_mechanism_assessment",
+    "missingness_partition_shift",
+    "imputation_feasibility",
+    "injection_feasibility"
+  ],
+  "generated_figures": [
+    "natural_missingness_matrix.png",
+    "guarded_missingness_matrix.png",
+    "natural_missingness_correlation_heatmap.png",
+    "guarded_missingness_correlation_heatmap.png",
+    "missingness_dendrogram.png",
+    "feature_level_missingness_percentages.png",
+    "row_level_missingness_distribution.png",
+    "missingness_cause_distribution.png",
+    "train_validation_missingness.png",
+    "top_missingness_patterns.png"
+  ],
+  "validation": [
+    {
+      "check": "WORKING_DATASET_V1 LOCKED and guarded source manifest hash preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "All guarded data and metadata checksums match manifest",
+      "status": "PASS"
+    },
+    {
+      "check": "Mask reconstruction, exclusive causes, constant indicator and exact injection fixtures pass",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN row count and 29 candidate columns unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN exclusive causes reconstruct guarded feature missingness",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN no prior or new injected missing cells",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN counts reconcile to TASK07 RAW_29_NATURAL",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN counts reconcile to TASK07 AFTER_TIMESTAMP_GUARD",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN feature-level and row-level missing counts reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN complete and disjoint row-count bins reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN disjoint cause row groups sum to partition size",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION row count and 29 candidate columns unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION exclusive causes reconstruct guarded feature missingness",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION no prior or new injected missing cells",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION counts reconcile to TASK07 RAW_29_NATURAL",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION counts reconcile to TASK07 AFTER_TIMESTAMP_GUARD",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION feature-level and row-level missing counts reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION complete and disjoint row-count bins reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION disjoint cause row groups sum to partition size",
+      "status": "PASS"
+    },
+    {
+      "check": "NATURAL constant indicator correlations explicitly undefined",
+      "status": "PASS"
+    },
+    {
+      "check": "NATURAL pairwise cooccurrence diagonal and symmetry reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "GUARDED constant indicator correlations explicitly undefined",
+      "status": "PASS"
+    },
+    {
+      "check": "GUARDED pairwise cooccurrence diagonal and symmetry reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "Natural and guarded pattern counts each sum to 150000 TRAIN rows",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN metadata source indices align exactly and target associations restricted to TRAIN",
+      "status": "PASS"
+    },
+    {
+      "check": "Prepared natural counts equal stored TASK06 TRAIN/VALIDATION aggregate counts",
+      "status": "PASS"
+    },
+    {
+      "check": "Injection arithmetic uses explicit denominators and excludes timestamp-masked counts",
+      "status": "PASS"
+    },
+    {
+      "check": "Minimum 5% whole-working 29-feature requirement is 124546 TRAIN-only cells",
+      "status": "PASS"
+    },
+    {
+      "check": "Imputer predictor plan excludes targets and metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "All five mandatory missingness plots and five additional plots generated",
+      "status": "PASS"
+    },
+    {
+      "check": "Natural/guarded visualization uses identical 2000 TRAIN rows and column order",
+      "status": "PASS"
+    },
+    {
+      "check": "Protected reports, policies and lock manifest remain byte-identical",
+      "status": "PASS"
+    },
+    {
+      "check": "All guarded data and metadata checksums unchanged after analysis",
+      "status": "PASS"
+    },
+    {
+      "check": "Content access restricted to prepared development artifacts; no TEST/working raw reader",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 34,
+  "failed_checks": 0,
+  "resources": {
+    "execution_seconds": 59.864,
+    "peak_process_ram_bytes": 1260855296,
+    "peak_process_ram_mib": 1202.45,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "source_prepared_manifest_sha256": "e7be02fae56ad4a0c0376ad284f30cf923f5b8cbe8d3912800fc64829bef4c25",
+  "raw_csv_accessed": false,
+  "full_duckdb_accessed": false,
+  "test_content_accessed": false,
+  "raw_partitions_accessed": false,
+  "imputation_executed": false,
+  "injection_executed": false,
+  "encoding_executed": false,
+  "scaling_executed": false,
+  "model_training_executed": false,
+  "planned_35_missingness": "PENDING",
+  "limitations": [
+    "MCAR/MAR/MNAR mechanisms cannot be established from descriptive associations alone.",
+    "Guarded weather correlation is partly imposed by the deterministic timestamp rule.",
+    "Whole-working TEST natural counts are reused from TASK06; TEST guarded missingness remains unmeasured.",
+    "35-feature estimates assume six complete new features and are conditional only.",
+    "All imputation/injection performance, runtime and pilot outcomes are NOT_MEASURED."
+  ]
+}

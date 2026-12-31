@@ -1,0 +1,8 @@
+﻿criterion,observed,status,scope
+Minimum 20000 real records,250000,PASS,WORKING_DATASET
+Minimum 20 candidate model features,29,PASS,BASE_29; planned designs 35/26
+Minimum 30% categorical/preprocessing-required,68.96551724137932,PASS,BASE_29
+Minimum 5% natural missingness,4.376704347826086,FAIL,ALL_46_RAW
+Minimum 5% natural missingness,3.282124137931035,FAIL,BASE_29_CANDIDATES
+Minimum 5% missingness,PENDING,PENDING,PLANNED_35_ENGINEERED_NOT_CREATED
+Minimum 3 classes,4,PASS,ALL_THREE_PARTITIONS

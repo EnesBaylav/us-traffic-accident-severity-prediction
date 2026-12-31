@@ -1,0 +1,5 @@
+﻿Severity,count,percentage,development_population_count,development_population_percentage,full_dataset_percentage_existing,sample_minus_development_pp,sample_minus_full_pp,sample_size,sampling_method,development_population,scope
+1,494,0.494,29491,0.5156392144575507,0.8716688098458748,-0.021639214457550682,-0.3776688098458748,100000,seed42 uniform random priorities without replacement,5719309,DEVELOPMENT_EDA_SAMPLE
+2,75530,75.53,4314063,75.42979405379216,79.6670174941909,0.1002059462078364,-4.1370174941909,100000,seed42 uniform random priorities without replacement,5719309,DEVELOPMENT_EDA_SAMPLE
+3,21328,21.328,1221380,21.355377021944435,16.81250981769304,-0.027377021944435143,4.515490182306959,100000,seed42 uniform random priorities without replacement,5719309,DEVELOPMENT_EDA_SAMPLE
+4,2648,2.648,154375,2.6991897098058524,2.648803878270181,-0.051189709805852246,-0.0008038782701809133,100000,seed42 uniform random priorities without replacement,5719309,DEVELOPMENT_EDA_SAMPLE

@@ -1,0 +1,56 @@
+============================================================
+TASK-23 — FEATURE IMPORTANCE & EXPLAINABILITY
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Analyzed frozen models: 9 / 9 (3 Primary, 3 Real-Only, 3 Secondary; Dummy excluded)
+Explanation evaluation source: Existing guarded VALIDATION (n=50,000 pool; ZERO new TEST inference)
+
+FEATURE IMPORTANCE
+Perceptron top features: State(2.972), Weather_Condition(2.692), Wind_Direction(0.822)
+LightGBM top gain features: Start_Lng(16.4%), Start_Lat(15.2%), State(13.4%) (Geo total=46.4%)
+LightGBM top split features: Start_Lat(14.4%), Start_Lng(14.2%), Hour(10.2%)
+TabNet top global features: Month(0.169), Start_Lat(0.145), Timezone(0.113)
+
+PERMUTATION IMPORTANCE
+Common sample size: 10000 (seed=42, class counts={1: 59, 2: 8664, 3: 1065, 4: 212})
+Actual repeats: 3 shared deterministic repeats
+Top features by model: LGBM:Start_Lng(0.044), Start_Lat(0.041), State(0.027); TabNet:Timezone(0.009), State(0.008), Start_Lat(0.007); Perc:Start_Lng(0.024), State(0.020), Start_Lat(0.014)
+Geography bundle effect: LGBM=+0.0610, TabNet=+0.0276, Perc=+0.0280
+Weather bundle effect: LGBM=+0.0027, TabNet=-0.0049, Perc=+0.0093
+
+SHAP
+Analyzed models: PRIM_LGBM_I20-L02_LGBM_ROS_W025, REF_L18_01_REAL_B0 (native LightGBM TreeSHAP)
+Sample size: 512 uniform VALIDATION + separate minority TP/FN/FP diagnostics
+Additivity checks: PASS (max_dev PRIM=2.04e-14, REF=3.20e-14)
+Top class-specific features: Sev1:['Month', 'Start_Lat'], Sev4:['State', 'Hour'] (raw margin units, signed-first grouped)
+
+TABNET MASKS
+Decision steps: 3 decision steps (Step 0, Step 1, Step 2)
+Mask dimensions: (1000, 35) uniform & (1000, 35) minority
+Sparsity by step: S0:91.7%(2.9 active), S1:92.5%(2.6 active), S2:89.5%(3.7 active)
+Most selected features by step: S0:[State(0.172), No_Exit(0.125)]; S1:[Month_Sin(0.347), Junction(0.287)]; S2:[Start_Lat(0.392), Timezone(0.303)]
+
+CROSS-MODEL COMPARISON
+Top-10 feature overlap: LGBM_Gain vs TabNet_Global=5/10; Perm_LGBM vs Perm_TabNet=6/10
+Rank agreement: Spearman rho: LGBM_Gain vs TabNet_Global=0.267693, LGBM_Gain vs Perm_LGBM=0.256805, Perm_LGBM vs Perm_TabNet=0.578499
+Minority explanation findings: VALIDATION TreeSHAP & TabNet masks show geography/roadway dominance in both TP and FN; descriptive only, not causal proof of TEST failure
+Interpretation limitations: Native importance != permutation != causal effect; high-cardinality & correlation biases; VALIDATION-only scope
+
+ARTIFACTS
+Tables: 11 CSV tables in reports/tables/
+Figures: 12 English 300-DPI PNG figures in reports/figures/explainability/
+Mandatory GBDT vs TabNet figure: reports/figures/explainability/06_gbdt_feature_importance_vs_tabnet_masking.png
+
+RESOURCE USAGE
+Execution time: 201.42s
+Peak RAM: 769.34 MiB
+
+VALIDATION
+Passed checks: 11
+Failed checks: 0
+New model training: NO
+New TEST inference: NO
+TEST-based tuning: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK24
+============================================================

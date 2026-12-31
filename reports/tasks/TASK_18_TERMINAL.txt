@@ -1,0 +1,44 @@
+============================================================
+TASK-18 — LIGHTGBM + OPTUNA
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+LightGBM / Optuna versions: 4.7.0 / 5.1.0
+Completed / planned trials: 30 / 30
+Best trial: #15
+Best hyperparameters: n_est=400, lr=0.1606, depth=6, leaves=28, min_child=10, sub=0.8, col=0.8, a=1.02e-02, l=2.47e-02, gain=0.0
+Selected boosting iterations: 400 (trees=1600)
+Mean temporal CV Macro F1: 0.366768
+Baseline temporal CV Macro F1: 0.348129
+Optimization improvement: +0.018639 (+5.35%)
+
+OUTER VALIDATION
+Eleven experiment Macro F1 scores: L18-01:0.3140, L18-02:0.3129, L18-03:0.3057, L18-04:0.2971, L18-05:0.2758, L18-06:0.3150, L18-07:0.3124, L18-08:0.3158, L18-09:0.3130, L18-10:0.3140, L18-11:0.3137
+Best observed validation strategy: L18-08_ROS (0.315822)
+CV-selected strategy: L18-03_WEIGHT_050
+Best class weighting gamma: 0.50 (L18-03_WEIGHT_050, CV=0.3792)
+Best augmentation method: L18-08_ROS (CV=0.3744)
+
+MINORITY PERFORMANCE
+Severity 1 precision / recall / F1 / TP / FP: L18-01: P=0.021/R=0.003/F1=0.006(TP=1,FP=46); L18-03_WEIGHT_050: P=0.000/R=0.000/F1=0.000(TP=0,FP=115)
+Severity 4 precision / recall / F1: L18-01: P=0.089/R=0.090/F1=0.090; L18-03_WEIGHT_050: P=0.072/R=0.231/F1=0.110
+Class-specific ROC-AUC / AP: C1:AUC=0.654/AP=0.010, C2:AUC=0.696/AP=0.931, C3:AUC=0.751/AP=0.252, C4:AUC=0.735/AP=0.062
+
+COMPARISON
+Historical TASK16 LightGBM: Real-only=0.304781, Real+SMOTENC=0.312788 (untuned)
+TASK17 Perceptron: Best Validation=0.263042 (Real B0), CV=0.293140
+Optimized TASK18 LightGBM: Real-only=0.313957, CV-selected=0.305674, Best observed=0.315822
+Model family winner: NOT_FINALIZED
+
+RESOURCE USAGE
+Optuna search time: 904.71s
+Total model fit time: 1156.54s
+Execution time: 1550.56s
+Peak RAM: 1821.16 MiB
+
+VALIDATION
+Passed checks: 14
+Failed checks: 0
+TEST accessed: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK19
+============================================================

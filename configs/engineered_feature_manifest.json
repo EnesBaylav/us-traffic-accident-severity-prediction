@@ -1,0 +1,137 @@
+{
+  "version": "TASK11_ENGINEERED_V1",
+  "dataset_version": "WORKING_DATASET_V1",
+  "status": "READY_FOR_TASK12",
+  "base_feature_count": 29,
+  "derived_feature_count": 6,
+  "primary_features": [
+    "Start_Lat",
+    "Start_Lng",
+    "State",
+    "Timezone",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Direction",
+    "Wind_Speed(mph)",
+    "Precipitation(in)",
+    "Weather_Condition",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight",
+    "Hour_Sin",
+    "Hour_Cos",
+    "DayOfWeek_Sin",
+    "DayOfWeek_Cos",
+    "Month_Sin",
+    "Month_Cos"
+  ],
+  "no_weather_features": [
+    "Start_Lat",
+    "Start_Lng",
+    "State",
+    "Timezone",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight",
+    "Hour_Sin",
+    "Hour_Cos",
+    "DayOfWeek_Sin",
+    "DayOfWeek_Cos",
+    "Month_Sin",
+    "Month_Cos"
+  ],
+  "primary_pre_encoding_count": 35,
+  "no_weather_pre_encoding_count": 26,
+  "temporal_spec": {
+    "source": "metadata Start_Time, raw_row_index one-to-one join",
+    "timezone_policy": "Recorded timestamps only; no timezone conversion",
+    "hour": "integer 0..23",
+    "weekday": "Monday=0..Sunday=6",
+    "month": "1..12; subtract one before cyclic transform",
+    "formula": "sin/cos(2*pi*component/period); periods 24,7,12",
+    "features": [
+      "Hour_Sin",
+      "Hour_Cos",
+      "DayOfWeek_Sin",
+      "DayOfWeek_Cos",
+      "Month_Sin",
+      "Month_Cos"
+    ],
+    "scaled": false,
+    "added_to_iterative_imputer": false
+  },
+  "source_manifests": {
+    "working_dataset_manifest": "38567f57bad41bff2711871ddfb18b451a6d99c74b196de4f8e7ca5d412450af",
+    "guarded_dataset_manifest": "e7be02fae56ad4a0c0376ad284f30cf923f5b8cbe8d3912800fc64829bef4c25",
+    "injection_experiment_manifest": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+    "imputation_results_manifest": "898e93c85210c6aab42c7e37d6b7cce1e2f04f4cb37046cbc7a6b556a5d11ec1",
+    "imputation_strategy_recommendation": "85876bc94b6994453f5517339dc57ad8263521f211ab2828ef105b09ab882650",
+    "feature_policy": "c9153db72dac15e7518d5b98ebeb9b4ff219fd8fb5801a2394272e0b1bed3e14",
+    "experiment_protocol": "92c57f44f46bde5cc2d0761871180ed92ecff7189922714e88e605832b3d1a48",
+    "outlier_policy": "275ae4735cb2eab6302921050046cb0a0bae56cb4227c7afd4e8ca3e3ac1366d"
+  },
+  "memberships": {
+    "TRAIN": {
+      "path": "data/interim/feature_engineering/train_membership.parquet",
+      "rows": 150000,
+      "columns": 1,
+      "bytes": 180154,
+      "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    "VALIDATION": {
+      "path": "data/interim/feature_engineering/validation_membership.parquet",
+      "rows": 50000,
+      "columns": 1,
+      "bytes": 68794,
+      "sha256": "68de15be7ddeda8997ead6533055714ecca28c52326f74984a221099d0b08011",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        }
+      ]
+    }
+  },
+  "academic_compliance": {
+    "pre_engineering_29": "PASS_PRESERVED",
+    "development_35": "MEASURED_TRAIN_AND_VALIDATION",
+    "whole_working_35": "CONDITIONAL_4.142857_PERCENT_BELOW_5; PENDING_TEST_TEMPORAL_MEASUREMENT_AND_RUBRIC",
+    "extra_masked_cells": 0
+  },
+  "no_test_access": true
+}

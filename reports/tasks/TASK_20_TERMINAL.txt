@@ -1,0 +1,44 @@
+============================================================
+TASK-20 — IMBALANCE & DECISION POLICY
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+New model fits completed: 16 / 16
+OOF candidates: 18 (8 LightGBM + 6 TabNet + 4 New)
+Evaluated decision policies: 540
+Admissible non-identity policies: 15
+
+WEIGHTED AUGMENTATION
+Four experiment CV Macro F1: I20-L01:0.3789, I20-L02:0.3800, I20-T01:0.3165, I20-T02:0.3254
+Four experiment Validation Macro F1: I20-L01:0.3138, I20-L02:0.3107, I20-T01:0.2805, I20-T02:0.2864
+
+DECISION POLICY
+Selected LightGBM model/policy: I20-L02_LGBM_ROS_W025 / P_IDENTITY (NO_ACCEPTABLE_POLICY_GAIN)
+Selected TabNet model/policy: I20-T02_TABNET_ROS_W025 / P_IDENTITY (NO_ACCEPTABLE_POLICY_GAIN)
+Selected Perceptron reference: P17-06_ROS / P_IDENTITY (argmax, CV=0.2953)
+OOF Macro F1 before/after: LGBM 0.3800->0.3800; TabNet 0.3254->0.3254
+Validation Macro F1 before/after: LGBM 0.3107->0.3107; TabNet 0.2864->0.2864
+
+MINORITY QUALITY
+Severity 1 TP/FP before/after: LGBM 0/98->0/98; TabNet 1/517->1/517
+Severity 1 Precision/Recall/F1: LGBM P=0.000/R=0.000/F1=0.000; TabNet P=0.002/R=0.003/F1=0.002
+Severity 4 Precision/Recall/F1: LGBM P=0.070/R=0.234/F1=0.107; TabNet P=0.049/R=0.214/F1=0.080
+Protection criteria: 7 predeclared OOF rules (FPR<=0.01/fold, Prec>=2x prev, fold drop<=0.02)
+
+FINAL TEST PREPARATION
+Primary candidates: PRIM_PERC_P17-06_ROS, PRIM_LGBM_I20-L02_LGBM_ROS_W025, PRIM_TABN_I20-T02_TABNET_ROS_W025
+Secondary candidates: SEC_DEV_L18_08_ROS, SEC_DEV_T19_04_SMOTENC
+Registry locked: YES (10 deduplicated candidates, configs/final_test_candidate_registry.json)
+TEST accessed: NO
+
+RESOURCE USAGE
+Training time: 991.30s
+Policy search time: 70.53s
+Execution time: 1189.34s
+Peak RAM: 1628.44 MiB
+
+VALIDATION
+Passed checks: 12
+Failed checks: 0
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK21
+============================================================

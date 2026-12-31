@@ -1,0 +1,95 @@
+{
+  "version": "FINAL_ACADEMIC_REPORT_V1",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK25",
+  "ready_for_task25": true,
+  "previous_artefacts_modified": false,
+  "new_model_training": false,
+  "new_inference": false,
+  "test_based_tuning": false,
+  "registry_sha256": "9a209c0904f00dab9c5d25b6f60f569c0c96a260ebcf225197692518b93b2e20",
+  "final_outputs": [
+    {
+      "path": "reports/final/FINAL_ACADEMIC_REPORT_EN.md",
+      "exists": true,
+      "bytes": 29142,
+      "sha256": "1120e0199c2320e798647f6a541877ed8b71b6e72059d9a31d5608dbfd7f415c"
+    },
+    {
+      "path": "reports/final/FINAL_ACADEMIC_REPORT_EN.docx",
+      "exists": true,
+      "bytes": 3840117,
+      "sha256": "a89a88ca5d9daf0a9b2e24d50f9aa3afc8b1e659bfeb800b893fda542021f947"
+    },
+    {
+      "path": "reports/final/FINAL_EXECUTIVE_SUMMARY_TR.md",
+      "exists": true,
+      "bytes": 8373,
+      "sha256": "e488bb4a27694ea1257cc793f61ecb4bbec26eef728ddadc3ec309be3878703e"
+    },
+    {
+      "path": "reports/final/ACADEMIC_COMPLIANCE_MATRIX.csv",
+      "exists": true,
+      "bytes": 9868,
+      "sha256": "5ff4997e852ef87116f1c0e57e2c63030c678956e7ff2967bf9f366b7b50b960"
+    },
+    {
+      "path": "reports/final/FINAL_EXPERIMENT_REGISTRY.csv",
+      "exists": true,
+      "bytes": 2485,
+      "sha256": "854effbd6b6bcd8cf101ace645ea6ee9c97f7b0ac4584d20f113f58224731381"
+    },
+    {
+      "path": "reports/final/FINAL_EVIDENCE_REGISTRY.csv",
+      "exists": true,
+      "bytes": 3739,
+      "sha256": "fbd8fffc84a1c26b5d6549b7efb141ee4f75076efe5438d9d4d2e2243615b5f3"
+    },
+    {
+      "path": "reports/final/FINAL_FIGURE_INDEX.csv",
+      "exists": true,
+      "bytes": 5228,
+      "sha256": "06676c0262f28efa40125941b5c0c7f01cf05fa75259523b0b4f2b5052756f2d"
+    },
+    {
+      "path": "reports/final/FINAL_TABLE_INDEX.csv",
+      "exists": true,
+      "bytes": 3424,
+      "sha256": "f97799863962f6e2c6261cc6dea7c36bc9617dc8b7b3649fcba5ecba11bdec4e"
+    },
+    {
+      "path": "reports/final/FINAL_RESOURCE_USAGE.csv",
+      "exists": true,
+      "bytes": 2001,
+      "sha256": "882ea18ab49a7298e69756be7bb4e5b2087d5fd565d674b838b0e38328dced1a"
+    },
+    {
+      "path": "reports/final/VERIFIED_ERRATA.md",
+      "exists": true,
+      "bytes": 3861,
+      "sha256": "e8452b9f1ffc5c25f23871538dcb1aab70950a169c9c7989f2547ac33de50fb8"
+    },
+    {
+      "path": "reports/final/REPRODUCIBILITY_GUIDE.md",
+      "exists": true,
+      "bytes": 5546,
+      "sha256": "c144ec863bbfd171aa137d4764ca43e6a10a4fb35768629c3c828a1f243981ad"
+    },
+    {
+      "path": "reports/final/ORAL_DEFENSE_QA_EN_TR.md",
+      "exists": true,
+      "bytes": 29320,
+      "sha256": "840c6e485aecb3a61ad84b8d516782e47d9a995a929871f5b4be6b4a6fd7a080"
+    },
+    {
+      "path": "reports/final/TASK25_PRESENTATION_BLUEPRINT.md",
+      "exists": true,
+      "bytes": 28749,
+      "sha256": "14c85f214871608adfa2d94715c81569c05c9801f4cc769c1a685cf8f157631c"
+    }
+  ],
+  "implementation_checksums": {
+    "src/24_final_report_builder.py": "1132d3757e0ebc48c1c5c56a11666f1a543bdf5add77e1269922a294b38bf588",
+    "src/final_report_registries.py": "0085b31d8bafda728f81220590f8d45bbf0790db0bc34065ef8069ce856c2837",
+    "src/final_report_documents.py": "9d89b508cb8bb04dc4f77c028b0f1b457d4c5f74b7d264cf3ac5b1b9a72dc283"
+  }
+}

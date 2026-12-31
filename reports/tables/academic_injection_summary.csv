@@ -1,0 +1,2 @@
+﻿experiment_id,train_rows,features,eligible_weather_cells,injected_cells,natural_missing_cells,invalid_to_missing_cells,timestamp_masked_cells,total_train_missing_cells,guarded_plus_injected_percentage,injected_fraction_of_eligible_pool,synthetic_records,imputation_executed,random_seed
+INJ-A0-WORKING29-MCAR,150000,29,424324,124546,211695,0,566379,902620,20.749885057471264,0.29351627529906393,0,False,42

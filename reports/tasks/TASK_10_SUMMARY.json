@@ -1,0 +1,700 @@
+{
+  "task": "TASK-10",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "ready_for_task11": true,
+  "internal_fit_rows": 120000,
+  "internal_evaluation_rows": 30000,
+  "actual_fit_rows": {
+    "MVI-B0": 120000,
+    "MVI-A1": 120000
+  },
+  "reconstruction": [
+    {
+      "method_id": "MVI-B0",
+      "experiment_id": "R1_MCAR_CELL",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.702532376662095,
+      "macro_NRMSE": 1.05978299160309,
+      "aggregation": "Equal feature weights within scenario; no pooling of physical-unit errors",
+      "scenarios": "NOT_ESTIMABLE"
+    },
+    {
+      "method_id": "MVI-B0",
+      "experiment_id": "R2_MAR_CELL",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.7169747874292727,
+      "macro_NRMSE": 1.0762710142900815,
+      "aggregation": "Equal feature weights within scenario; no pooling of physical-unit errors",
+      "scenarios": "NOT_ESTIMABLE"
+    },
+    {
+      "method_id": "MVI-B0",
+      "experiment_id": "R3_WEATHER_BLOCK",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.6962917089182384,
+      "macro_NRMSE": 1.0513947289300505,
+      "aggregation": "Equal feature weights within scenario; no pooling of physical-unit errors",
+      "scenarios": "NOT_ESTIMABLE"
+    },
+    {
+      "method_id": "MVI-A1",
+      "experiment_id": "R1_MCAR_CELL",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.5285088193780183,
+      "macro_NRMSE": 0.8306403182437819,
+      "aggregation": "Equal feature weights within scenario; no pooling of physical-unit errors",
+      "scenarios": "NOT_ESTIMABLE"
+    },
+    {
+      "method_id": "MVI-A1",
+      "experiment_id": "R2_MAR_CELL",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.5414535580454276,
+      "macro_NRMSE": 0.8498834481666078,
+      "aggregation": "Equal feature weights within scenario; no pooling of physical-unit errors",
+      "scenarios": "NOT_ESTIMABLE"
+    },
+    {
+      "method_id": "MVI-A1",
+      "experiment_id": "R3_WEATHER_BLOCK",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.6695166036487867,
+      "macro_NRMSE": 0.9695231274189884,
+      "aggregation": "Equal feature weights within scenario; no pooling of physical-unit errors",
+      "scenarios": "NOT_ESTIMABLE"
+    },
+    {
+      "method_id": "MVI-B0",
+      "experiment_id": "OVERALL_EQUAL_SCENARIO_WEIGHT",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.705266291003202,
+      "macro_NRMSE": 1.0624829116077408,
+      "aggregation": "First equal feature means, then equal weight for each of R1/R2/R3",
+      "scenarios": "3.0"
+    },
+    {
+      "method_id": "MVI-A1",
+      "experiment_id": "OVERALL_EQUAL_SCENARIO_WEIGHT",
+      "numerical_features": 7,
+      "estimable_normalized_features": 7,
+      "macro_NMAE": 0.5798263270240775,
+      "macro_NRMSE": 0.8833489646097927,
+      "aggregation": "First equal feature means, then equal weight for each of R1/R2/R3",
+      "scenarios": "3.0"
+    }
+  ],
+  "recommendation": {
+    "status": "PRELIMINARY_MEASURED_TRADEOFF",
+    "preferred_reconstruction_method": "MVI-A1",
+    "preferred_downstream_method": "MVI-B0",
+    "overall_NRMSE_relative_improvement_percentage": 16.859936761418965,
+    "overall_NMAE_relative_improvement_percentage": 17.78618453473696,
+    "recommendation": "Retain both as controlled alternatives until TASK11/12 and model validation; prefer measured reconstruction winner for reconstruction, downstream winner for this fixed learner. No automatic universal winner.",
+    "convergence": {
+      "MVI-B0": {
+        "reconstruction": "NOT_APPLICABLE_MEDIAN_MODE",
+        "academic_train": "NOT_APPLICABLE_MEDIAN_MODE"
+      },
+      "MVI-A1": {
+        "reconstruction": "CONVERGED_NO_WARNING",
+        "academic_train": "NOT_CONVERGED_MAX_ITER"
+      }
+    },
+    "pilot_convergence": "NOT_CONVERGED_MAX_ITER",
+    "no_weather_control_preserved": true,
+    "suspicious_wind": {
+      "raw_row_index": 2638812,
+      "in_fit": true,
+      "observed_value": 703.1,
+      "action": "Preserve original observed value; never reconstruction truth"
+    },
+    "final_preprocessing_strategy": "TO_BE_VALIDATED_IN_TASK11_12_AND_LATER_MODEL_EXPERIMENTS",
+    "no_truth_based_parameter_retuning": true
+  },
+  "downstream_metrics": [
+    {
+      "method_id": "D0_MAJORITY",
+      "scope": "VALIDATION_ONLY_FIXED_CONTROL",
+      "accuracy": 0.86142,
+      "balanced_accuracy": 0.25,
+      "macro_f1": 0.2313878651781973,
+      "weighted_f1": 0.7972885392872109,
+      "macro_precision": 0.215355,
+      "macro_recall": 0.25,
+      "macro_ovr_roc_auc": 0.5,
+      "macro_average_precision": 0.25,
+      "probability_class_order": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "method_id": "MVI-B0",
+      "scope": "VALIDATION_ONLY_FIXED_CONTROL",
+      "accuracy": 0.78836,
+      "balanced_accuracy": 0.3112800507189554,
+      "macro_f1": 0.31184754763065714,
+      "weighted_f1": 0.7887762503279923,
+      "macro_precision": 0.35704790960012983,
+      "macro_recall": 0.3112800507189554,
+      "macro_ovr_roc_auc": 0.7368327267714614,
+      "macro_average_precision": 0.3188733792486655,
+      "probability_class_order": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "method_id": "MVI-A1",
+      "scope": "VALIDATION_ONLY_FIXED_CONTROL",
+      "accuracy": 0.7899,
+      "balanced_accuracy": 0.3066325513455946,
+      "macro_f1": 0.3041596927091574,
+      "weighted_f1": 0.7897573924120992,
+      "macro_precision": 0.349428137105466,
+      "macro_recall": 0.3066325513455946,
+      "macro_ovr_roc_auc": 0.7401838337963392,
+      "macro_average_precision": 0.31800118432294666,
+      "probability_class_order": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "check": "WORKING_DATASET_V1 locked and frozen experiments ready",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN/academic sources, memberships and frozen masks checksum verified; no truth read",
+      "status": "PASS"
+    },
+    {
+      "check": "Installed IterativeImputer and LightGBM support requested fixed APIs",
+      "status": "PASS"
+    },
+    {
+      "check": "Imputation, bounds, observed preservation, batch equivalence, metric and method gate fixtures pass",
+      "status": "PASS"
+    },
+    {
+      "check": "Method-specific receipt extension remains backward compatible with TASK09 fixtures",
+      "status": "PASS"
+    },
+    {
+      "check": "20000 internal-FIT pilot finite/valid and feasible before full fit",
+      "status": "PASS"
+    },
+    {
+      "check": "Both methods use full identical 120000 internal FIT membership",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly approved nine numerical predictors and 29 features; no target or metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "FIT-only observed STD identical for B0 and A1 normalization",
+      "status": "PASS"
+    },
+    {
+      "check": "All six prediction sets locked before any production truth access",
+      "status": "PASS"
+    },
+    {
+      "check": "All six frozen mask truth sets fully evaluated via receipt gate",
+      "status": "PASS"
+    },
+    {
+      "check": "Categorical predictions identical across methods",
+      "status": "PASS"
+    },
+    {
+      "check": "Downstream imputers fit separately on same full 150000 academic TRAIN membership",
+      "status": "PASS"
+    },
+    {
+      "check": "Temporary TRAIN-only encoder policy/categories/feature order identical",
+      "status": "PASS"
+    },
+    {
+      "check": "Classifier parameters fixed and equal; no class weighting/tuning",
+      "status": "PASS"
+    },
+    {
+      "check": "Every observed cell preserved; no invalid, nonfinite, missing or fractional output",
+      "status": "PASS"
+    },
+    {
+      "check": "All protected prior reports/configs/frozen source manifests preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "Original guarded/academic files, memberships and masks remain byte-identical",
+      "status": "PASS"
+    },
+    {
+      "check": "All other source file stats unchanged including unread academic truth and TEST",
+      "status": "PASS"
+    },
+    {
+      "check": "All ten requested tables and eight figures exist",
+      "status": "PASS"
+    },
+    {
+      "check": "New fitted/prediction/receipt artifacts checksum indexed",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 21,
+  "failed_checks": 0,
+  "pilot": {
+    "status": "FEASIBLE",
+    "fit_rows": 20000,
+    "fit_time_seconds": 1.006033200013917,
+    "numeric_fit_time_seconds": 0.8890911999915261,
+    "convergence": "NOT_CONVERGED_MAX_ITER",
+    "iterations": 10,
+    "warnings": [
+      {
+        "category": "ConvergenceWarning",
+        "message": "[IterativeImputer] Early stopping criterion not reached."
+      }
+    ],
+    "validity": {
+      "rows": 20000,
+      "observed_values_modified": 0,
+      "invalid_imputed_numeric_cells": 0,
+      "nonfinite_imputed_numeric_cells": 0,
+      "invalid_imputed_categories": 0,
+      "fractional_boolean_predictions": 0,
+      "remaining_missing_cells": 0,
+      "imputed_numeric_cells": 86464
+    },
+    "membership": {
+      "path": "data/interim/imputation_evaluation/memberships/pilot_fit_membership.parquet",
+      "rows": 20000,
+      "columns": 1,
+      "bytes": 52140,
+      "sha256": "ab5410d8c4ff794832319fd437ef438aad8c610c316dc8f5e0aa3c48b1f76684",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    "resources": {
+      "execution_seconds": 1.911,
+      "peak_process_ram_bytes": 284434432,
+      "peak_process_ram_mib": 271.26,
+      "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+      "scope": "This Python process, from validator startup through artifact generation"
+    },
+    "truth_opened": false,
+    "parameters": {
+      "method_id": "MVI-A1",
+      "fit_rows": 20000,
+      "feature_columns": [
+        "Start_Lat",
+        "Start_Lng",
+        "State",
+        "Timezone",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Direction",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Weather_Condition",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight"
+      ],
+      "primary_numeric_predictors": [
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)"
+      ],
+      "numeric_medians": {
+        "Start_Lat": 35.837165999999996,
+        "Start_Lng": -88.16284449999999,
+        "Temperature(F)": 66.0,
+        "Wind_Chill(F)": 43.7,
+        "Humidity(%)": 68.0,
+        "Pressure(in)": 30.0,
+        "Visibility(mi)": 10.0,
+        "Wind_Speed(mph)": 8.0,
+        "Precipitation(in)": 0.0
+      },
+      "categorical_modes": {
+        "State": "CA",
+        "Timezone": "US/Eastern",
+        "Wind_Direction": "Calm",
+        "Weather_Condition": "Clear",
+        "Amenity": false,
+        "Bump": false,
+        "Crossing": false,
+        "Give_Way": false,
+        "Junction": false,
+        "No_Exit": false,
+        "Railway": false,
+        "Roundabout": false,
+        "Station": false,
+        "Stop": false,
+        "Traffic_Calming": false,
+        "Traffic_Signal": false,
+        "Sunrise_Sunset": "Day",
+        "Civil_Twilight": "Day",
+        "Nautical_Twilight": "Day",
+        "Astronomical_Twilight": "Day"
+      },
+      "categorical_fit_domains": {
+        "State": [
+          "AL",
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DC",
+          "DE",
+          "FL",
+          "GA",
+          "IA",
+          "ID",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "ME",
+          "MI",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "NC",
+          "ND",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ],
+        "Timezone": [
+          "US/Central",
+          "US/Eastern",
+          "US/Mountain",
+          "US/Pacific"
+        ],
+        "Wind_Direction": [
+          "CALM",
+          "Calm",
+          "E",
+          "ENE",
+          "ESE",
+          "East",
+          "N",
+          "NE",
+          "NNE",
+          "NNW",
+          "NW",
+          "North",
+          "S",
+          "SE",
+          "SSE",
+          "SSW",
+          "SW",
+          "South",
+          "VAR",
+          "Variable",
+          "W",
+          "WNW",
+          "WSW",
+          "West"
+        ],
+        "Weather_Condition": [
+          "Blowing Snow",
+          "Clear",
+          "Cloudy",
+          "Cloudy / Windy",
+          "Drizzle",
+          "Fair",
+          "Fair / Windy",
+          "Fog",
+          "Funnel Cloud",
+          "Haze",
+          "Heavy Rain",
+          "Heavy Snow",
+          "Heavy T-Storm",
+          "Heavy T-Storm / Windy",
+          "Heavy Thunderstorms and Rain",
+          "Light Drizzle",
+          "Light Freezing Drizzle",
+          "Light Freezing Fog",
+          "Light Freezing Rain",
+          "Light Rain",
+          "Light Rain / Windy",
+          "Light Rain with Thunder",
+          "Light Snow",
+          "Light Thunderstorms and Rain",
+          "Mist",
+          "Mostly Cloudy",
+          "Mostly Cloudy / Windy",
+          "Overcast",
+          "Partly Cloudy",
+          "Partly Cloudy / Windy",
+          "Patches of Fog",
+          "Rain",
+          "Rain Showers",
+          "Sand / Dust Whirlwinds / Windy",
+          "Scattered Clouds",
+          "Shallow Fog",
+          "Showers in the Vicinity",
+          "Smoke",
+          "Snow",
+          "T-Storm",
+          "Thunder",
+          "Thunder in the Vicinity",
+          "Thunderstorm",
+          "Thunderstorms and Rain"
+        ],
+        "Amenity": [
+          false,
+          true
+        ],
+        "Bump": [
+          false,
+          true
+        ],
+        "Crossing": [
+          false,
+          true
+        ],
+        "Give_Way": [
+          false,
+          true
+        ],
+        "Junction": [
+          false,
+          true
+        ],
+        "No_Exit": [
+          false,
+          true
+        ],
+        "Railway": [
+          false,
+          true
+        ],
+        "Roundabout": [
+          false,
+          true
+        ],
+        "Station": [
+          false,
+          true
+        ],
+        "Stop": [
+          false,
+          true
+        ],
+        "Traffic_Calming": [
+          false,
+          true
+        ],
+        "Traffic_Signal": [
+          false,
+          true
+        ],
+        "Sunrise_Sunset": [
+          "Day",
+          "Night"
+        ],
+        "Civil_Twilight": [
+          "Day",
+          "Night"
+        ],
+        "Nautical_Twilight": [
+          "Day",
+          "Night"
+        ],
+        "Astronomical_Twilight": [
+          "Day",
+          "Night"
+        ]
+      },
+      "fit_observed_std": {
+        "Start_Lat": 4.963921247052408,
+        "Start_Lng": 17.08246253042587,
+        "Temperature(F)": 18.807617460982048,
+        "Wind_Chill(F)": 27.072001540916478,
+        "Humidity(%)": 22.568465495162272,
+        "Pressure(in)": 0.6090179128632812,
+        "Visibility(mi)": 3.026206392683904,
+        "Wind_Speed(mph)": 4.624891390028695,
+        "Precipitation(in)": 0.2874682730796051
+      },
+      "iterations": 10,
+      "convergence_status": "NOT_CONVERGED_MAX_ITER",
+      "warnings": [
+        {
+          "category": "ConvergenceWarning",
+          "message": "[IterativeImputer] Early stopping criterion not reached."
+        }
+      ],
+      "pressure_imputed_lower_bound": 1e-06,
+      "observed_policy": "Preserve exactly; including suspicious 703.1 mph",
+      "numeric_configuration": {
+        "add_indicator": "False",
+        "estimator": "BayesianRidge()",
+        "fill_value": "None",
+        "imputation_order": "'ascending'",
+        "initial_strategy": "'median'",
+        "keep_empty_features": "True",
+        "max_iter": "10",
+        "max_value": "array([ 90., 180.,  inf,  inf, 100.,  inf,  inf,  inf,  inf])",
+        "min_value": "array([-9.0e+01, -1.8e+02,     -inf,     -inf,  0.0e+00,  1.0e-06,\n        0.0e+00,  0.0e+00,  0.0e+00])",
+        "missing_values": "nan",
+        "n_nearest_features": "None",
+        "random_state": "42",
+        "sample_posterior": "False",
+        "skip_complete": "False",
+        "tol": "0.001",
+        "verbose": "0"
+      },
+      "imputation_semantics": "MICE-style deterministic single imputation, not pooled multiple imputation"
+    }
+  },
+  "resources": {
+    "execution_seconds": 11.787,
+    "peak_process_ram_bytes": 537911296,
+    "peak_process_ram_mib": 512.99,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "method_resources": {
+    "MVI-B0": {
+      "reconstruction": {
+        "execution_seconds": 2.85,
+        "peak_process_ram_bytes": 325799936,
+        "peak_process_ram_mib": 310.71,
+        "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+        "scope": "This Python process, from validator startup through artifact generation"
+      },
+      "downstream": {
+        "execution_seconds": 8.198,
+        "peak_process_ram_bytes": 488083456,
+        "peak_process_ram_mib": 465.47,
+        "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+        "scope": "This Python process, from validator startup through artifact generation"
+      }
+    },
+    "MVI-A1": {
+      "reconstruction": {
+        "execution_seconds": 5.646,
+        "peak_process_ram_bytes": 326795264,
+        "peak_process_ram_mib": 311.66,
+        "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+        "scope": "This Python process, from validator startup through artifact generation"
+      },
+      "downstream": {
+        "execution_seconds": 15.174,
+        "peak_process_ram_bytes": 494673920,
+        "peak_process_ram_mib": 471.76,
+        "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+        "scope": "This Python process, from validator startup through artifact generation"
+      }
+    }
+  },
+  "generated_tables": [
+    "imputation_reconstruction_metrics",
+    "imputation_scenario_comparison",
+    "imputation_feature_improvement",
+    "imputation_categorical_metrics",
+    "imputation_validity_summary",
+    "imputation_distribution_summary",
+    "imputation_computational_comparison",
+    "imputation_downstream_metrics",
+    "imputation_downstream_per_class",
+    "imputation_method_decision"
+  ],
+  "generated_figures": [
+    "mae_rmse_comparison_by_feature.png",
+    "normalized_reconstruction_error_by_scenario.png",
+    "imputation_error_improvement_heatmap.png",
+    "observed_vs_imputed_distributions.png",
+    "weather_block_reconstruction_comparison.png",
+    "categorical_reconstruction_accuracy.png",
+    "imputation_runtime_comparison.png",
+    "downstream_validation_performance.png"
+  ],
+  "imputation_executed": true,
+  "downstream_classifier_training_executed": true,
+  "hyperparameter_tuning_executed": false,
+  "new_injection_executed": false,
+  "test_accessed": false,
+  "academic_truth_accessed": false,
+  "limitations": [
+    "Reconstruction covers eligible observed weather only; it cannot validate unavailable historical weather.",
+    "Pilot convergence differs from full fits and is reported as measured, not silently relabeled.",
+    "703.1 mph is preserved and excluded from truth; sensitivity may be evaluated separately later.",
+    "Downstream results describe one fixed learner and validation period, not a final model selection or TEST result.",
+    "35-feature engineered compliance remains PENDING; temporary encoding is not TASK11 completion."
+  ],
+  "controller_resource_scope": "Current successful parent invocation only; method-specific child fits/transforms retain their original measured times and RAM. Overall multi-invocation wall time NOT_MEASURED."
+}

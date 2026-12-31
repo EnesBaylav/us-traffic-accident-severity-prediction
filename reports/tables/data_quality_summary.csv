@@ -1,0 +1,15 @@
+﻿metric,value
+raw_rows,7728394
+exact_groups,0
+exact_excess,0
+duplicate_id_groups,0
+confirmed_repeated_record_groups,0
+strong_candidate_groups,410466
+strong_candidate_rows,950503
+boundary_relaxed_pairs,0
+development_conflict_groups_by_category,"[{""category"": ""CONFIRMED_NON_TARGET_RECORD_IDENTITY"", ""group_count"": 0}, {""category"": ""POTENTIAL_REPEATED_INCIDENT"", ""group_count"": 21364}, {""category"": ""DUPLICATE_ID_LABEL_DISAGREEMENT_UNVERIFIED"", ""group_count"": 0}]"
+hard_invalid_unique_numeric_cells,3
+suspicious_rule_hits,249
+invalid_categorical_cells,0
+invalid_boolean_cells,0
+proposed_unique_excluded_rows,0

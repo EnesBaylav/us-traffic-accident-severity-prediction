@@ -1,0 +1,94 @@
+﻿record_type,experiment_id,feature,eligible_cells,injected_cells,realized_masking_percentage,remaining_eligible_cells,remaining_observed_cells,original_observed_cells,denominator,latitude_band,mean_sampling_weight
+FEATURE_SUPPORT,R1_MCAR_CELL,Temperature(F),14752,1475,9.998644251626898,13277.0,13277.0,14752.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R1_MCAR_CELL,Wind_Chill(F),14614,1461,9.997262898590392,13153.0,13153.0,14614.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R1_MCAR_CELL,Humidity(%),14724,1472,9.997283346916598,13252.0,13252.0,14724.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R1_MCAR_CELL,Pressure(in),14792,1479,9.998647917793402,13313.0,13313.0,14792.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R1_MCAR_CELL,Visibility(mi),14731,1473,9.999321159459642,13258.0,13258.0,14731.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R1_MCAR_CELL,Wind_Speed(mph),14652,1465,9.998634998634998,13187.0,13187.0,14652.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R1_MCAR_CELL,Precipitation(in),14176,1417,9.99576749435666,12759.0,12759.0,14176.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Temperature(F),14752,1475,9.998644251626898,13277.0,13277.0,14752.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Wind_Chill(F),14614,1461,9.997262898590392,13153.0,13153.0,14614.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Humidity(%),14724,1472,9.997283346916598,13252.0,13252.0,14724.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Pressure(in),14792,1479,9.998647917793402,13313.0,13313.0,14792.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Visibility(mi),14731,1473,9.999321159459642,13258.0,13258.0,14731.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Wind_Speed(mph),14652,1465,9.998634998634998,13187.0,13187.0,14652.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R2_MAR_CELL,Precipitation(in),14176,1417,9.99576749435666,12759.0,12759.0,14176.0,Eligible observed feature cells,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Temperature(F),13899,1389,9.993524714008204,12510.0,13363.0,14752.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Wind_Chill(F),13899,1389,9.993524714008204,12510.0,13225.0,14614.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Humidity(%),13899,1389,9.993524714008204,12510.0,13335.0,14724.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Pressure(in),13899,1389,9.993524714008204,12510.0,13403.0,14792.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Visibility(mi),13899,1389,9.993524714008204,12510.0,13342.0,14731.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Wind_Direction,13899,1389,9.993524714008204,12510.0,13263.0,14652.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Wind_Speed(mph),13899,1389,9.993524714008204,12510.0,13263.0,14652.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Precipitation(in),13899,1389,9.993524714008204,12510.0,12787.0,14176.0,Complete nine-weather eligible records,N/A,N/A
+FEATURE_SUPPORT,R3_WEATHER_BLOCK,Weather_Condition,13899,1389,9.993524714008204,12510.0,13345.0,14734.0,Complete nine-weather eligible records,N/A,N/A
+LATITUDE_BAND,R1_MCAR_CELL,Temperature(F),1123,110,9.79519145146928,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Temperature(F),5222,524,10.034469551895825,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Temperature(F),4584,452,9.860383944153575,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Temperature(F),3095,309,9.983844911147012,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Temperature(F),728,80,10.989010989010987,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Chill(F),1122,135,12.032085561497324,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Chill(F),5188,504,9.714726291441789,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Chill(F),4514,455,10.079751883030571,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Chill(F),3079,292,9.4835985709646,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Chill(F),711,75,10.548523206751057,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Humidity(%),1121,115,10.258697591436215,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Humidity(%),5207,527,10.120990973689263,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Humidity(%),4581,459,10.019646365422396,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Humidity(%),3091,297,9.608540925266905,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Humidity(%),724,74,10.220994475138122,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Pressure(in),1124,117,10.409252669039146,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Pressure(in),5243,545,10.39481213045966,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Pressure(in),4601,453,9.845685720495544,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Pressure(in),3095,299,9.660743134087236,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Pressure(in),729,65,8.916323731138545,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Visibility(mi),1124,112,9.9644128113879,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Visibility(mi),5253,483,9.194745859508853,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Visibility(mi),4534,467,10.299955888839875,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Visibility(mi),3090,329,10.647249190938512,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Visibility(mi),730,82,11.232876712328768,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Speed(mph),1123,110,9.79519145146928,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Speed(mph),5213,521,9.99424515633992,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Speed(mph),4521,469,10.373811103738111,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Speed(mph),3082,302,9.798831927319922,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Wind_Speed(mph),713,63,8.835904628330995,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Precipitation(in),1114,117,10.502692998204669,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Precipitation(in),4974,483,9.71049457177322,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Precipitation(in),4275,447,10.456140350877194,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Precipitation(in),3083,298,9.665909828089523,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",1.0
+LATITUDE_BAND,R1_MCAR_CELL,Precipitation(in),730,72,9.863013698630136,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",1.0
+LATITUDE_BAND,R2_MAR_CELL,Temperature(F),1123,78,6.945681211041852,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.0946064378747407
+LATITUDE_BAND,R2_MAR_CELL,Temperature(F),5222,458,8.77058598238223,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.7786390474913825
+LATITUDE_BAND,R2_MAR_CELL,Temperature(F),4584,442,9.642233856893542,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.3431201246364166
+LATITUDE_BAND,R2_MAR_CELL,Temperature(F),3095,375,12.116316639741518,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.9443252734948846
+LATITUDE_BAND,R2_MAR_CELL,Temperature(F),728,122,16.75824175824176,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.469862190476191
+LATITUDE_BAND,R2_MAR_CELL,Wind_Chill(F),1122,73,6.506238859180035,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.0945725790849674
+LATITUDE_BAND,R2_MAR_CELL,Wind_Chill(F),5188,448,8.635312259059369,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.778580269596505
+LATITUDE_BAND,R2_MAR_CELL,Wind_Chill(F),4514,447,9.902525476295969,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.340573828238074
+LATITUDE_BAND,R2_MAR_CELL,Wind_Chill(F),3079,382,12.406625527768757,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.945039118848111
+LATITUDE_BAND,R2_MAR_CELL,Wind_Chill(F),711,111,15.61181434599156,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.472543455789968
+LATITUDE_BAND,R2_MAR_CELL,Humidity(%),1121,63,5.619982158786797,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.0948921824561406
+LATITUDE_BAND,R2_MAR_CELL,Humidity(%),5207,447,8.584597657000192,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.7785473819857884
+LATITUDE_BAND,R2_MAR_CELL,Humidity(%),4581,478,10.434402968784108,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.343022825409299
+LATITUDE_BAND,R2_MAR_CELL,Humidity(%),3091,380,12.29375606599806,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.9438693399331393
+LATITUDE_BAND,R2_MAR_CELL,Humidity(%),724,104,14.3646408839779,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.469299886003683
+LATITUDE_BAND,R2_MAR_CELL,Pressure(in),1124,80,7.117437722419929,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.094647172123369
+LATITUDE_BAND,R2_MAR_CELL,Pressure(in),5243,460,8.773602899103567,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.7790878560366203
+LATITUDE_BAND,R2_MAR_CELL,Pressure(in),4601,475,10.323842642903715,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.343445365819025
+LATITUDE_BAND,R2_MAR_CELL,Pressure(in),3095,386,12.47172859450727,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.9440473827894458
+LATITUDE_BAND,R2_MAR_CELL,Pressure(in),729,78,10.699588477366255,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.469794154549612
+LATITUDE_BAND,R2_MAR_CELL,Visibility(mi),1124,78,6.93950177935943,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.094647172123369
+LATITUDE_BAND,R2_MAR_CELL,Visibility(mi),5253,448,8.528459927660384,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.779193670537471
+LATITUDE_BAND,R2_MAR_CELL,Visibility(mi),4534,487,10.74106749007499,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.3407768618438465
+LATITUDE_BAND,R2_MAR_CELL,Visibility(mi),3090,364,11.779935275080906,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.944077613937433
+LATITUDE_BAND,R2_MAR_CELL,Visibility(mi),730,96,13.150684931506849,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.469608096803653
+LATITUDE_BAND,R2_MAR_CELL,Wind_Speed(mph),1123,64,5.699020480854853,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.0946133797566047
+LATITUDE_BAND,R2_MAR_CELL,Wind_Speed(mph),5213,464,8.900824860924612,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.7790874837777357
+LATITUDE_BAND,R2_MAR_CELL,Wind_Speed(mph),4521,449,9.931431099314311,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.340865131755512
+LATITUDE_BAND,R2_MAR_CELL,Wind_Speed(mph),3082,392,12.7190136275146,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.9449188740211993
+LATITUDE_BAND,R2_MAR_CELL,Wind_Speed(mph),713,96,13.464235624123422,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.472275782702197
+LATITUDE_BAND,R2_MAR_CELL,Precipitation(in),1114,72,6.4631956912028725,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"[-90,30]",2.0938523046080197
+LATITUDE_BAND,R2_MAR_CELL,Precipitation(in),4974,443,8.906312826698834,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(30,35]",2.777115651574856
+LATITUDE_BAND,R2_MAR_CELL,Precipitation(in),4275,448,10.47953216374269,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(35,40]",3.3355168084522417
+LATITUDE_BAND,R2_MAR_CELL,Precipitation(in),3083,371,12.033733376581251,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(40,45]",3.944552578527409
+LATITUDE_BAND,R2_MAR_CELL,Precipitation(in),730,83,11.36986301369863,N/A,N/A,N/A,Eligible feature cells within fixed latitude band; counts sum to feature budget,"(45,90]",4.469608096803653

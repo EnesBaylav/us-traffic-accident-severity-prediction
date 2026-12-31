@@ -1,0 +1,55 @@
+============================================================
+TASK-11 — ENCODING, SCALING & FEATURE ENGINEERING
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Train / Validation rows: 150000 / 50000
+Base features: 29
+Derived temporal features: 6
+Primary pre-encoding features: 35
+No-Weather pre-encoding features: 26
+
+ENCODING
+Categorical features: 8
+Boolean features: 12
+One-hot output columns (nominal only): 155
+Primary OHE representation columns: 182
+TabNet representation columns: 35; No-Weather: 26
+Unknown validation State: 0 (0.0000%)
+Unknown validation Timezone: 0 (0.0000%)
+Unknown validation Wind_Direction: 0 (0.0000%)
+Unknown validation Weather_Condition: 4 (0.0080%)
+Unknown validation Sunrise_Sunset: 0 (0.0000%)
+Unknown validation Civil_Twilight: 0 (0.0000%)
+Unknown validation Nautical_Twilight: 0 (0.0000%)
+Unknown validation Astronomical_Twilight: 0 (0.0000%)
+
+SCALING
+Numerical features scaled: 9 primary; 2 No-Weather
+StandardScaler artifacts: 3 (B0, A1, independent No-Weather)
+RobustScaler+fallback artifacts: 3 (B0, A1, independent No-Weather)
+MVI-B0 zero/small-IQR fallback: ['Temperature(F)', 'Wind_Chill(F)', 'Humidity(%)', 'Pressure(in)', 'Visibility(mi)', 'Wind_Speed(mph)', 'Precipitation(in)']; constant: []
+MVI-A1 zero/small-IQR fallback: []; constant: []
+Invalid transformed values: 0
+
+ACADEMIC COMPLIANCE
+29-feature natural + injected percentage: 5.000000% PASS (prior aggregate)
+35-feature development all-cause missingness: 16.188814%
+35-feature development natural+injected: 4.987986%
+35-feature whole-working compliance: CONDITIONAL 4.142857%; PENDING, below 5% if TEST temporal complete
+Additional injection executed: NO
+
+VALIDATION
+Passed checks: 180
+Failed checks: 0
+Test content accessed: NO
+Original data modified: NO
+Model training executed: NO
+Synthetic data generated: NO
+
+RESOURCE USAGE
+Execution seconds to output reporting: 42.913
+Peak controller RAM MiB: 651.49
+Method-specific peak RAM: NOT_MEASURED
+TASK12 executed: NO
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK12
+============================================================

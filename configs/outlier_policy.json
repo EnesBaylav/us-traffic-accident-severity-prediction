@@ -1,0 +1,130 @@
+{
+  "version": "TASK07_OUTLIER_V1",
+  "fit_partition": "TRAIN",
+  "fit_view": "GUARDED_TRAIN_VIEW",
+  "quantile_interpolation": "linear",
+  "multiplier": 1.5,
+  "definition": "x < lower_fence OR x > upper_fence; equality and missing values excluded",
+  "thresholds": {
+    "Start_Lat": {
+      "Q1": 33.60634,
+      "median": 35.870861,
+      "Q3": 40.326504,
+      "IQR": 6.720163999999997,
+      "lower_fence": 23.526094000000008,
+      "upper_fence": 50.406749999999995,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Start_Lng": {
+      "Q1": -117.43369425,
+      "median": -91.024429,
+      "Q3": -80.90356775000001,
+      "IQR": 36.530126499999994,
+      "lower_fence": -172.228884,
+      "upper_fence": -26.108378000000016,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Temperature(F)": {
+      "Q1": 48.9,
+      "median": 63.0,
+      "Q3": 75.0,
+      "IQR": 26.1,
+      "lower_fence": 9.749999999999993,
+      "upper_fence": 114.15,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Wind_Chill(F)": {
+      "Q1": 33.0,
+      "median": 54.0,
+      "Q3": 70.0,
+      "IQR": 37.0,
+      "lower_fence": -22.5,
+      "upper_fence": 125.5,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Humidity(%)": {
+      "Q1": 49.0,
+      "median": 68.0,
+      "Q3": 85.0,
+      "IQR": 36.0,
+      "lower_fence": -5.0,
+      "upper_fence": 139.0,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Pressure(in)": {
+      "Q1": 29.77,
+      "median": 29.96,
+      "Q3": 30.1,
+      "IQR": 0.33000000000000185,
+      "lower_fence": 29.275,
+      "upper_fence": 30.595000000000006,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Visibility(mi)": {
+      "Q1": 10.0,
+      "median": 10.0,
+      "Q3": 10.0,
+      "IQR": 0.0,
+      "lower_fence": 10.0,
+      "upper_fence": 10.0,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Wind_Speed(mph)": {
+      "Q1": 4.6,
+      "median": 7.0,
+      "Q3": 10.4,
+      "IQR": 5.800000000000001,
+      "lower_fence": -4.100000000000001,
+      "upper_fence": 19.1,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    },
+    "Precipitation(in)": {
+      "Q1": 0.0,
+      "median": 0.0,
+      "Q3": 0.0,
+      "IQR": 0.0,
+      "lower_fence": 0.0,
+      "upper_fence": 0.0,
+      "fit_partition": "TRAIN",
+      "fit_view": "GUARDED_TRAIN_VIEW",
+      "interpolation": "linear"
+    }
+  },
+  "validation": "Apply frozen TRAIN thresholds; no refit",
+  "test": "No test content accessed or prepared in TASK07",
+  "zero_iqr": "Flag observed deviations from Q1=Q3 diagnostically; retain values and rows",
+  "statistical_outlier_action": "KEEP",
+  "suspicious_action": "KEEP unless independently blocked by timestamp guard",
+  "physical_invalid_action": "Convert only established TASK05 hard-invalid cells to missing",
+  "valid_extreme_definition": "Operational candidate: passes declared hard bounds, not suspicious, falls outside TRAIN IQR; genuine measurement not established",
+  "prohibited": [
+    "winsorization",
+    "clipping",
+    "outlier row removal",
+    "target changes",
+    "new distribution-derived hard-invalid bounds"
+  ],
+  "future_option": "Evaluate RobustScaler later with train/fold-train fit; not applied here",
+  "missingness_priority": [
+    "NATURAL_MISSING",
+    "INVALID_TO_MISSING",
+    "TIMESTAMP_MASKED"
+  ],
+  "injected_missing": false
+}

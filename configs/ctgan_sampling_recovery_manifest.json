@@ -1,0 +1,1696 @@
+{
+  "version": "SYN_CTGAN_V1_SAMPLING_EXTENSION",
+  "experiment_id": "SYN-CTGAN-V1-SAMPLING-EXTENSION",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK15",
+  "ready_for_task15": true,
+  "original_task14_manifest": "configs/ctgan_generation_manifest.json",
+  "original_task14_status": "PARTIAL",
+  "generators_retrained": 0,
+  "recovery_seed": 43,
+  "max_batch_size": 5000,
+  "scope_time_limit_seconds": 600.0,
+  "recovery_plan": {
+    "FULL_TRAIN": {
+      "additional_target": 570,
+      "max_candidates": 100000,
+      "target_total_sev1": 2524,
+      "target_sev4": 9232
+    },
+    "FOLD_1": {
+      "additional_target": 96,
+      "max_candidates": 300000,
+      "target_total_sev1": 100,
+      "target_sev4": 4060
+    },
+    "FOLD_2": {
+      "additional_target": 117,
+      "max_candidates": 500000,
+      "target_total_sev1": 120,
+      "target_sev4": 5686
+    },
+    "FOLD_3": {
+      "additional_target": 126,
+      "max_candidates": 800000,
+      "target_total_sev1": 128,
+      "target_sev4": 7588
+    }
+  },
+  "future_comparison_contract": {
+    "original_ctgan_v1_role": "partial_generation_baseline",
+    "extended_ctgan_v1_role": "matched_budget_augmentation_candidate",
+    "smotenc_equal_budget_comparison_candidate": "SYN-CTGAN-V1-SAMPLING-EXTENSION",
+    "caveat": "Matching augmentation counts does not eliminate structural differences from CTGAN's 30,000 fit cap or heavy rejection sampling.",
+    "future_utility_budget_contract": "configs/synthetic_utility_budget.json (unchanged, 8000 rows, not generated)"
+  },
+  "scopes": {
+    "FULL_TRAIN": {
+      "status": "COMPLETE",
+      "original_generator_checksum": "ca740a4ebfaf331f2af82c0d1de29b7150ad044f53db45e46cbc8cc07ca592fc",
+      "fit_membership_checksum": "81b230b895e63c986b369441cbeec523b3c07125fd900df747efceee7e1917e0",
+      "source_pipeline_checksum": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "recovery_only_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/recovery_only/full_train_recovery_sev1.parquet",
+        "rows": 570,
+        "columns": 34,
+        "bytes": 49464,
+        "sha256": "2fdb405a010fcfcf633dccaaa133992a45812ce164bd0515046a48fc76c266be",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "extended_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/full_train_extended_synthetic.parquet",
+        "rows": 11756,
+        "columns": 34,
+        "bytes": 837498,
+        "sha256": "5f9a833adb34f2b76e5afbb2a33cffbbf19a58a905e0f93ff2cd88acb3ca8ae7",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "recovery_provenance_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/provenance/full_train_recovery_provenance.parquet",
+        "rows": 570,
+        "columns": 13,
+        "bytes": 4912,
+        "sha256": "a4533ecf57878296be3d35efec80712c0e7e1f58f5146e8b77e5e654f8470a31",
+        "schema": [
+          {
+            "name": "experiment_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "method",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "original_generator_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fit_membership_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "source_pipeline_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "scope",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "actual_generated_severity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "recovery_seed",
+            "type": "BIGINT"
+          },
+          {
+            "name": "sampling_batch_identity",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "exact_donor_ancestry",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "weather_observation_status",
+            "type": "VARCHAR"
+          }
+        ]
+      },
+      "recovery_acceptance": {
+        "scope": "FULL_TRAIN",
+        "target_class": 1,
+        "additional_target": 570,
+        "max_additional_candidates": 100000,
+        "generated_candidate_rows": 40000,
+        "rejected_wrong_class_rows": 38973,
+        "rejected_invalid_domain_rows": 442,
+        "valid_candidates": 585,
+        "accepted_final_rows": 570,
+        "unused_valid_surplus": 15,
+        "acceptance_rate": 0.014625,
+        "remaining_shortfall": 0,
+        "sampling_batches": 8,
+        "sampling_seconds": 2.5032,
+        "timed_out": false
+      },
+      "prefix_replay_scope": "FIRST_5000_CANDIDATE_BATCH_PREFIX",
+      "prefix_replay_exact": true,
+      "representations": [
+        {
+          "scope": "FULL_TRAIN",
+          "representation": "P1_PERCEPTRON",
+          "rows": 11756,
+          "columns": 182
+        },
+        {
+          "scope": "FULL_TRAIN",
+          "representation": "P2_LIGHTGBM",
+          "rows": 11756,
+          "columns": 182
+        },
+        {
+          "scope": "FULL_TRAIN",
+          "representation": "P3_TABNET",
+          "rows": 11756,
+          "columns": 35
+        }
+      ]
+    },
+    "FOLD_1": {
+      "status": "COMPLETE",
+      "original_generator_checksum": "4a2789107a88da05afed5ef759e3eda9d4ec04b722008842a065cde12f78e723",
+      "fit_membership_checksum": "2cbd35578afab773e027d9b8113e6bbf41b114765d401c3c115a9d0c1560950f",
+      "source_pipeline_checksum": "973db835da4bec7a327770fcfc1f1f72d5ea0e4287fe5edded2faac2ffbff1fa",
+      "recovery_only_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/recovery_only/fold_1_recovery_sev1.parquet",
+        "rows": 96,
+        "columns": 34,
+        "bytes": 15007,
+        "sha256": "e3d18b3c89f7c8d20810d640cffaa93b0a9fe01e353d4acfb81236ae0ecf4be5",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "extended_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/fold_1_extended_synthetic.parquet",
+        "rows": 4160,
+        "columns": 34,
+        "bytes": 299639,
+        "sha256": "6266f834ac83a2360d887307388af8159f759c227a1aafa1070b8a547a572bac",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "recovery_provenance_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/provenance/fold_1_recovery_provenance.parquet",
+        "rows": 96,
+        "columns": 13,
+        "bytes": 4618,
+        "sha256": "66e1423ed0aedbbd4a41318dd3380553473584408eb8c47a6b7fe32a93664e2c",
+        "schema": [
+          {
+            "name": "experiment_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "method",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "original_generator_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fit_membership_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "source_pipeline_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "scope",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "actual_generated_severity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "recovery_seed",
+            "type": "BIGINT"
+          },
+          {
+            "name": "sampling_batch_identity",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "exact_donor_ancestry",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "weather_observation_status",
+            "type": "VARCHAR"
+          }
+        ]
+      },
+      "recovery_acceptance": {
+        "scope": "FOLD_1",
+        "target_class": 1,
+        "additional_target": 96,
+        "max_additional_candidates": 300000,
+        "generated_candidate_rows": 245000,
+        "rejected_wrong_class_rows": 244893,
+        "rejected_invalid_domain_rows": 11,
+        "valid_candidates": 96,
+        "accepted_final_rows": 96,
+        "unused_valid_surplus": 0,
+        "acceptance_rate": 0.000392,
+        "remaining_shortfall": 0,
+        "sampling_batches": 49,
+        "sampling_seconds": 22.6191,
+        "timed_out": false
+      },
+      "prefix_replay_scope": "FIRST_5000_CANDIDATE_BATCH_PREFIX",
+      "prefix_replay_exact": true,
+      "representations": [
+        {
+          "scope": "FOLD_1",
+          "representation": "P1_PERCEPTRON",
+          "rows": 4160,
+          "columns": 153
+        },
+        {
+          "scope": "FOLD_1",
+          "representation": "P2_LIGHTGBM",
+          "rows": 4160,
+          "columns": 153
+        },
+        {
+          "scope": "FOLD_1",
+          "representation": "P3_TABNET",
+          "rows": 4160,
+          "columns": 35
+        }
+      ]
+    },
+    "FOLD_2": {
+      "status": "COMPLETE",
+      "original_generator_checksum": "0e9ebca8dd714319357120cfe573ca2e61d45f22051adaa5c27f51ce2a5d816d",
+      "fit_membership_checksum": "8edff13ac8e14ccba0fa52bfdb8651c18ea0055dc0abb9daa485fd9209a8fb6e",
+      "source_pipeline_checksum": "938bd1f313a69d7ea8e230304febec105cd0f070a6f9613b84d3c33c59e404f1",
+      "recovery_only_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/recovery_only/fold_2_recovery_sev1.parquet",
+        "rows": 117,
+        "columns": 34,
+        "bytes": 16504,
+        "sha256": "bab9c9a53e298677dea40c29afcd02f7dfe6d76751d5de8151f7ec7b7ad78752",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "extended_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/fold_2_extended_synthetic.parquet",
+        "rows": 5806,
+        "columns": 34,
+        "bytes": 409927,
+        "sha256": "bd6830d451064dfbec18f7e75ce3644bcafc62d37ebe8ae597b641374af50596",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "recovery_provenance_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/provenance/fold_2_recovery_provenance.parquet",
+        "rows": 117,
+        "columns": 13,
+        "bytes": 4679,
+        "sha256": "0b07fa11f742b9866d728e75cc0a11234fb76a08536c62262b3462b279fc5290",
+        "schema": [
+          {
+            "name": "experiment_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "method",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "original_generator_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fit_membership_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "source_pipeline_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "scope",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "actual_generated_severity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "recovery_seed",
+            "type": "BIGINT"
+          },
+          {
+            "name": "sampling_batch_identity",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "exact_donor_ancestry",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "weather_observation_status",
+            "type": "VARCHAR"
+          }
+        ]
+      },
+      "recovery_acceptance": {
+        "scope": "FOLD_2",
+        "target_class": 1,
+        "additional_target": 117,
+        "max_additional_candidates": 500000,
+        "generated_candidate_rows": 435000,
+        "rejected_wrong_class_rows": 434875,
+        "rejected_invalid_domain_rows": 8,
+        "valid_candidates": 117,
+        "accepted_final_rows": 117,
+        "unused_valid_surplus": 0,
+        "acceptance_rate": 0.000269,
+        "remaining_shortfall": 0,
+        "sampling_batches": 87,
+        "sampling_seconds": 37.466,
+        "timed_out": false
+      },
+      "prefix_replay_scope": "FIRST_5000_CANDIDATE_BATCH_PREFIX",
+      "prefix_replay_exact": true,
+      "representations": [
+        {
+          "scope": "FOLD_2",
+          "representation": "P1_PERCEPTRON",
+          "rows": 5806,
+          "columns": 154
+        },
+        {
+          "scope": "FOLD_2",
+          "representation": "P2_LIGHTGBM",
+          "rows": 5806,
+          "columns": 154
+        },
+        {
+          "scope": "FOLD_2",
+          "representation": "P3_TABNET",
+          "rows": 5806,
+          "columns": 35
+        }
+      ]
+    },
+    "FOLD_3": {
+      "status": "COMPLETE",
+      "original_generator_checksum": "2b03aa4cda8b92dcbf8f61da8096b339a295bc378ffd8445c8e8e45fd4f2eecf",
+      "fit_membership_checksum": "2d1ffe83a4a84a4c3a2716eca861eb2c7d1d2b3fe09f46a895abbfdf91ce1e37",
+      "source_pipeline_checksum": "8f9bff8f37cf2929e3eaeb69700dabaa45cc24b35e3f367be148f1643980bc02",
+      "recovery_only_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/recovery_only/fold_3_recovery_sev1.parquet",
+        "rows": 126,
+        "columns": 34,
+        "bytes": 17387,
+        "sha256": "96f6d8f01830fe31bfc5d35fbf5000d4730900b0982bbc17296f66c2c76d2b35",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "extended_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/fold_3_extended_synthetic.parquet",
+        "rows": 7716,
+        "columns": 34,
+        "bytes": 546908,
+        "sha256": "cfbf64aefac9c1f14ee56e238c96ece0ff997ca2e2c50b06ecc7cc1a8dd81dfc",
+        "schema": [
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Start_Lat",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Start_Lng",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Temperature(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Chill(F)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Humidity(%)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Pressure(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Visibility(mi)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Wind_Speed(mph)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "Precipitation(in)",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "State",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Timezone",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Wind_Direction",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Weather_Condition",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Sunrise_Sunset",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Civil_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Nautical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Astronomical_Twilight",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "Amenity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Bump",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Crossing",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Give_Way",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Junction",
+            "type": "BIGINT"
+          },
+          {
+            "name": "No_Exit",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Railway",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Roundabout",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Station",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Stop",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Calming",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Traffic_Signal",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Hour",
+            "type": "BIGINT"
+          },
+          {
+            "name": "DayOfWeek",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Month",
+            "type": "BIGINT"
+          },
+          {
+            "name": "Severity",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "recovery_provenance_artifact": {
+        "path": "data/interim/synthetic/ctgan_recovery/provenance/fold_3_recovery_provenance.parquet",
+        "rows": 126,
+        "columns": 13,
+        "bytes": 4681,
+        "sha256": "dc0101db756f094630422ac730ca5f2ec90f69eac3b6f05bee8a4aa4a689519b",
+        "schema": [
+          {
+            "name": "experiment_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "synthetic_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "method",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "original_generator_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fit_membership_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "source_pipeline_checksum",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "scope",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "actual_generated_severity",
+            "type": "BIGINT"
+          },
+          {
+            "name": "recovery_seed",
+            "type": "BIGINT"
+          },
+          {
+            "name": "sampling_batch_identity",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "exact_donor_ancestry",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "weather_observation_status",
+            "type": "VARCHAR"
+          }
+        ]
+      },
+      "recovery_acceptance": {
+        "scope": "FOLD_3",
+        "target_class": 1,
+        "additional_target": 126,
+        "max_additional_candidates": 800000,
+        "generated_candidate_rows": 335000,
+        "rejected_wrong_class_rows": 334823,
+        "rejected_invalid_domain_rows": 50,
+        "valid_candidates": 127,
+        "accepted_final_rows": 126,
+        "unused_valid_surplus": 1,
+        "acceptance_rate": 0.000379,
+        "remaining_shortfall": 0,
+        "sampling_batches": 67,
+        "sampling_seconds": 27.1453,
+        "timed_out": false
+      },
+      "prefix_replay_scope": "FIRST_5000_CANDIDATE_BATCH_PREFIX",
+      "prefix_replay_exact": true,
+      "representations": [
+        {
+          "scope": "FOLD_3",
+          "representation": "P1_PERCEPTRON",
+          "rows": 7716,
+          "columns": 172
+        },
+        {
+          "scope": "FOLD_3",
+          "representation": "P2_LIGHTGBM",
+          "rows": 7716,
+          "columns": 172
+        },
+        {
+          "scope": "FOLD_3",
+          "representation": "P3_TABNET",
+          "rows": 7716,
+          "columns": 35
+        }
+      ]
+    }
+  },
+  "combined_recovery_provenance": {
+    "path": "data/interim/synthetic/ctgan_recovery/recovery_provenance_combined.parquet",
+    "rows": 909,
+    "columns": 13,
+    "bytes": 6616,
+    "sha256": "be5dfe39d0150835c94ce16a5961241bb7c29923d1140cacc05a43eebbb8240d",
+    "schema": [
+      {
+        "name": "experiment_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "synthetic_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "method",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "original_generator_checksum",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "fit_membership_checksum",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "source_pipeline_checksum",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "scope",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "fold_id",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "actual_generated_severity",
+        "type": "BIGINT"
+      },
+      {
+        "name": "recovery_seed",
+        "type": "BIGINT"
+      },
+      {
+        "name": "sampling_batch_identity",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "exact_donor_ancestry",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "weather_observation_status",
+        "type": "VARCHAR"
+      }
+    ]
+  },
+  "implementation_checksums": {
+    "src/14a_ctgan_sampling_recovery.py": "31f0cc955c4e1bf9ab5640a44efb87ba859831515a4dbe16041c87377163eb7d",
+    "src/ctgan_recovery_materials.py": "5f3e0c7cc07ac17722fd4e9abefae9decceca4eeaaef59b12c7b9e3f1c8b6860"
+  }
+}

@@ -1,0 +1,23 @@
+﻿feature_set,method_id,feature,validation_rows,unknown_validation_rows,unknown_validation_percentage,unknown_distinct_categories,unknown_observed_before_imputation,validation_missing_before_imputation,unknown_labels,policy
+PRIMARY,MVI-B0,State,50000,0,0.0,0,0,0,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Timezone,50000,0,0.0,0,0,50,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Wind_Direction,50000,0,0.0,0,0,25554,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Weather_Condition,50000,4,0.008,4,4,25466,"[""Blowing Dust"", ""Drizzle and Fog"", ""Snow and Sleet"", ""Snow and Sleet / Windy""]",OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Sunrise_Sunset,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Civil_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Nautical_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-B0,Astronomical_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,State,50000,0,0.0,0,0,0,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Timezone,50000,0,0.0,0,0,50,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Wind_Direction,50000,0,0.0,0,0,25554,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Weather_Condition,50000,4,0.008,4,4,25466,"[""Blowing Dust"", ""Drizzle and Fog"", ""Snow and Sleet"", ""Snow and Sleet / Windy""]",OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Sunrise_Sunset,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Civil_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Nautical_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+PRIMARY,MVI-A1,Astronomical_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+NO_WEATHER,SHARED_INDEPENDENT,State,50000,0,0.0,0,0,0,[],OHE all-zero category block; TabNet ID=0
+NO_WEATHER,SHARED_INDEPENDENT,Timezone,50000,0,0.0,0,0,50,[],OHE all-zero category block; TabNet ID=0
+NO_WEATHER,SHARED_INDEPENDENT,Sunrise_Sunset,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+NO_WEATHER,SHARED_INDEPENDENT,Civil_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+NO_WEATHER,SHARED_INDEPENDENT,Nautical_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0
+NO_WEATHER,SHARED_INDEPENDENT,Astronomical_Twilight,50000,0,0.0,0,0,130,[],OHE all-zero category block; TabNet ID=0

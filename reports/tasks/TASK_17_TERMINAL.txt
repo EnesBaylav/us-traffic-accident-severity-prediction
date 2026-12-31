@@ -1,0 +1,39 @@
+============================================================
+TASK-17 — PERCEPTRON TRAINING & TEMPORAL EVALUATION
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Grid configuration count: 12 configs x 5 checkpoints (60 candidates)
+Selected scaler / eta0 / penalty / alpha / epochs: ROBUST_FALLBACK / 0.01 / l2 / 0.0001 / 20
+Mean temporal CV Macro F1 (selected real-only): 0.293140
+
+OUTER VALIDATION — MACRO F1 (9 FULL-TRAIN MODELS)
+P17-01_REAL_B0: 0.263042
+P17-02_SQRT_WEIGHT: 0.250599
+P17-03_BALANCED_WEIGHT: 0.187363
+P17-04_SMOTENC: 0.237634
+P17-05_CTGAN: 0.236922
+P17-06_ROS: 0.241933
+P17-07_REAL_A1: 0.249511
+P17-08_NO_WEATHER: 0.242808
+P17-09_GUARDED_B0: 0.254384
+
+MINORITY CLASS PERFORMANCE (OUTER VALIDATION)
+Severity 1 Recall/F1 (TP/FP): P17-01:0.041/0.038(TP=12,FP=323), P17-02:0.160/0.071(TP=47,FP=980), P17-03:0.721/0.039(TP=212,FP=10373), P17-04:0.000/0.000(TP=0,FP=109), P17-05:0.000/0.000(TP=0,FP=284), P17-06:0.017/0.022(TP=5,FP=164), P17-07:0.000/0.000(TP=0,FP=35), P17-08:0.000/0.000(TP=0,FP=0), P17-09:0.003/0.006(TP=1,FP=39)
+Severity 4 Recall/F1: P17-01:0.057/0.043, P17-02:0.158/0.059, P17-03:0.361/0.065, P17-04:0.189/0.059, P17-05:0.097/0.039, P17-06:0.319/0.062, P17-07:0.003/0.005, P17-08:0.129/0.043, P17-09:0.000/0.000
+
+STRATEGY SUMMARY
+Best weighting/augmentation strategy (Validation Macro F1): P17-01_REAL_B0 (0.263042, delta vs P17-01=+0.000000)
+Historical TASK-16 untuned LightGBM Real-Only Macro F1: 0.304781 (not directly tuned; model family winner NOT finalized)
+
+RESOURCE USAGE
+Total model fit time: 52.26s
+Execution time: 176.86s
+Peak RAM: 1927.18 MiB
+
+VALIDATION
+Passed checks: 15
+Failed checks: 0
+TEST accessed: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK18
+============================================================

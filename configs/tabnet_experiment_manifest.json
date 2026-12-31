@@ -1,0 +1,1833 @@
+{
+  "version": "TASK19_TABNET_EXPERIMENT_V1",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK20",
+  "ready_for_task20": true,
+  "selected_architecture": "T19-B_MEDIUM",
+  "selected_arch_params": {
+    "n_d": 16,
+    "n_a": 16,
+    "n_steps": 3
+  },
+  "pre_validation_cv_selections": {
+    "best_weighting_strategy": "T19-03_WEIGHT_050",
+    "best_augmentation_strategy": "T19-06_ROS",
+    "overall_cv_selected_strategy": "T19-03_WEIGHT_050"
+  },
+  "test_accessed": false,
+  "models": {
+    "T19-01_REAL_B0": {
+      "experiment_id": "T19-01_REAL_B0",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "strategy": "REAL_ONLY_UNWEIGHTED",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "COMPLETED_3_FOLDS",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 150000,
+      "train_class_counts": {
+        "1": 631,
+        "2": 101674,
+        "3": 43079,
+        "4": 4616
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 153.9348,
+      "pred_seconds": 3.5043,
+      "explain_seconds": 0.0821,
+      "model_bytes": 114558,
+      "model_sha256": "33574480ab33e50c9f6e4212803bfa66780b53884c41a6cb2488411929022251",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-01_REAL_B0/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 900484,
+        "sha256": "7fb95aae728ba2ed568f617e191af7962db24057e145a018c83bff47ba19be4a",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-01_REAL_B0/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": "data/interim/models/tabnet/T19-01_REAL_B0/attention_masks_minority_1000.npz",
+      "oof_artifact": {
+        "path": "data/interim/models/tabnet/oof/T19-01_REAL_B0_oof_predictions.parquet",
+        "rows": 90000,
+        "columns": 8,
+        "bytes": 1677564,
+        "sha256": "e4910f798ef021816b487af1eee76762c9522edcb993815a8dbbb8854b829bab",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "true_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "predicted_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "probability_class_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_4",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    },
+    "T19-02_WEIGHT_025": {
+      "experiment_id": "T19-02_WEIGHT_025",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "strategy": "LOSS_WEIGHT_0.25",
+      "class_weight_exponent": 0.25,
+      "class_weights": {
+        "1": 3.194077795307093,
+        "2": 0.896500120044786,
+        "3": 1.1111851431136133,
+        "4": 1.9421661450468626
+      },
+      "temporal_cv_status": "COMPLETED_3_FOLDS",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 150000,
+      "train_class_counts": {
+        "1": 631,
+        "2": 101674,
+        "3": 43079,
+        "4": 4616
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 156.2314,
+      "pred_seconds": 3.3331,
+      "explain_seconds": 0.0318,
+      "model_bytes": 114526,
+      "model_sha256": "1edf26acc6bb267a71c99f1d875ca49f591cc98b2d23dfff62fa7d4c9410cd75",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-02_WEIGHT_025/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 889257,
+        "sha256": "895b00563440ec9c5612d47427fbfb0433f0dc20f5dfd0131852132da68671c8",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-02_WEIGHT_025/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": {
+        "path": "data/interim/models/tabnet/oof/T19-02_WEIGHT_025_oof_predictions.parquet",
+        "rows": 90000,
+        "columns": 8,
+        "bytes": 1713663,
+        "sha256": "9214d6039bc1ba4071e997cb15275060f1716b17e44b3012cc0d39fda386e132",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "true_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "predicted_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "probability_class_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_4",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    },
+    "T19-03_WEIGHT_050": {
+      "experiment_id": "T19-03_WEIGHT_050",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "strategy": "LOSS_WEIGHT_0.50",
+      "class_weight_exponent": 0.5,
+      "class_weights": {
+        "1": 9.639395332175344,
+        "2": 0.7593806328877786,
+        "3": 1.166626037080276,
+        "4": 3.5639497456204836
+      },
+      "temporal_cv_status": "COMPLETED_3_FOLDS",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 150000,
+      "train_class_counts": {
+        "1": 631,
+        "2": 101674,
+        "3": 43079,
+        "4": 4616
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 145.5408,
+      "pred_seconds": 2.7185,
+      "explain_seconds": 0.0794,
+      "model_bytes": 114539,
+      "model_sha256": "9ed65e72178a2e535b9e99329f5f7a4dc99a8dbccfb18f9b5b179d940d88753d",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-03_WEIGHT_050/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 895303,
+        "sha256": "ddee0b94ce254c64457baa482a7c24a5a1208b3da3e4479124a65593d1f4d976",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-03_WEIGHT_050/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": "data/interim/models/tabnet/T19-03_WEIGHT_050/attention_masks_minority_1000.npz",
+      "oof_artifact": {
+        "path": "data/interim/models/tabnet/oof/T19-03_WEIGHT_050_oof_predictions.parquet",
+        "rows": 90000,
+        "columns": 8,
+        "bytes": 1721836,
+        "sha256": "1537872793d9e0cf3ecee5eb8bbda0d5dd01ab80d63572d3bd15cb423ece5681",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "true_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "predicted_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "probability_class_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_4",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    },
+    "T19-04_SMOTENC": {
+      "experiment_id": "T19-04_SMOTENC",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "strategy": "REAL_PLUS_SMOTENC",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "COMPLETED_3_FOLDS",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 161756,
+      "train_class_counts": {
+        "1": 3155,
+        "2": 101674,
+        "3": 43079,
+        "4": 13848
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 146.6377,
+      "pred_seconds": 2.7879,
+      "explain_seconds": 0.0373,
+      "model_bytes": 114510,
+      "model_sha256": "f4c284c0f6ae3b0594454594d6700222f5c7fc3d51d7fcfca2c6d17d7e289035",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-04_SMOTENC/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 915193,
+        "sha256": "20ec620c34a5b918e389c84a7013e6c42e459ca59932c0744078d480bf6d2f11",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-04_SMOTENC/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": {
+        "path": "data/interim/models/tabnet/oof/T19-04_SMOTENC_oof_predictions.parquet",
+        "rows": 90000,
+        "columns": 8,
+        "bytes": 1729044,
+        "sha256": "882238be8bbbd6fbf65e3dde1908d9a2f7b6cc20e824eba5a1f029835bc812dc",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "true_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "predicted_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "probability_class_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_4",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    },
+    "T19-05_CTGAN": {
+      "experiment_id": "T19-05_CTGAN",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "strategy": "REAL_PLUS_CTGAN_EXT",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "COMPLETED_3_FOLDS",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 161756,
+      "train_class_counts": {
+        "1": 3155,
+        "2": 101674,
+        "3": 43079,
+        "4": 13848
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 153.9173,
+      "pred_seconds": 2.6849,
+      "explain_seconds": 0.037,
+      "model_bytes": 114516,
+      "model_sha256": "41554e5cf206cff7563e735304b637d7692bd8c9e7d58b6b9d576e6c9c22deda",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-05_CTGAN/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 898829,
+        "sha256": "e2927d26bdf920ee183312a23a4f2489eae3a8c352489836df00cbd2dbe7c1ba",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-05_CTGAN/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": {
+        "path": "data/interim/models/tabnet/oof/T19-05_CTGAN_oof_predictions.parquet",
+        "rows": 90000,
+        "columns": 8,
+        "bytes": 1485636,
+        "sha256": "095b7da94ea805a68398628e383f11c61ce9c8ce7aa8b5db71ae232c7ac28092",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "true_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "predicted_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "probability_class_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_4",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    },
+    "T19-06_ROS": {
+      "experiment_id": "T19-06_ROS",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P0_PRIMARY_B0",
+      "pipeline_sha256": "eb74167f91a02ce2f2cc59a0c642b88eb3b1a6b1e7d29d7345572a325d6b9316",
+      "strategy": "REAL_PLUS_ROS_CONTROL",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "COMPLETED_3_FOLDS",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 161756,
+      "train_class_counts": {
+        "1": 3155,
+        "2": 101674,
+        "3": 43079,
+        "4": 13848
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 159.6374,
+      "pred_seconds": 2.8791,
+      "explain_seconds": 0.0323,
+      "model_bytes": 114555,
+      "model_sha256": "8a4118fb5fa20304d25371851aa7687c74917fb7641fc74d801b3a3fbfca9852",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-06_ROS/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 916646,
+        "sha256": "ff5e91c826d2072b767579e7068317390f30cdadf357166c0a5e1c509d9118ca",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-06_ROS/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": {
+        "path": "data/interim/models/tabnet/oof/T19-06_ROS_oof_predictions.parquet",
+        "rows": 90000,
+        "columns": 8,
+        "bytes": 1707838,
+        "sha256": "676651e0e5916faaa4116fa4e3c53f301f05c8a6b4ec093c45a6bd8618277d1f",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "fold_id",
+            "type": "VARCHAR"
+          },
+          {
+            "name": "true_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "predicted_label",
+            "type": "BIGINT"
+          },
+          {
+            "name": "probability_class_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "probability_class_4",
+            "type": "DOUBLE"
+          }
+        ]
+      }
+    },
+    "T19-07_REAL_A1": {
+      "experiment_id": "T19-07_REAL_A1",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "P1_PRIMARY_A1",
+      "pipeline_sha256": "852eb28e43e6e080fc9c6814ca43550956eb5f4f9935b8b899b8adbe0a712eea",
+      "strategy": "CONTROL_IMPUTATION_A1",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "NOT_RUN_CONTROL_FULL_TRAIN_ONLY",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 150000,
+      "train_class_counts": {
+        "1": 631,
+        "2": 101674,
+        "3": 43079,
+        "4": 4616
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 147.5839,
+      "pred_seconds": 2.7805,
+      "explain_seconds": 0.0336,
+      "model_bytes": 114565,
+      "model_sha256": "e92ea5b78ea1d3b4529583c6740eae5a25e8b5bd9176fbe0b0afedc88e85018d",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-07_REAL_A1/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 908298,
+        "sha256": "32d0cdfa0ab6a227d24d39d9e51b5ec16fadf33d82f02314e4b08f7c6142a443",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-07_REAL_A1/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": null
+    },
+    "T19-08_NO_WEATHER": {
+      "experiment_id": "T19-08_NO_WEATHER",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "C0_NO_WEATHER",
+      "pipeline_sha256": "08593b5b87b99cd4a22490979aee04876264c49ac151602b2f79e9cddb8cd426",
+      "strategy": "CONTROL_NO_WEATHER",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "NOT_RUN_CONTROL_FULL_TRAIN_ONLY",
+      "completed_epochs": 15,
+      "parameter_count": 24258,
+      "train_rows": 150000,
+      "train_class_counts": {
+        "1": 631,
+        "2": 101674,
+        "3": 43079,
+        "4": 4616
+      },
+      "n_features": 26,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cat_dims": [
+        50,
+        5,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 142.8732,
+      "pred_seconds": 3.1873,
+      "explain_seconds": 0.0332,
+      "model_bytes": 108938,
+      "model_sha256": "6b145d1681287a88e14ea86dbbe3e3784c3d4432fb73dc8effe557a5ab954224",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-08_NO_WEATHER/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 901130,
+        "sha256": "cbd04b10b8ac419ad719a1d83f4e9c725cafdb95e08ed9a926663b13948e7f7a",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-08_NO_WEATHER/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": null
+    },
+    "T19-09_GUARDED_B0": {
+      "experiment_id": "T19-09_GUARDED_B0",
+      "architecture": "T19-B_MEDIUM",
+      "arch_params": {
+        "n_d": 16,
+        "n_a": 16,
+        "n_steps": 3
+      },
+      "pipeline_id": "C1_GUARDED_B0",
+      "pipeline_sha256": "f732ba8a31defcb571c6d029d4a8fde9318ca405ab3a24d257c20ad8b2aa5f8f",
+      "strategy": "CONTROL_GUARDED_ORIGINAL",
+      "class_weight_exponent": 0.0,
+      "class_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "temporal_cv_status": "NOT_RUN_CONTROL_FULL_TRAIN_ONLY",
+      "completed_epochs": 15,
+      "parameter_count": 25684,
+      "train_rows": 150000,
+      "train_class_counts": {
+        "1": 631,
+        "2": 101674,
+        "3": 43079,
+        "4": 4616
+      },
+      "n_features": 35,
+      "feature_order": [
+        "State",
+        "Timezone",
+        "Wind_Direction",
+        "Weather_Condition",
+        "Sunrise_Sunset",
+        "Civil_Twilight",
+        "Nautical_Twilight",
+        "Astronomical_Twilight",
+        "Amenity",
+        "Bump",
+        "Crossing",
+        "Give_Way",
+        "Junction",
+        "No_Exit",
+        "Railway",
+        "Roundabout",
+        "Station",
+        "Stop",
+        "Traffic_Calming",
+        "Traffic_Signal",
+        "Start_Lat",
+        "Start_Lng",
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)",
+        "Hour_Sin",
+        "Hour_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos"
+      ],
+      "cat_idxs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cat_dims": [
+        50,
+        5,
+        25,
+        71,
+        3,
+        3,
+        3,
+        3
+      ],
+      "fit_seconds": 150.9652,
+      "pred_seconds": 2.4247,
+      "explain_seconds": 0.0356,
+      "model_bytes": 114547,
+      "model_sha256": "417f5cbe3be59300345bdb4de100b7011b32f0512314caee4105d9d064087b5a",
+      "predictions_artifact": {
+        "path": "data/interim/models/tabnet/T19-09_GUARDED_B0/eval_predictions_proba.parquet",
+        "rows": 50000,
+        "columns": 7,
+        "bytes": 804827,
+        "sha256": "b402838522c702330485d20c14d2a6e6edc1912367776666b9b828515b39d265",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_true",
+            "type": "BIGINT"
+          },
+          {
+            "name": "y_pred",
+            "type": "BIGINT"
+          },
+          {
+            "name": "prob_1",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_2",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_3",
+            "type": "DOUBLE"
+          },
+          {
+            "name": "prob_4",
+            "type": "DOUBLE"
+          }
+        ]
+      },
+      "uniform_mask_npz": "data/interim/models/tabnet/T19-09_GUARDED_B0/attention_masks_uniform_1000.npz",
+      "minority_mask_npz": null,
+      "oof_artifact": null
+    }
+  },
+  "oof_artifacts": {
+    "T19-01_REAL_B0": {
+      "path": "data/interim/models/tabnet/oof/T19-01_REAL_B0_oof_predictions.parquet",
+      "rows": 90000,
+      "columns": 8,
+      "bytes": 1677564,
+      "sha256": "e4910f798ef021816b487af1eee76762c9522edcb993815a8dbbb8854b829bab",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "true_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "probability_class_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_4",
+          "type": "DOUBLE"
+        }
+      ]
+    },
+    "T19-02_WEIGHT_025": {
+      "path": "data/interim/models/tabnet/oof/T19-02_WEIGHT_025_oof_predictions.parquet",
+      "rows": 90000,
+      "columns": 8,
+      "bytes": 1713663,
+      "sha256": "9214d6039bc1ba4071e997cb15275060f1716b17e44b3012cc0d39fda386e132",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "true_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "probability_class_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_4",
+          "type": "DOUBLE"
+        }
+      ]
+    },
+    "T19-03_WEIGHT_050": {
+      "path": "data/interim/models/tabnet/oof/T19-03_WEIGHT_050_oof_predictions.parquet",
+      "rows": 90000,
+      "columns": 8,
+      "bytes": 1721836,
+      "sha256": "1537872793d9e0cf3ecee5eb8bbda0d5dd01ab80d63572d3bd15cb423ece5681",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "true_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "probability_class_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_4",
+          "type": "DOUBLE"
+        }
+      ]
+    },
+    "T19-04_SMOTENC": {
+      "path": "data/interim/models/tabnet/oof/T19-04_SMOTENC_oof_predictions.parquet",
+      "rows": 90000,
+      "columns": 8,
+      "bytes": 1729044,
+      "sha256": "882238be8bbbd6fbf65e3dde1908d9a2f7b6cc20e824eba5a1f029835bc812dc",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "true_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "probability_class_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_4",
+          "type": "DOUBLE"
+        }
+      ]
+    },
+    "T19-05_CTGAN": {
+      "path": "data/interim/models/tabnet/oof/T19-05_CTGAN_oof_predictions.parquet",
+      "rows": 90000,
+      "columns": 8,
+      "bytes": 1485636,
+      "sha256": "095b7da94ea805a68398628e383f11c61ce9c8ce7aa8b5db71ae232c7ac28092",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "true_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "probability_class_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_4",
+          "type": "DOUBLE"
+        }
+      ]
+    },
+    "T19-06_ROS": {
+      "path": "data/interim/models/tabnet/oof/T19-06_ROS_oof_predictions.parquet",
+      "rows": 90000,
+      "columns": 8,
+      "bytes": 1707838,
+      "sha256": "676651e0e5916faaa4116fa4e3c53f301f05c8a6b4ec093c45a6bd8618277d1f",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "true_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_label",
+          "type": "BIGINT"
+        },
+        {
+          "name": "probability_class_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "probability_class_4",
+          "type": "DOUBLE"
+        }
+      ]
+    }
+  },
+  "mask_sample_memberships": {
+    "uniform_1000": {
+      "path": "data/interim/models/tabnet/masks/uniform_eval_sample_1000.parquet",
+      "rows": 1000,
+      "columns": 2,
+      "bytes": 2826,
+      "sha256": "1dfc2b3073038e17bc126b7055ccb2b9c4212b4352325c9f1d2a2a97c3e83f34",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "severity",
+          "type": "BIGINT"
+        }
+      ]
+    },
+    "minority_1000": {
+      "path": "data/interim/models/tabnet/masks/minority_diagnostic_sample_1000.parquet",
+      "rows": 1000,
+      "columns": 2,
+      "bytes": 2934,
+      "sha256": "9439c728cab2023eda7652a00f733c7415379fcbc37320b5946a496c1063b09b",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "severity",
+          "type": "BIGINT"
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "path": "reports/tables/tabnet_architecture_comparison.csv",
+      "bytes": 410,
+      "sha256": "e1eac04641dde869b5fc418be11a30e20f7c934dbf9dbc1e567a78d41d914dae"
+    },
+    {
+      "path": "reports/tables/tabnet_epoch_history.csv",
+      "bytes": 31426,
+      "sha256": "855aca40e00a3e117ddc93382209e83fe5c155644623f3b12428aef7f06bfcd8"
+    },
+    {
+      "path": "reports/tables/tabnet_fold_metrics.csv",
+      "bytes": 2465,
+      "sha256": "74fb58e69629b1be345d552fbde08388dee0ac8cec07924659c8fb5e0a45d1d6"
+    },
+    {
+      "path": "reports/tables/tabnet_validation_metrics.csv",
+      "bytes": 1989,
+      "sha256": "273dee1d6f2eb5be18ee6cc9900e6dad7fe8560bd9d18358453099eba6d59721"
+    },
+    {
+      "path": "reports/tables/tabnet_per_class_metrics.csv",
+      "bytes": 6811,
+      "sha256": "8d865168e32581dfe419b029ccf4ee9534f1e8ec169bacd790e87ae24aa0912b"
+    },
+    {
+      "path": "reports/tables/tabnet_confusion_matrices.csv",
+      "bytes": 4690,
+      "sha256": "921bb1ab368c382076a79630fb95cd1095ee5809309a06cb499381c860b86eb6"
+    },
+    {
+      "path": "reports/tables/tabnet_strategy_comparison.csv",
+      "bytes": 1432,
+      "sha256": "d0db10acf78a4d3b880b3c2ca6c88a199e30d4f275acff4d2324c6d69b616152"
+    },
+    {
+      "path": "reports/tables/tabnet_feature_importance.csv",
+      "bytes": 13879,
+      "sha256": "edcca89207a20171710b67c830a8050ce9731b39d9c134df24397e278ffd2052"
+    },
+    {
+      "path": "reports/tables/tabnet_mask_summary.csv",
+      "bytes": 2583,
+      "sha256": "bc2f3b8a587a451ff8b2e54c369e3b0d1393f28f92f4cce011cab02e55d1a8a9"
+    },
+    {
+      "path": "reports/tables/tabnet_resource_usage.csv",
+      "bytes": 672,
+      "sha256": "4a26621944ec7799a9068864a0fa21fe5098af7f2e2c7aa63e96386330889d12"
+    }
+  ],
+  "figures": [
+    {
+      "path": "reports/figures/tabnet/01_tabnet_architecture.png",
+      "bytes": 448787,
+      "sha256": "96f0bbae95d684e40f0ca688787c11cd38e12b83406897fc5ad100d3435b7f1d"
+    },
+    {
+      "path": "reports/figures/tabnet/02_architecture_comparison.png",
+      "bytes": 185490,
+      "sha256": "2fc7550eb080ca7e9e4d4f162bb6652a98c11b7defc02b39a6eed572ebac1538"
+    },
+    {
+      "path": "reports/figures/tabnet/03_epoch_learning_curves.png",
+      "bytes": 457303,
+      "sha256": "0eab7e23993a255df7eb98bb504ffb68b33b70d3f31bad5f535e93ace5a467a4"
+    },
+    {
+      "path": "reports/figures/tabnet/04_temporal_fold_performance.png",
+      "bytes": 175601,
+      "sha256": "b31ff8d8ba1bad78859b2eecb01fe4b9e9e7696d83c46d7167199c5c1e9820dd"
+    },
+    {
+      "path": "reports/figures/tabnet/05_training_strategy_comparison.png",
+      "bytes": 177121,
+      "sha256": "1b7f7a9baab39d68b4320b2a20dba4a5054aa4b85f6b48eaff1daaabe1e44bdd"
+    },
+    {
+      "path": "reports/figures/tabnet/06_minority_class_precision_and_recall.png",
+      "bytes": 114152,
+      "sha256": "5e875f77344ede02261b501fad1712b37df321b69ce1fd25ae21261e55a0a457"
+    },
+    {
+      "path": "reports/figures/tabnet/07_normalized_confusion_matrix_grid.png",
+      "bytes": 373397,
+      "sha256": "ed2f27dfcf59c097c392f5641f56e00d2a002df5cbb2b37adea80346ecd272ae"
+    },
+    {
+      "path": "reports/figures/tabnet/08_ovr_roc_curves.png",
+      "bytes": 822249,
+      "sha256": "19377fb726de9f532d4889aa61be29d6d5b8bb9958081a65891077227693aed6"
+    },
+    {
+      "path": "reports/figures/tabnet/09_precision_recall_curves.png",
+      "bytes": 573539,
+      "sha256": "eb99ef265fb7084e1b6f1fa6e23c55ac07175bcfc3c141f60668e2d578de4564"
+    },
+    {
+      "path": "reports/figures/tabnet/10_global_feature_importance.png",
+      "bytes": 278147,
+      "sha256": "9150b769e062475eb25fb731a0efbeabcaafe725f5250dfdb4cc99df26c19639"
+    },
+    {
+      "path": "reports/figures/tabnet/11_decision_step_attention_mask_heatmaps.png",
+      "bytes": 397279,
+      "sha256": "168fb8cf875cf33979fec1fd366988ff9407e2ee764d422fa7c179dfec904f16"
+    }
+  ],
+  "implementation_checksums": {
+    "src/19_tabnet_training.py": "8e7c7c34014ca1fea8d0628a00265c65f54881795c93cd9da022529b00a632e1",
+    "src/tabnet_utils.py": "1f73b5e6d332453d071e04e276f23f39aec2b4b25447b169502c9a78f366a3ec",
+    "src/tabnet_materials.py": "a5ebe6ef175987d2b63fc759da69f0b6cc4345f7e006efae262e234fb0b51d7b",
+    "tests/test_task19_tabnet.py": "ad3c5836c4801423c5b02c245d7f322c3fbeac366c91cf653da0d3ba61104fe1"
+  }
+}

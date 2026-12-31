@@ -1,0 +1,22 @@
+method_a,method_b,n_common_features,top5_overlap,top10_overlap,spearman_rho,kendall_tau,shared_top10
+Perc_Coef,LGBM_Gain,32,1,4,0.405425,0.290323,Month; State; Weather_Condition; Wind_Direction
+Perc_Coef,LGBM_SHAP,32,1,4,0.475073,0.322581,Month; State; Weather_Condition; Wind_Direction
+Perc_Coef,TabNet_Global,32,1,5,0.240924,0.184025,Month; State; Sunrise_Sunset; Timezone; Weather_Condition
+Perc_Coef,Perm_LGBM,32,1,3,-0.026945,0.002018,Civil_Twilight; State; Timezone
+Perc_Coef,Perm_TabNet,32,2,3,-0.094208,-0.068548,Nautical_Twilight; State; Timezone
+Perc_Coef,Perm_Perc,32,1,4,0.407625,0.322581,State; Timezone; Weather_Condition; Wind_Direction
+LGBM_Gain,LGBM_SHAP,32,5,10,0.966642,0.879032,DayOfWeek; Hour; Month; Pressure(in); Start_Lat; Start_Lng; State; Traffic_Signal; Weather_Condition; Wind_Direction
+LGBM_Gain,TabNet_Global,32,2,5,0.267693,0.175936,Month; Start_Lat; State; Traffic_Signal; Weather_Condition
+LGBM_Gain,Perm_LGBM,32,4,5,0.256805,0.203835,Hour; Start_Lat; Start_Lng; State; Traffic_Signal
+LGBM_Gain,Perm_TabNet,32,2,3,-0.250733,-0.189516,Start_Lat; State; Traffic_Signal
+LGBM_Gain,Perm_Perc,32,4,6,0.609604,0.475806,Hour; Start_Lat; Start_Lng; State; Weather_Condition; Wind_Direction
+LGBM_SHAP,TabNet_Global,32,2,5,0.314631,0.208292,Month; Start_Lat; State; Traffic_Signal; Weather_Condition
+LGBM_SHAP,Perm_LGBM,32,4,5,0.249473,0.195762,Hour; Start_Lat; Start_Lng; State; Traffic_Signal
+LGBM_SHAP,Perm_TabNet,32,2,3,-0.255132,-0.205645,Start_Lat; State; Traffic_Signal
+LGBM_SHAP,Perm_Perc,32,4,6,0.654326,0.524194,Hour; Start_Lat; Start_Lng; State; Weather_Condition; Wind_Direction
+TabNet_Global,Perm_LGBM,32,2,5,0.278353,0.182187,Crossing; Start_Lat; State; Timezone; Traffic_Signal
+TabNet_Global,Perm_TabNet,32,4,5,0.340301,0.252782,Crossing; Start_Lat; State; Timezone; Traffic_Signal
+TabNet_Global,Perm_Perc,32,1,4,0.126146,0.086957,Start_Lat; State; Timezone; Weather_Condition
+Perm_LGBM,Perm_TabNet,32,3,6,0.578499,0.450051,Crossing; Start_Lat; State; Station; Timezone; Traffic_Signal
+Perm_LGBM,Perm_Perc,32,4,6,0.171203,0.147326,Hour; Start_Lat; Start_Lng; State; Timezone; Wind_Chill(F)
+Perm_TabNet,Perm_Perc,32,2,3,-0.252199,-0.189516,Start_Lat; State; Timezone

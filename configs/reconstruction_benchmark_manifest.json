@@ -1,0 +1,902 @@
+{
+  "version": "RECONSTRUCTION_BENCHMARK_V1",
+  "status": "READY_FOR_TASK10",
+  "source_dataset_version": "WORKING_DATASET_V1",
+  "source_train_features": {
+    "path": "data/interim/prepared/train_guarded.parquet",
+    "rows": 150000,
+    "columns": 30,
+    "bytes": 2398805,
+    "sha256": "e10a40a79d280a24b7dc3f1819948f8e116a103bb0d281eaf3ab508f9375a6cc",
+    "schema": [
+      {
+        "name": "raw_row_index",
+        "type": "BIGINT"
+      },
+      {
+        "name": "Start_Lat",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Start_Lng",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "State",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Timezone",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Temperature(F)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Wind_Chill(F)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Humidity(%)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Pressure(in)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Visibility(mi)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Wind_Direction",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Wind_Speed(mph)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Precipitation(in)",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Weather_Condition",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Amenity",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Bump",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Crossing",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Give_Way",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Junction",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "No_Exit",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Railway",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Roundabout",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Station",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Stop",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Traffic_Calming",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Traffic_Signal",
+        "type": "BOOLEAN"
+      },
+      {
+        "name": "Sunrise_Sunset",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Civil_Twilight",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Nautical_Twilight",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Astronomical_Twilight",
+        "type": "VARCHAR"
+      }
+    ],
+    "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+  },
+  "source_guarded_manifest_sha256": "e7be02fae56ad4a0c0376ad284f30cf923f5b8cbe8d3912800fc64829bef4c25",
+  "feature_columns": [
+    "Start_Lat",
+    "Start_Lng",
+    "State",
+    "Timezone",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Direction",
+    "Wind_Speed(mph)",
+    "Precipitation(in)",
+    "Weather_Condition",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight"
+  ],
+  "fit_membership": {
+    "path": "data/interim/reconstruction_benchmark/internal_fit_membership.parquet",
+    "rows": 120000,
+    "columns": 1,
+    "role": "MEMBERSHIP_ONLY",
+    "bytes": 283155,
+    "sha256": "03b53b9b5c9fb33e88d7700cc7ab3231616b649f5f73c866f769bbc4fad739af",
+    "schema": [
+      {
+        "name": "raw_row_index",
+        "type": "BIGINT"
+      }
+    ],
+    "schema_fingerprint": "449c5a2853d63d79fa6bd307b52e7292eb2f504988a14060766dfee25cf50b82"
+  },
+  "evaluation_membership": {
+    "path": "data/interim/reconstruction_benchmark/internal_evaluation_membership.parquet",
+    "rows": 30000,
+    "columns": 1,
+    "role": "MEMBERSHIP_ONLY",
+    "bytes": 71817,
+    "sha256": "5fb923ee1204143fbbb5b2436e74b81308de93e4c9299a131708aa74527fd913",
+    "schema": [
+      {
+        "name": "raw_row_index",
+        "type": "BIGINT"
+      }
+    ],
+    "schema_fingerprint": "449c5a2853d63d79fa6bd307b52e7292eb2f504988a14060766dfee25cf50b82"
+  },
+  "internal_split": {
+    "boundary_timestamp": "2019-09-20T09:09:13",
+    "fit_rows": 120000,
+    "evaluation_rows": 30000,
+    "timestamp_tie_policy": "Boundary ties all evaluation",
+    "ordering": "Start_Time then raw_row_index; chronology only, timestamps never predictors"
+  },
+  "incident_group_risk": {
+    "existing_strict_candidate_manifest": "data/interim/quality/potential_repeated_incidents.parquet",
+    "manifest_sha256": "97b349ddc7629e2d9aaea3f76d2cdf695220c258cad3bde94b0ac2c741f0af0b",
+    "selected_train_candidate_members": 2272,
+    "touched_groups": 2218,
+    "cross_internal_partition_strict_candidate_groups": 0,
+    "full_relaxed_internal_boundary_matching": "NOT_MEASURED; existing TASK05 relaxed windows cover global split boundaries only",
+    "interpretation": "Potential incident similarity is not confirmed identity; no exclusion, relocation or new fuzzy matching performed"
+  },
+  "scenarios": {
+    "R1_MCAR_CELL": {
+      "experiment_id": "R1_MCAR_CELL",
+      "files": {
+        "EVALUATION_FEATURES": {
+          "path": "data/interim/reconstruction_benchmark/R1_MCAR_CELL/masked_evaluation.parquet",
+          "rows": 30000,
+          "columns": 30,
+          "role": "FIT_TRANSFORM_FEATURES_WITH_AUDIT_INDEX",
+          "bytes": 564010,
+          "sha256": "798ad0c5fa7e3948778982a6c99ef5b1ad636a16968f7463f06c912966b2282d",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "Start_Lat",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Start_Lng",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "State",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Timezone",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Temperature(F)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Wind_Chill(F)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Humidity(%)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Pressure(in)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Visibility(mi)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Wind_Direction",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Wind_Speed(mph)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Precipitation(in)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Weather_Condition",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Amenity",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Bump",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Crossing",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Give_Way",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Junction",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "No_Exit",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Railway",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Roundabout",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Station",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Stop",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Traffic_Calming",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Traffic_Signal",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Sunrise_Sunset",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Civil_Twilight",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Nautical_Twilight",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Astronomical_Twilight",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+        },
+        "MASK": {
+          "path": "data/interim/reconstruction_benchmark/R1_MCAR_CELL/mask.parquet",
+          "rows": 10242,
+          "columns": 4,
+          "role": "AUDIT_EVALUATION_ONLY",
+          "bytes": 23937,
+          "sha256": "c473781fff292b0365774e5c2c0426126a2260e2040a601028dbf3c3bb0eb7b8",
+          "schema": [
+            {
+              "name": "experiment_id",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "feature_name",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "missingness_cause",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "cabb992a57d5c9bc268968d5f2710ea5c21dd0d5a021509053445f56ebbe9254"
+        },
+        "TRUTH": {
+          "path": "data/interim/reconstruction_benchmark/evaluation_only/R1_MCAR_CELL/truth.parquet",
+          "rows": 10242,
+          "columns": 5,
+          "role": "EVALUATION_ONLY_TRUTH_NEVER_FIT",
+          "bytes": 35375,
+          "sha256": "57cc79b8a23cb0ee5f83924894d4d1a92f2493887a5635fae48ce2ff1ed46701",
+          "schema": [
+            {
+              "name": "experiment_id",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "feature_name",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "original_observed_value",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "data_type",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "aa05df657f93ee6e039c983807b770aed51887d0421a3bd58a148c8752848dec"
+        }
+      },
+      "seed_configuration": {
+        "algorithm": "NumPy PCG64",
+        "master_seed": 42,
+        "feature_streams": "SeedSequence([42,1,feature_ordinal_0_to_6])"
+      },
+      "source": "ORIGINAL_GUARDED_TRAIN_INTERNAL_EVALUATION",
+      "mask_cells": 10242,
+      "masked_rows": 7668,
+      "evaluation_rows": 30000,
+      "rate_denominator": "Eligible observed cells within each feature, floor(n/10)",
+      "mar_formula": "NOT_APPLICABLE",
+      "predictor_formula_inputs": [],
+      "reconstruction_performance": "NOT_MEASURED; no imputer fitted",
+      "fit_transform_inputs": [
+        "data/interim/prepared/train_guarded.parquet",
+        "data/interim/reconstruction_benchmark/internal_fit_membership.parquet",
+        "data/interim/reconstruction_benchmark/R1_MCAR_CELL/masked_evaluation.parquet"
+      ],
+      "truth_encoding": "original_observed_value is lossless repr(float64) or exact category string; decode by data_type. This is truth serialization, not learned encoding.",
+      "natural_missingness_mechanism_claim": "None; artificial MCAR/MAR-style experiment restricted to eligible observed cells"
+    },
+    "R2_MAR_CELL": {
+      "experiment_id": "R2_MAR_CELL",
+      "files": {
+        "EVALUATION_FEATURES": {
+          "path": "data/interim/reconstruction_benchmark/R2_MAR_CELL/masked_evaluation.parquet",
+          "rows": 30000,
+          "columns": 30,
+          "role": "FIT_TRANSFORM_FEATURES_WITH_AUDIT_INDEX",
+          "bytes": 563531,
+          "sha256": "1d8a9456cabb43f00cff68aa2d3e7cf429fe3a1ae543166ce7b9578295f7fcfd",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "Start_Lat",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Start_Lng",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "State",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Timezone",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Temperature(F)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Wind_Chill(F)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Humidity(%)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Pressure(in)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Visibility(mi)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Wind_Direction",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Wind_Speed(mph)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Precipitation(in)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Weather_Condition",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Amenity",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Bump",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Crossing",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Give_Way",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Junction",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "No_Exit",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Railway",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Roundabout",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Station",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Stop",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Traffic_Calming",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Traffic_Signal",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Sunrise_Sunset",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Civil_Twilight",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Nautical_Twilight",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Astronomical_Twilight",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+        },
+        "MASK": {
+          "path": "data/interim/reconstruction_benchmark/R2_MAR_CELL/mask.parquet",
+          "rows": 10242,
+          "columns": 4,
+          "role": "AUDIT_EVALUATION_ONLY",
+          "bytes": 24028,
+          "sha256": "82e11130ec58adeca47b2f221592785f1fe510b518afc2ef8fb3e583f8d4f8aa",
+          "schema": [
+            {
+              "name": "experiment_id",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "feature_name",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "missingness_cause",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "cabb992a57d5c9bc268968d5f2710ea5c21dd0d5a021509053445f56ebbe9254"
+        },
+        "TRUTH": {
+          "path": "data/interim/reconstruction_benchmark/evaluation_only/R2_MAR_CELL/truth.parquet",
+          "rows": 10242,
+          "columns": 5,
+          "role": "EVALUATION_ONLY_TRUTH_NEVER_FIT",
+          "bytes": 35746,
+          "sha256": "428737b1caf4d776463a9090ea123802257eac6b7c07ad7e8c5e0dbd487a32d1",
+          "schema": [
+            {
+              "name": "experiment_id",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "feature_name",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "original_observed_value",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "data_type",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "aa05df657f93ee6e039c983807b770aed51887d0421a3bd58a148c8752848dec"
+        }
+      },
+      "seed_configuration": {
+        "algorithm": "NumPy PCG64",
+        "master_seed": 42,
+        "feature_streams": "SeedSequence([42,2,feature_ordinal_0_to_6])"
+      },
+      "source": "ORIGINAL_GUARDED_TRAIN_INTERNAL_EVALUATION",
+      "mask_cells": 10242,
+      "masked_rows": 7576,
+      "evaluation_rows": 30000,
+      "rate_denominator": "Eligible observed cells within each feature, floor(n/10)",
+      "mar_formula": "w(latitude)=1+4*clip((latitude-20)/30,0,1); initial p=w/sum(w), weighted WOR. Clip affects weights only. Final inclusion probabilities are not asserted to equal initial normalized weights.",
+      "predictor_formula_inputs": [
+        "Start_Lat"
+      ],
+      "reconstruction_performance": "NOT_MEASURED; no imputer fitted",
+      "fit_transform_inputs": [
+        "data/interim/prepared/train_guarded.parquet",
+        "data/interim/reconstruction_benchmark/internal_fit_membership.parquet",
+        "data/interim/reconstruction_benchmark/R2_MAR_CELL/masked_evaluation.parquet"
+      ],
+      "truth_encoding": "original_observed_value is lossless repr(float64) or exact category string; decode by data_type. This is truth serialization, not learned encoding.",
+      "natural_missingness_mechanism_claim": "None; artificial MCAR/MAR-style experiment restricted to eligible observed cells"
+    },
+    "R3_WEATHER_BLOCK": {
+      "experiment_id": "R3_WEATHER_BLOCK",
+      "files": {
+        "EVALUATION_FEATURES": {
+          "path": "data/interim/reconstruction_benchmark/R3_WEATHER_BLOCK/masked_evaluation.parquet",
+          "rows": 30000,
+          "columns": 30,
+          "role": "FIT_TRANSFORM_FEATURES_WITH_AUDIT_INDEX",
+          "bytes": 562733,
+          "sha256": "e35bc584df357fa9094a75de4125edb11af50bf33d97e9e5c93b57edd1b6ff2f",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "Start_Lat",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Start_Lng",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "State",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Timezone",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Temperature(F)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Wind_Chill(F)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Humidity(%)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Pressure(in)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Visibility(mi)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Wind_Direction",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Wind_Speed(mph)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Precipitation(in)",
+              "type": "DOUBLE"
+            },
+            {
+              "name": "Weather_Condition",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Amenity",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Bump",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Crossing",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Give_Way",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Junction",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "No_Exit",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Railway",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Roundabout",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Station",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Stop",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Traffic_Calming",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Traffic_Signal",
+              "type": "BOOLEAN"
+            },
+            {
+              "name": "Sunrise_Sunset",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Civil_Twilight",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Nautical_Twilight",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "Astronomical_Twilight",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+        },
+        "MASK": {
+          "path": "data/interim/reconstruction_benchmark/R3_WEATHER_BLOCK/mask.parquet",
+          "rows": 12501,
+          "columns": 4,
+          "role": "AUDIT_EVALUATION_ONLY",
+          "bytes": 8876,
+          "sha256": "2996a1eb5267b0d8658fee7c61c2e0e2a6a66962aff719d7a62342adac603a92",
+          "schema": [
+            {
+              "name": "experiment_id",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "feature_name",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "missingness_cause",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "cabb992a57d5c9bc268968d5f2710ea5c21dd0d5a021509053445f56ebbe9254"
+        },
+        "TRUTH": {
+          "path": "data/interim/reconstruction_benchmark/evaluation_only/R3_WEATHER_BLOCK/truth.parquet",
+          "rows": 12501,
+          "columns": 5,
+          "role": "EVALUATION_ONLY_TRUTH_NEVER_FIT",
+          "bytes": 35975,
+          "sha256": "a0f959b37d65470a2fc92d7f2bd623befb9661c956881c63b164e30f7ad0c1fd",
+          "schema": [
+            {
+              "name": "experiment_id",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            },
+            {
+              "name": "feature_name",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "original_observed_value",
+              "type": "VARCHAR"
+            },
+            {
+              "name": "data_type",
+              "type": "VARCHAR"
+            }
+          ],
+          "schema_fingerprint": "aa05df657f93ee6e039c983807b770aed51887d0421a3bd58a148c8752848dec"
+        }
+      },
+      "seed_configuration": {
+        "algorithm": "NumPy PCG64",
+        "master_seed": 42,
+        "feature_streams": "SeedSequence([42,3])"
+      },
+      "source": "ORIGINAL_GUARDED_TRAIN_INTERNAL_EVALUATION",
+      "mask_cells": 12501,
+      "masked_rows": 1389,
+      "evaluation_rows": 30000,
+      "rate_denominator": "Complete eligible nine-weather rows, floor(n/10); nine cells masked together",
+      "mar_formula": "NOT_APPLICABLE",
+      "predictor_formula_inputs": [],
+      "reconstruction_performance": "NOT_MEASURED; no imputer fitted",
+      "fit_transform_inputs": [
+        "data/interim/prepared/train_guarded.parquet",
+        "data/interim/reconstruction_benchmark/internal_fit_membership.parquet",
+        "data/interim/reconstruction_benchmark/R3_WEATHER_BLOCK/masked_evaluation.parquet"
+      ],
+      "truth_encoding": "original_observed_value is lossless repr(float64) or exact category string; decode by data_type. This is truth serialization, not learned encoding.",
+      "natural_missingness_mechanism_claim": "None; artificial MCAR/MAR-style experiment restricted to eligible observed cells"
+    }
+  },
+  "library_versions": {
+    "python": "3.11.0",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "duckdb": "1.4.3"
+  },
+  "academic_source_is_not_benchmark_truth": true,
+  "primary_numerical_predictors": [
+    "Start_Lat",
+    "Start_Lng",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Speed(mph)",
+    "Precipitation(in)"
+  ],
+  "experiments": {
+    "MVI-B0": {
+      "numerical": "TRAIN/fold-train median",
+      "categorical": "TRAIN/fold-train mode with deterministic tie policy",
+      "boolean": "Mode only if missing"
+    },
+    "MVI-A1": {
+      "numerical": "IterativeImputer / MICE-style chained regression",
+      "categorical": "Identical mode policy as MVI-B0",
+      "boolean": "Identical mode policy as MVI-B0, only if missing"
+    }
+  },
+  "no_weather_control": "Preserve TASK04 No-Weather design: 20 base features now, six temporal components later, 26 total planned",
+  "input_reader": "src/imputation_experiment_io.py ReconstructionInputReader: fit_features() returns only fit members; evaluation_features(scenario_id) returns only masked evaluation. Generic full-source reads are not a fit interface.",
+  "truth_reader": "load_evaluation_truth requires PREDICTIONS_LOCKED receipt with prediction file hash, matching experiment manifest hash, exact registered scenario truth, and matching long-form prediction/mask key coverage",
+  "role_separation": "PREPARATION can create/validate truth; future FIT_TRANSFORM cannot read it through registered IO. This is workflow enforcement, not OS ACL security.",
+  "prediction_receipts_created": false,
+  "imputation_performance": "NOT_MEASURED",
+  "imputation_executed": false,
+  "validation_content_accessed": false,
+  "test_content_accessed": false,
+  "implementation_module_sha256": {
+    "src/controlled_missingness.py": "cfb8996743a3eeb47f32f87a4d1574b0b60b5c07d14a122ae008542fb741cecf",
+    "src/imputation_experiment_io.py": "991dc636f06ad1563a446e7e680f47c44ec04efc021e5ee0ca96f44858c8ee42"
+  }
+}

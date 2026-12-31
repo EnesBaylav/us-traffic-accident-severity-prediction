@@ -1,0 +1,48 @@
+============================================================
+TASK-12 — PREPROCESSING PIPELINE
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Pipeline variants: P0_PRIMARY_B0, P1_PRIMARY_A1, C0_NO_WEATHER, C1_GUARDED_B0
+Full-TRAIN replay verified: YES (P0/P1/C0, TRAIN+VALIDATION, P1/P2/P3)
+
+TEMPORAL CV
+Number of folds: 3
+FOLD_1 fit/evaluation: 60000 / 30000; minority support 25 / 5
+FOLD_2 fit/evaluation: 90000 / 30000; minority support 30 / 2
+FOLD_3 fit/evaluation: 120000 / 30000; minority support 32 / 599
+Four-class support: PRESENT (very rare counts; caution)
+Chronology verified: YES
+Fold-level leakage checks: PASS
+Real B0 fold fit/transform: 3 folds; A1: 1 fold; No-Weather / Guarded B0: first fold
+
+REPRESENTATIONS
+Primary OHE columns: 182 full-TRAIN; fold counts measured separately
+Primary TabNet columns: 35
+No-Weather OHE columns: 81 full-TRAIN
+No-Weather TabNet columns: 26
+
+SYNTHETIC CONTRACT
+SMOTENC input schema ready: YES
+CTGAN input schema ready: YES
+Synthetic generation executed: NO
+
+REPRODUCIBILITY
+Save/load equivalence: PASS
+Deterministic replay: PASS
+Passed checks: 191
+Failed checks: 0
+Fixtures passed: 13
+
+RESOURCE USAGE
+Execution seconds to final reporting: 114.627
+Peak controller RAM MiB: 757.45
+Method-specific peak RAM: NOT_MEASURED
+
+TEST content accessed: NO
+Truth accessed: NO
+Classifier training executed: NO
+Original data modified: NO
+Academic35 compliance: UNCHANGED CONDITIONAL/PENDING
+TASK13 executed: NO
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK13
+============================================================

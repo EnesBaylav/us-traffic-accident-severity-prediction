@@ -1,0 +1,138 @@
+﻿partition,variable,value,sample_count,sample_percentage,population_count,population_percentage,difference_percentage_points,population_evidence
+TRAIN,Source,Source1,41195,27.463333333333335,913577,27.44771028476815,0.015623048565185371,TASK-03 monthly source aggregates
+TRAIN,Source,Source2,106387,70.92466666666667,2359391,70.88606720231509,0.03859946435157724,TASK-03 monthly source aggregates
+TRAIN,Source,Source3,2418,1.612,55459,1.666222512916762,-0.054222512916761945,TASK-03 monthly source aggregates
+TRAIN,year,2016,18467,12.311333333333334,410821,12.342797363439246,-0.031464030105912144,TASK-03 monthly source aggregates
+TRAIN,year,2017,32375,21.583333333333332,718093,21.574545573629823,0.008787759703508868,TASK-03 monthly source aggregates
+TRAIN,year,2018,40214,26.809333333333335,893426,26.842289165422585,-0.03295583208925024,TASK-03 monthly source aggregates
+TRAIN,year,2019,43203,28.802,954303,28.67129127362565,0.13070872637435116,TASK-03 monthly source aggregates
+TRAIN,year,2020,15741,10.494,351784,10.569076623882694,-0.0750766238826941,TASK-03 monthly source aggregates
+TRAIN,State,AL,1916,1.2773333333333334,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,AR,81,0.054,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,AZ,3146,2.0973333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,CA,34676,23.117333333333335,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,CO,2069,1.3793333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,CT,1084,0.7226666666666667,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,DC,196,0.13066666666666665,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,DE,243,0.162,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,FL,11023,7.3486666666666665,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,GA,3960,2.64,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,IA,501,0.334,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,ID,102,0.068,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,IL,4179,2.786,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,IN,1424,0.9493333333333334,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,KS,312,0.208,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,KY,968,0.6453333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,LA,2719,1.8126666666666666,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MA,1652,1.1013333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MD,2184,1.456,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,ME,93,0.062,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MI,4140,2.76,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MN,3476,2.3173333333333335,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MO,1315,0.8766666666666667,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MS,285,0.19,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,MT,20,0.013333333333333334,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NC,7248,4.832,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,ND,3,0.002,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NE,1036,0.6906666666666667,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NH,331,0.22066666666666668,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NJ,2483,1.6553333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NM,235,0.15666666666666668,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NV,489,0.326,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,NY,7065,4.71,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,OH,2770,1.8466666666666667,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,OK,2504,1.6693333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,OR,3881,2.5873333333333335,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,PA,4658,3.1053333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,RI,523,0.3486666666666667,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,SC,7413,4.942,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,SD,1,0.0006666666666666666,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,TN,2970,1.98,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,TX,14481,9.654,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,UT,2174,1.4493333333333334,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,VA,4064,2.7093333333333334,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,VT,26,0.017333333333333333,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,WA,2926,1.9506666666666668,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,WI,829,0.5526666666666666,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,WV,102,0.068,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,State,WY,24,0.016,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+TRAIN,Amenity,True,2047,1.3646666666666667,46077,1.384347621263738,-0.01968095459707131,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Bump,True,50,0.03333333333333333,1110,0.03334908652044945,-1.5753187116114564e-05,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Crossing,True,19529,13.019333333333334,433230,13.016058336265148,0.00327499706818557,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Give_Way,True,894,0.596,19324,0.5805745476767253,0.015425452323274635,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Junction,True,12681,8.454,278819,8.376899959049725,0.07710004095027578,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,No_Exit,True,415,0.27666666666666667,8568,0.25741889487136116,0.019247771795305513,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Railway,True,1509,1.006,32453,0.9750251395028342,0.0309748604971658,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Roundabout,True,4,0.0026666666666666666,108,0.00324477598577346,-0.0005781093191067933,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Station,True,3836,2.5573333333333332,86406,2.5960010539513108,-0.03866772061797752,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Stop,True,4266,2.844,94622,2.8428443826468177,0.0011556173531821479,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Traffic_Calming,True,137,0.09133333333333334,2896,0.08700806717407351,0.004325266159259822,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Traffic_Signal,True,29722,19.814666666666668,662220,19.8958847527676,-0.0812180861009324,TASK-05 TRAIN raw population minority proportion (modal False)
+TRAIN,Turning_Loop,True,0,0.0,0,0.0,0.0,TASK-05 TRAIN raw population minority proportion (modal False)
+VALIDATION,Source,Source1,34379,68.758,1639152,68.55846503507911,0.19953496492088618,TASK-03 monthly source aggregates
+VALIDATION,Source,Source2,15095,30.19,726571,30.389245475100818,-0.1992454751008168,TASK-03 monthly source aggregates
+VALIDATION,Source,Source3,526,1.052,25159,1.0522894898200748,-0.00028948982007470647,TASK-03 monthly source aggregates
+VALIDATION,year,2020,17367,34.734,827129,34.59514104000114,0.13885895999886344,TASK-03 monthly source aggregates
+VALIDATION,year,2021,32633,65.266,1563753,65.40485895999886,-0.13885895999885634,TASK-03 monthly source aggregates
+VALIDATION,State,AL,793,1.586,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,AR,207,0.414,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,AZ,1118,2.236,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,CA,10838,21.676,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,CO,429,0.858,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,CT,465,0.93,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,DC,113,0.226,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,DE,95,0.19,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,FL,7433,14.866,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,GA,797,1.594,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,IA,208,0.416,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,ID,146,0.292,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,IL,982,1.964,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,IN,425,0.85,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,KS,132,0.264,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,KY,176,0.352,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,LA,1118,2.236,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MA,396,0.792,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MD,1021,2.042,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,ME,7,0.014,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MI,717,1.434,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MN,1460,2.92,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MO,496,0.992,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MS,113,0.226,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,MT,252,0.504,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NC,2097,4.194,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,ND,40,0.08,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NE,75,0.15,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NH,40,0.08,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NJ,791,1.582,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NM,83,0.166,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NV,117,0.234,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,NY,1805,3.61,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,OH,560,1.12,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,OK,388,0.776,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,OR,1287,2.574,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,PA,2267,4.534,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,RI,99,0.198,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,SC,2525,5.05,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,SD,6,0.012,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,TN,1229,2.458,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,TX,3132,6.264,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,UT,607,1.214,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,VA,2154,4.308,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,VT,5,0.01,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,WA,540,1.08,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,WI,110,0.22,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,WV,95,0.19,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,State,WY,11,0.022,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Exact temporal State population aggregates unavailable; no new population scan
+VALIDATION,Amenity,True,594,1.188,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Bump,True,29,0.058,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Crossing,True,5571,11.142,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Give_Way,True,229,0.458,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Junction,True,3362,6.724,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,No_Exit,True,118,0.236,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Railway,True,429,0.858,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Roundabout,True,1,0.002,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Station,True,1340,2.68,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Stop,True,1437,2.874,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Traffic_Calming,True,47,0.094,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Traffic_Signal,True,6399,12.798,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED
+VALIDATION,Turning_Loop,True,0,0.0,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED

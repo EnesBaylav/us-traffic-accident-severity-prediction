@@ -1,0 +1,347 @@
+{
+  "version": "ACADEMIC_INJECTION_V1",
+  "experiment_id": "INJ-A0-WORKING29-MCAR",
+  "status": "READY_FOR_TASK10",
+  "source_dataset_version": "WORKING_DATASET_V1",
+  "source_guarded_manifest_sha256": "e7be02fae56ad4a0c0376ad284f30cf923f5b8cbe8d3912800fc64829bef4c25",
+  "source_train_sha256": "e10a40a79d280a24b7dc3f1819948f8e116a103bb0d281eaf3ab508f9375a6cc",
+  "feature_columns": [
+    "Start_Lat",
+    "Start_Lng",
+    "State",
+    "Timezone",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Direction",
+    "Wind_Speed(mph)",
+    "Precipitation(in)",
+    "Weather_Condition",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight"
+  ],
+  "index_metadata": "raw_row_index; never a predictor",
+  "target_metadata": {
+    "path": "data/interim/prepared/train_metadata.parquet",
+    "rows": 150000,
+    "columns": 6,
+    "bytes": 1447339,
+    "sha256": "65da7bc727ec3c8a1aae29e2b9b2f53f35e8b9fdc486e70ed069a600d798cdec",
+    "schema": [
+      {
+        "name": "raw_row_index",
+        "type": "BIGINT"
+      },
+      {
+        "name": "Severity",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Start_Time",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Source",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Weather_Timestamp",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Weather_Availability_Group",
+        "type": "VARCHAR"
+      }
+    ],
+    "schema_fingerprint": "e84e54427e1e6071fe35c1312aafc6662d3b754cb7fcc9ce1f8cf87d77141b3e"
+  },
+  "target_policy": "Original immutable metadata, linked by raw_row_index; no copied/changed labels",
+  "files": {
+    "TRAIN_FEATURES": {
+      "path": "data/interim/injection/train_academic_injected.parquet",
+      "rows": 150000,
+      "columns": 30,
+      "role": "FIT_TRANSFORM_FEATURES_WITH_AUDIT_INDEX",
+      "bytes": 2281982,
+      "sha256": "19f58d6a49dcbefbbfb79826b1ef315cebe8b748add354e9ce1dc9b5643059f1",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Start_Lat",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Start_Lng",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Timezone",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Temperature(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Chill(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Humidity(%)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Pressure(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Visibility(mi)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Direction",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Wind_Speed(mph)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Precipitation(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Amenity",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Bump",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Crossing",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Give_Way",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Junction",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "No_Exit",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Railway",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Roundabout",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Station",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Stop",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Calming",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Signal",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Sunrise_Sunset",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Civil_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Nautical_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Astronomical_Twilight",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+    },
+    "MASK": {
+      "path": "data/interim/injection/academic_injection_mask.parquet",
+      "rows": 124546,
+      "columns": 4,
+      "role": "AUDIT_EVALUATION_ONLY",
+      "bytes": 149731,
+      "sha256": "fc92e713d682ee3c750eb315a012819fdc648ea65b8e207a0247db315cda2955",
+      "schema": [
+        {
+          "name": "experiment_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "feature_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "missingness_cause",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "cabb992a57d5c9bc268968d5f2710ea5c21dd0d5a021509053445f56ebbe9254"
+    },
+    "TRUTH": {
+      "path": "data/interim/injection/academic_injection_truth.parquet",
+      "rows": 124546,
+      "columns": 5,
+      "role": "EVALUATION_ONLY_TRUTH_NEVER_FIT",
+      "bytes": 393273,
+      "sha256": "d48f84c35378efde92ba15e07ab6a549020d1baf7c1ebc3a25a7a0bdd32af81d",
+      "schema": [
+        {
+          "name": "experiment_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "feature_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "original_observed_value",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "data_type",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "aa05df657f93ee6e039c983807b770aed51887d0421a3bd58a148c8752848dec"
+    },
+    "PROVENANCE": {
+      "path": "data/interim/injection/academic_missingness_provenance.parquet",
+      "rows": 902620,
+      "columns": 5,
+      "role": "AUDIT_ONLY_NOT_PREDICTORS",
+      "bytes": 1216446,
+      "sha256": "ec05396764e0ec07918ba129809d6ebf30a36c92a8eae44c574bab11d680b076",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cause",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "experiment_id",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "ed5fe2d3168f70570167044352b072c536010dd0af2c53225255243d591b4eeb"
+    }
+  },
+  "academic_scope": "WORKING_DATASET_29_PRE_ENGINEERING",
+  "denominator_cells": 7250000,
+  "natural_missing_cells": 237954,
+  "injected_cells": 124546,
+  "natural_plus_injected_cells": 362500,
+  "natural_plus_injected_percentage": 5.0,
+  "compliance": "PASS only for explicit 29-feature pre-engineering accounting; final engineered rubric interpretation not authenticated",
+  "engineered_35": {
+    "actual_missingness": "PENDING",
+    "conditional_denominator": 8750000,
+    "required_injection_for_5pct": 199546,
+    "additional_shortfall": 75000
+  },
+  "eligible_features": [
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Speed(mph)",
+    "Precipitation(in)"
+  ],
+  "eligible_pool": 424324,
+  "random_seed": 42,
+  "random_engine": "NumPy PCG64(42).choice without replacement",
+  "deterministic_order": "Ascending raw_row_index then NUM_WEATHER list order, row-major eligible cells; select exact global count, no quotas/target/source use",
+  "injection_semantics": "Uniform MCAR-style within eligible observed weather pool; no assertion natural missingness is MCAR",
+  "missingness_priority": [
+    "NATURAL_MISSING",
+    "INVALID_TO_MISSING",
+    "TIMESTAMP_MASKED",
+    "INJECTED_MISSING"
+  ],
+  "truth_policy": "EVALUATION_ONLY; no fit/transform input, only receipt-gated evaluator after fixed predictions",
+  "truth_encoding": "Lossless numeric repr strings and original category strings with data_type",
+  "library_versions": {
+    "python": "3.11.0",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "duckdb": "1.4.3"
+  },
+  "benchmark_masks_counted_for_academic_compliance": false,
+  "fit_transform_inputs": [
+    "data/interim/injection/train_academic_injected.parquet"
+  ],
+  "imputation_executed": false,
+  "implementation_module_sha256": {
+    "src/controlled_missingness.py": "cfb8996743a3eeb47f32f87a4d1574b0b60b5c07d14a122ae008542fb741cecf",
+    "src/imputation_experiment_io.py": "991dc636f06ad1563a446e7e680f47c44ec04efc021e5ee0ca96f44858c8ee42"
+  }
+}

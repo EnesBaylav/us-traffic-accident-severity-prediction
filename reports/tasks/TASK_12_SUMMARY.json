@@ -1,0 +1,1444 @@
+{
+  "task": "TASK-12",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "ready_for_task13": true,
+  "dataset_version": "WORKING_DATASET_V1",
+  "versions": {
+    "python": "3.11.0",
+    "sklearn": "1.9.1",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "joblib": "1.6.0",
+    "scipy": "1.16.3"
+  },
+  "full_train_variants": 4,
+  "fold_smoke_pipelines": 6,
+  "b0_real_folds": 3,
+  "a1_real_folds": 1,
+  "folds": [
+    {
+      "fold_id": "FOLD_1",
+      "fit_rows": 60000,
+      "evaluation_rows": 30000,
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-03-26 03:37:17",
+      "evaluation_start": "2018-03-26 04:23:05",
+      "evaluation_end": "2018-12-19 10:44:33",
+      "fit_class_counts": {
+        "1": 25,
+        "2": 38700,
+        "3": 19245,
+        "4": 2030
+      },
+      "evaluation_class_counts": {
+        "1": 5,
+        "2": 19514,
+        "3": 9668,
+        "4": 813
+      },
+      "fit_minority_support": 25,
+      "evaluation_minority_support": 5,
+      "all_four_classes_present": true,
+      "minority_support_caution": true,
+      "support_policy": "Predeclared: all four classes >=1 required; <20 warns, not a performance-driven split adjustment",
+      "strict_chronology": true,
+      "same_timestamp_split": false,
+      "strict_incident_group_overlap": 0,
+      "new_fuzzy_matching": false,
+      "relaxed_duplicate_risk": "NOT_MEASURED",
+      "fit_membership_sha256": "dabdbd2d0f8e1251fc2a71b384743ed9ed3132bfed2568e62657b35a3c5c1f27",
+      "evaluation_membership_sha256": "0b91787482dae33c56a134652d4bdd86d77be130e29239dd12f0db23b84e582d",
+      "existing_mask_cells_in_fold_train": 44732,
+      "academic_mask_cells_not_applied_to_fold_evaluation": 22076,
+      "fit_membership_file": {
+        "path": "data/interim/pipeline/memberships/FOLD_1/fit_membership.parquet",
+        "rows": 60000,
+        "columns": 1,
+        "bytes": 142291,
+        "sha256": "947aa7c24c52b908b6fb3677adfdddf4deaf13e92e740d8eba6edc6e228b199a",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "evaluation_membership_file": {
+        "path": "data/interim/pipeline/memberships/FOLD_1/evaluation_membership.parquet",
+        "rows": 30000,
+        "columns": 1,
+        "bytes": 70253,
+        "sha256": "ec9f89df91a8231bdc83c27a94dd994cd0411e39852d3375841adb4c40334925",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "existing_academic_mask_subset": {
+        "path": "data/interim/pipeline/memberships/FOLD_1/academic_train_existing_mask_subset.parquet",
+        "rows": 44732,
+        "columns": 2,
+        "bytes": 56207,
+        "sha256": "66c6f9941e5a109dc7581c3489e3b4db0cdfcae5a84c4193b8a8e0bbf54dd7f1",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "feature_name",
+            "type": "VARCHAR"
+          }
+        ]
+      }
+    },
+    {
+      "fold_id": "FOLD_2",
+      "fit_rows": 90000,
+      "evaluation_rows": 30000,
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-12-19 10:44:33",
+      "evaluation_start": "2018-12-19 10:54:33",
+      "evaluation_end": "2019-09-20 09:09:00",
+      "fit_class_counts": {
+        "1": 30,
+        "2": 58214,
+        "3": 28913,
+        "4": 2843
+      },
+      "evaluation_class_counts": {
+        "1": 2,
+        "2": 20736,
+        "3": 8311,
+        "4": 951
+      },
+      "fit_minority_support": 30,
+      "evaluation_minority_support": 2,
+      "all_four_classes_present": true,
+      "minority_support_caution": true,
+      "support_policy": "Predeclared: all four classes >=1 required; <20 warns, not a performance-driven split adjustment",
+      "strict_chronology": true,
+      "same_timestamp_split": false,
+      "strict_incident_group_overlap": 0,
+      "new_fuzzy_matching": false,
+      "relaxed_duplicate_risk": "NOT_MEASURED",
+      "fit_membership_sha256": "963371770f5d67589847068479f79247705a348d38f7159668b9fbd389f3a6a1",
+      "evaluation_membership_sha256": "a4a84486e20f3197a5631c3a67a672fefa566515a7bd26cce1fef44fd6590097",
+      "existing_mask_cells_in_fold_train": 66808,
+      "academic_mask_cells_not_applied_to_fold_evaluation": 27838,
+      "fit_membership_file": {
+        "path": "data/interim/pipeline/memberships/FOLD_2/fit_membership.parquet",
+        "rows": 90000,
+        "columns": 1,
+        "bytes": 212370,
+        "sha256": "c783f05b073ab4f23b14777b8a1aa26ad42fb5e53b956ce9a8aeaf84fc2237a5",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "evaluation_membership_file": {
+        "path": "data/interim/pipeline/memberships/FOLD_2/evaluation_membership.parquet",
+        "rows": 30000,
+        "columns": 1,
+        "bytes": 70985,
+        "sha256": "d09fd727740a598cc523d4ffaf486acce8ebeaf0459e9aa405f7ab85e07ef855",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "existing_academic_mask_subset": {
+        "path": "data/interim/pipeline/memberships/FOLD_2/academic_train_existing_mask_subset.parquet",
+        "rows": 66808,
+        "columns": 2,
+        "bytes": 83651,
+        "sha256": "231b060fd139fd9ff5e6a635c8d7d1ec4799350c0223d1ddd3cc4ca482b22fa2",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "feature_name",
+            "type": "VARCHAR"
+          }
+        ]
+      }
+    },
+    {
+      "fold_id": "FOLD_3",
+      "fit_rows": 120000,
+      "evaluation_rows": 30000,
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2019-09-20 09:09:00",
+      "evaluation_start": "2019-09-20 09:09:13",
+      "evaluation_end": "2020-04-30 23:35:07",
+      "fit_class_counts": {
+        "1": 32,
+        "2": 78950,
+        "3": 37224,
+        "4": 3794
+      },
+      "evaluation_class_counts": {
+        "1": 599,
+        "2": 22724,
+        "3": 5855,
+        "4": 822
+      },
+      "fit_minority_support": 32,
+      "evaluation_minority_support": 599,
+      "all_four_classes_present": true,
+      "minority_support_caution": false,
+      "support_policy": "Predeclared: all four classes >=1 required; <20 warns, not a performance-driven split adjustment",
+      "strict_chronology": true,
+      "same_timestamp_split": false,
+      "strict_incident_group_overlap": 0,
+      "new_fuzzy_matching": false,
+      "relaxed_duplicate_risk": "NOT_MEASURED",
+      "fit_membership_sha256": "e8b1fe2e0f88e038f70e4fc609f76ed89e37540e4d0db856823e146586a0b861",
+      "evaluation_membership_sha256": "db1687ec4c95bf4814fb02ab61d5d4d61b8e1b1f6b45bf023edd0e6715574082",
+      "existing_mask_cells_in_fold_train": 94646,
+      "academic_mask_cells_not_applied_to_fold_evaluation": 29900,
+      "fit_membership_file": {
+        "path": "data/interim/pipeline/memberships/FOLD_3/fit_membership.parquet",
+        "rows": 120000,
+        "columns": 1,
+        "bytes": 283155,
+        "sha256": "03b53b9b5c9fb33e88d7700cc7ab3231616b649f5f73c866f769bbc4fad739af",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "evaluation_membership_file": {
+        "path": "data/interim/pipeline/memberships/FOLD_3/evaluation_membership.parquet",
+        "rows": 30000,
+        "columns": 1,
+        "bytes": 71817,
+        "sha256": "5fb923ee1204143fbbb5b2436e74b81308de93e4c9299a131708aa74527fd913",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          }
+        ]
+      },
+      "existing_academic_mask_subset": {
+        "path": "data/interim/pipeline/memberships/FOLD_3/academic_train_existing_mask_subset.parquet",
+        "rows": 94646,
+        "columns": 2,
+        "bytes": 115209,
+        "sha256": "20080b3a89b199a7f254dcc0895a13f6c822bd61944cced8949aae47157250b5",
+        "schema": [
+          {
+            "name": "raw_row_index",
+            "type": "BIGINT"
+          },
+          {
+            "name": "feature_name",
+            "type": "VARCHAR"
+          }
+        ]
+      }
+    }
+  ],
+  "pipeline_variants": [
+    {
+      "pipeline_id": "P0_PRIMARY_B0__FULL_TRAIN",
+      "variant": "P0_PRIMARY_B0",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-B0",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "fit_rows": 150000,
+      "evaluation_rows": 50000,
+      "components_execution": "REUSED_FROZEN_TASK11_COMPONENTS",
+      "fit_membership_sha256": "316a590c4f8eac3039fcdc707510eaad93ecdf4674303a8416fc13e845395f90",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2020-04-30 23:35:07",
+      "convergence": "NOT_APPLICABLE_MEDIAN_MODE",
+      "warnings": "[]",
+      "onehot_columns": 182,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "P1_PRIMARY_A1__FULL_TRAIN",
+      "variant": "P1_PRIMARY_A1",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-A1",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "fit_rows": 150000,
+      "evaluation_rows": 50000,
+      "components_execution": "REUSED_FROZEN_TASK11_COMPONENTS",
+      "fit_membership_sha256": "316a590c4f8eac3039fcdc707510eaad93ecdf4674303a8416fc13e845395f90",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2020-04-30 23:35:07",
+      "convergence": "NOT_CONVERGED_MAX_ITER",
+      "warnings": "[{\"category\": \"ConvergenceWarning\", \"message\": \"[IterativeImputer] Early stopping criterion not reached.\"}]",
+      "onehot_columns": 182,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "C0_NO_WEATHER__FULL_TRAIN",
+      "variant": "C0_NO_WEATHER",
+      "feature_set": "NO_WEATHER",
+      "imputation": "MVI-B0",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "fit_rows": 150000,
+      "evaluation_rows": 50000,
+      "components_execution": "REUSED_FROZEN_TASK11_COMPONENTS",
+      "fit_membership_sha256": "316a590c4f8eac3039fcdc707510eaad93ecdf4674303a8416fc13e845395f90",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2020-04-30 23:35:07",
+      "convergence": "NOT_APPLICABLE_INDEPENDENT_MODE",
+      "warnings": "[]",
+      "onehot_columns": 81,
+      "tabnet_columns": 26
+    },
+    {
+      "pipeline_id": "C1_GUARDED_B0__FULL_TRAIN",
+      "variant": "C1_GUARDED_B0",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-B0",
+      "source_view": "GUARDED_ORIGINAL",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "fit_rows": 150000,
+      "evaluation_rows": 50000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "316a590c4f8eac3039fcdc707510eaad93ecdf4674303a8416fc13e845395f90",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2020-04-30 23:35:07",
+      "convergence": "NOT_APPLICABLE_MEDIAN_MODE",
+      "warnings": "[]",
+      "onehot_columns": 182,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "P0_PRIMARY_B0__FOLD_1",
+      "variant": "P0_PRIMARY_B0",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-B0",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FOLD_TRAIN",
+      "fold_id": "FOLD_1",
+      "fit_rows": 60000,
+      "evaluation_rows": 30000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "dabdbd2d0f8e1251fc2a71b384743ed9ed3132bfed2568e62657b35a3c5c1f27",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-03-26 03:37:17",
+      "convergence": "NOT_APPLICABLE_MEDIAN_MODE",
+      "warnings": "[]",
+      "onehot_columns": 153,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "P0_PRIMARY_B0__FOLD_2",
+      "variant": "P0_PRIMARY_B0",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-B0",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FOLD_TRAIN",
+      "fold_id": "FOLD_2",
+      "fit_rows": 90000,
+      "evaluation_rows": 30000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "963371770f5d67589847068479f79247705a348d38f7159668b9fbd389f3a6a1",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-12-19 10:44:33",
+      "convergence": "NOT_APPLICABLE_MEDIAN_MODE",
+      "warnings": "[]",
+      "onehot_columns": 154,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "P0_PRIMARY_B0__FOLD_3",
+      "variant": "P0_PRIMARY_B0",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-B0",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FOLD_TRAIN",
+      "fold_id": "FOLD_3",
+      "fit_rows": 120000,
+      "evaluation_rows": 30000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "e8b1fe2e0f88e038f70e4fc609f76ed89e37540e4d0db856823e146586a0b861",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2019-09-20 09:09:00",
+      "convergence": "NOT_APPLICABLE_MEDIAN_MODE",
+      "warnings": "[]",
+      "onehot_columns": 172,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "P1_PRIMARY_A1__FOLD_1",
+      "variant": "P1_PRIMARY_A1",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-A1",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FOLD_TRAIN",
+      "fold_id": "FOLD_1",
+      "fit_rows": 60000,
+      "evaluation_rows": 30000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "dabdbd2d0f8e1251fc2a71b384743ed9ed3132bfed2568e62657b35a3c5c1f27",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-03-26 03:37:17",
+      "convergence": "NOT_CONVERGED_MAX_ITER",
+      "warnings": "[{\"category\": \"ConvergenceWarning\", \"message\": \"[IterativeImputer] Early stopping criterion not reached.\"}]",
+      "onehot_columns": 153,
+      "tabnet_columns": 35
+    },
+    {
+      "pipeline_id": "C0_NO_WEATHER__FOLD_1",
+      "variant": "C0_NO_WEATHER",
+      "feature_set": "NO_WEATHER",
+      "imputation": "MVI-B0",
+      "source_view": "ACADEMIC_INJECTED",
+      "fit_scope": "FOLD_TRAIN",
+      "fold_id": "FOLD_1",
+      "fit_rows": 60000,
+      "evaluation_rows": 30000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "dabdbd2d0f8e1251fc2a71b384743ed9ed3132bfed2568e62657b35a3c5c1f27",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-03-26 03:37:17",
+      "convergence": "NOT_APPLICABLE_INDEPENDENT_MODE",
+      "warnings": "[]",
+      "onehot_columns": 80,
+      "tabnet_columns": 26
+    },
+    {
+      "pipeline_id": "C1_GUARDED_B0__FOLD_1",
+      "variant": "C1_GUARDED_B0",
+      "feature_set": "PRIMARY",
+      "imputation": "MVI-B0",
+      "source_view": "GUARDED_ORIGINAL",
+      "fit_scope": "FOLD_TRAIN",
+      "fold_id": "FOLD_1",
+      "fit_rows": 60000,
+      "evaluation_rows": 30000,
+      "components_execution": "FRESH_AUTHORIZED_TRAIN_FIT",
+      "fit_membership_sha256": "dabdbd2d0f8e1251fc2a71b384743ed9ed3132bfed2568e62657b35a3c5c1f27",
+      "fit_start": "2016-02-09 08:06:39",
+      "fit_end": "2018-03-26 03:37:17",
+      "convergence": "NOT_APPLICABLE_MEDIAN_MODE",
+      "warnings": "[]",
+      "onehot_columns": 153,
+      "tabnet_columns": 35
+    }
+  ],
+  "full_train_replay_verified": true,
+  "validation": [
+    {
+      "check": "WORKING_DATASET_V1 LOCKED and TASK11 ready",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "All permitted prepared source/membership input SHA checks pass",
+      "status": "PASS",
+      "category": "INTEGRITY"
+    },
+    {
+      "check": "Source roles and memberships align, validation disjoint",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "Academic changes equal exactly the existing frozen 124546 mask keys; no new injection",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "FOLD_1 unique/disjoint chronology, class presence, no strict candidate-group overlap",
+      "status": "PASS",
+      "category": "TEMPORAL_CV"
+    },
+    {
+      "check": "FOLD_1 train mask subset excludes fold evaluation members",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "FOLD_2 unique/disjoint chronology, class presence, no strict candidate-group overlap",
+      "status": "PASS",
+      "category": "TEMPORAL_CV"
+    },
+    {
+      "check": "FOLD_2 train mask subset excludes fold evaluation members",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "FOLD_3 unique/disjoint chronology, class presence, no strict candidate-group overlap",
+      "status": "PASS",
+      "category": "TEMPORAL_CV"
+    },
+    {
+      "check": "FOLD_3 train mask subset excludes fold evaluation members",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "13 behavior fixtures pass, including invalid stage/scope/synthetic cases",
+      "status": "PASS",
+      "category": "FIXTURE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN FIT P1_PERCEPTRON full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P1_PERCEPTRON expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN FIT P2_LIGHTGBM full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P2_LIGHTGBM expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN FIT P3_TABNET full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P3_TABNET expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN EVALUATION P1_PERCEPTRON full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P1_PERCEPTRON expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN EVALUATION P2_LIGHTGBM full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P2_LIGHTGBM expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN EVALUATION P3_TABNET full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P3_TABNET expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FULL_TRAIN P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN FIT P1_PERCEPTRON full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P1_PERCEPTRON expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN FIT P2_LIGHTGBM full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P2_LIGHTGBM expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN FIT P3_TABNET full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P3_TABNET expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN EVALUATION P1_PERCEPTRON full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P1_PERCEPTRON expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN EVALUATION P2_LIGHTGBM full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P2_LIGHTGBM expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN EVALUATION P3_TABNET full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P3_TABNET expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FULL_TRAIN P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN FIT P1_PERCEPTRON full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P1_PERCEPTRON expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN FIT P2_LIGHTGBM full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P2_LIGHTGBM expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN FIT P3_TABNET full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P3_TABNET expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN EVALUATION P1_PERCEPTRON full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P1_PERCEPTRON expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN EVALUATION P2_LIGHTGBM full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P2_LIGHTGBM expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN EVALUATION P3_TABNET full actual TASK11 replay equivalence",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P3_TABNET expected full feature count",
+      "status": "PASS",
+      "category": "REPLAY"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN full No-Weather invariance to weather changes",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FULL_TRAIN P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FULL_TRAIN P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 forbids full-TRAIN components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_1 P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 forbids full-TRAIN components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_2 P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 forbids full-TRAIN components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P0_PRIMARY_B0__FOLD_3 P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 forbids full-TRAIN components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "P1_PRIMARY_A1__FOLD_1 P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 forbids full-TRAIN components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 full No-Weather invariance to weather changes",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C0_NO_WEATHER__FOLD_1 P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 learned components use exact authorized fit rows and no target/audit",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 forbids full-TRAIN components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",
+      "status": "PASS",
+      "category": "SYNTHETIC_CONTRACT"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 FIT P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 FIT P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 FIT P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 EVALUATION P3_TABNET finite shape/order",
+      "status": "PASS",
+      "category": "INTEGRATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 transforms and generator schema construction never refit learned components",
+      "status": "PASS",
+      "category": "LEAKAGE"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 P1_PERCEPTRON save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 P2_LIGHTGBM save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "C1_GUARDED_B0__FOLD_1 P3_TABNET save/load and deterministic replay",
+      "status": "PASS",
+      "category": "SERIALIZATION"
+    },
+    {
+      "check": "All six planned experiment records include every required schema field",
+      "status": "PASS",
+      "category": "CONTRACT"
+    },
+    {
+      "check": "TASK01-11 reports, configs and source modules remain byte-identical",
+      "status": "PASS",
+      "category": "INTEGRITY"
+    },
+    {
+      "check": "Prior datasets, frozen masks, fitted artifacts and unread TEST/truth stats unchanged",
+      "status": "PASS",
+      "category": "INTEGRITY"
+    },
+    {
+      "check": "Permitted source input SHA checks remain unchanged",
+      "status": "PASS",
+      "category": "INTEGRITY"
+    },
+    {
+      "check": "Four English pipeline/CV/representation/synthetic architecture figures exist",
+      "status": "PASS",
+      "category": "DELIVERY"
+    },
+    {
+      "check": "All serialized pipeline and new artifact checksums verify",
+      "status": "PASS",
+      "category": "INTEGRITY"
+    }
+  ],
+  "passed_checks": 191,
+  "failed_checks": 0,
+  "fixtures_passed": 13,
+  "resources": {
+    "execution_seconds": 114.627,
+    "peak_process_ram_bytes": 794238976,
+    "peak_process_ram_mib": 757.45,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "resource_measurement_scope": "Single controller through calculations/figures/checks; sampled just before final small report writes; not method-specific RAM",
+  "test_accessed": false,
+  "truth_accessed": false,
+  "raw_csv_or_full_duckdb_accessed": false,
+  "classifier_training_executed": false,
+  "synthetic_training_records_generated": 0,
+  "new_injection_executed": false,
+  "task13_executed": false,
+  "academic_35_compliance": "UNCHANGED_CONDITIONAL_PENDING",
+  "generated_tables": [
+    "pipeline_variant_summary",
+    "temporal_cv_fold_summary",
+    "pipeline_representation_summary",
+    "pipeline_leakage_checks",
+    "pipeline_reproducibility_summary",
+    "pipeline_resource_usage"
+  ],
+  "generated_figures": [
+    "end_to_end_preprocessing_pipeline.png",
+    "temporal_cross_validation_design.png",
+    "model_specific_data_representations.png",
+    "synthetic_data_integration_architecture.png"
+  ],
+  "warnings": [
+    "Very low minority support: fold2 evaluation has only 2 Severity=1 rows; class presence is not adequate statistical power",
+    "TASK10 academic A1 warning preserved; actual fold A1 convergence reported separately",
+    "Unknown TabNet embedding ID is valid but not necessarily learned",
+    "Relaxed/fuzzy internal incident duplication risk NOT_MEASURED",
+    "35-feature academic whole-working compliance remains conditional/PENDING"
+  ]
+}

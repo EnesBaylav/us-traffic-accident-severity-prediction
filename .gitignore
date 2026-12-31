@@ -1,0 +1,59 @@
+# Data: keep only reviewed, lightweight metadata; exclude raw/processed datasets and caches.
+/data/*
+!/data/interim/
+/data/interim/*
+!/data/interim/quality/
+/data/interim/quality/*
+!/data/interim/quality/quality_rules_v1.json
+!/data/interim/quality/ingest_v1.json
+!/data/interim/feature_engineering/
+/data/interim/feature_engineering/*
+!/data/interim/feature_engineering/feature_lineage.json
+!/data/interim/pipeline/
+/data/interim/pipeline/*
+!/data/interim/pipeline/feature_lineage.json
+!/data/interim/synthetic/
+/data/interim/synthetic/*
+!/data/interim/synthetic/smotenc/
+/data/interim/synthetic/smotenc/*
+!/data/interim/synthetic/smotenc/artifact_index.json
+!/data/interim/synthetic/ctgan/
+/data/interim/synthetic/ctgan/*
+!/data/interim/synthetic/ctgan/artifact_index.json
+
+# Explicitly exclude the large quality-audit database and generated data/model arrays.
+/data/interim/quality/audit_v1.duckdb
+*.duckdb
+*.parquet
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.pt
+*.pth
+*.log
+
+# Python environments, bytecode and tool caches.
+.venv/
+venv/
+.env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.ruff_cache/
+
+# Presentation source bundle and legacy 68-slide exports are not repository deliverables.
+/PRESENTATION_SOURCE_PACKAGE/
+/PRESENTATION_SOURCE_PACKAGE.zip
+/reports/final/presentation/
+/reports/final/US_Traffic_Accident_Severity_Prediction_Enes_Baylav_TR.pdf
+/reports/final/*_backup.pdf
+/reports/final/*_draft.pdf
+/reports/final/*_temp.pdf
+
+# Common editor/OS noise.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

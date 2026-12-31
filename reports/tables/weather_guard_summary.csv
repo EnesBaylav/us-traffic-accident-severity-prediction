@@ -1,0 +1,3 @@
+﻿partition,rows,before_start_records,at_start_records,after_start_records,unknown_records,weather_cells,already_missing_weather_cells,natural_missing_weather_cells,invalid_weather_cells,newly_masked_weather_cells,remaining_observed_weather_cells,blocked_records,already_missing_cells_in_blocked_records,timestamp_semantics
+TRAIN,150000,74081,290,73763,1866,1350000,211520,211520,0,566379,572101,75629,114282,"Recorded naive timestamps, pandas format=mixed; no timezone conversion; publication/access time unverified"
+VALIDATION,50000,24277,385,24411,927,450000,12348,12348,0,217679,219973,25338,10363,"Recorded naive timestamps, pandas format=mixed; no timezone conversion; publication/access time unverified"

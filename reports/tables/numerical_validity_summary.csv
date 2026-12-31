@@ -1,0 +1,23 @@
+﻿feature,rule_id,rule_definition,rule_type,measurement_unit,evidence,affected_count,affected_percentage,proposed_action,scope,applied_or_planned
+Start_Lat,N01A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Start_Lat,N01B,x < -90 OR x > 90,HARD_INVALID,degrees,User-specified mathematical/physical validity examples; no train-distribution threshold,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Start_Lng,N02A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Start_Lng,N02B,x < -180 OR x > 180,HARD_INVALID,degrees,User-specified mathematical/physical validity examples; no train-distribution threshold,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Temperature(F),N03A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Temperature(F),N03S,x < -100 OR x > 140,SUSPICIOUS,Fahrenheit,UNVERIFIED diagnostic operational reference only; no external hard limit asserted,22,0.00028466457584848805,REVIEW_REQUIRED,FULL_RAW_POPULATION,PLANNED
+Wind_Chill(F),N04A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Wind_Chill(F),N04S,x < -140 OR x > 140,SUSPICIOUS,Fahrenheit,UNVERIFIED diagnostic operational reference only; no external hard limit asserted,15,0.00019408948353306002,REVIEW_REQUIRED,FULL_RAW_POPULATION,PLANNED
+Humidity(%),N05A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Humidity(%),N05B,x < 0 OR x > 100,HARD_INVALID,percent,User-specified mathematical/physical validity examples; no train-distribution threshold,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Pressure(in),N06A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Pressure(in),N06B,x <= 0,HARD_INVALID,inches; positive atmospheric pressure independent of scale,User-specified mathematical/physical validity examples; no train-distribution threshold,3,3.8817896706612004e-05,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Pressure(in),N06S,x > 35,SUSPICIOUS,inches,UNVERIFIED diagnostic operational reference only; no external hard limit asserted,86,0.0011127797055895442,REVIEW_REQUIRED,FULL_RAW_POPULATION,PLANNED
+Visibility(mi),N07A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Visibility(mi),N07B,x < 0,HARD_INVALID,miles,User-specified mathematical/physical validity examples; no train-distribution threshold,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Visibility(mi),N07S,x > 100,SUSPICIOUS,miles,UNVERIFIED diagnostic operational reference only; no external hard limit asserted,15,0.00019408948353306002,REVIEW_REQUIRED,FULL_RAW_POPULATION,PLANNED
+Wind_Speed(mph),N08A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Wind_Speed(mph),N08B,x < 0,HARD_INVALID,miles/hour,User-specified mathematical/physical validity examples; no train-distribution threshold,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Wind_Speed(mph),N08S,x > 150,SUSPICIOUS,miles/hour,UNVERIFIED diagnostic operational reference only; no external hard limit asserted,51,0.0006599042440124041,REVIEW_REQUIRED,FULL_RAW_POPULATION,PLANNED
+Precipitation(in),N09A,Non-finite or unparsable numeric value,HARD_INVALID,source unit,raw field numeric semantics; TASK-01 schema,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Precipitation(in),N09B,x < 0,HARD_INVALID,inches; accumulation period unverified,User-specified mathematical/physical validity examples; no train-distribution threshold,0,0.0,CONVERT_INVALID_CELL_TO_MISSING,FULL_RAW_POPULATION,PLANNED
+Precipitation(in),N09S,x > 10,SUSPICIOUS,inches; accumulation period unverified,UNVERIFIED diagnostic operational reference only; no external hard limit asserted,60,0.0007763579341322401,REVIEW_REQUIRED,FULL_RAW_POPULATION,PLANNED

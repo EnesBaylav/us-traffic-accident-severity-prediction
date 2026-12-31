@@ -1,0 +1,128 @@
+{
+  "version": "TASK15_SYNTHETIC_FIDELITY_V1",
+  "status": "READY_FOR_TASK16",
+  "compared_methods": {
+    "smotenc": "configs/smotenc_generation_manifest.json",
+    "ctgan_extended": "configs/ctgan_sampling_recovery_manifest.json",
+    "ctgan_v1_historical": "configs/ctgan_generation_manifest.json"
+  },
+  "primary_reference": "P0_PRIMARY_B0 original-unit completed eligible real TRAIN (excluding raw_row_index=2638812)",
+  "secondary_reference": "CTGAN 30,000-row fit membership",
+  "normalization_policy": "Normalized Wasserstein = Wasserstein / common real reference STD (NOT_ESTIMABLE if real STD == 0)",
+  "correlation_policy": "Pearson (primary) & Spearman (secondary) on 9 numeric + 12 Boolean 0/1; common estimable pairs; diagonal excluded; constant NaN preserved",
+  "preferred_methods_by_pillar": {
+    "numerical": "SMOTENC",
+    "categorical": "SMOTENC",
+    "correlation": "SMOTENC",
+    "relational": "SMOTENC"
+  },
+  "both_frozen_candidates_retained_for_task16": true,
+  "artifacts": [
+    {
+      "path": "reports/tables/synthetic_reference_summary.csv",
+      "bytes": 762,
+      "sha256": "ecfb23165c22edbe04055ac5eddb7a9d3a2cb19049bfe200fc4db3acc74972d3"
+    },
+    {
+      "path": "reports/tables/synthetic_numerical_fidelity.csv",
+      "bytes": 93434,
+      "sha256": "c01e31556fe5af3c90c47011686585754c403afb24b794430b96c9f7f45f5271"
+    },
+    {
+      "path": "reports/tables/synthetic_categorical_fidelity.csv",
+      "bytes": 62886,
+      "sha256": "530f75f0d69a7da50a6de2ac7f7b66b122aa15cb29305919e2b0e237bba0a200"
+    },
+    {
+      "path": "reports/tables/synthetic_correlation_summary.csv",
+      "bytes": 6639,
+      "sha256": "9aaf61624d97f4d42b17e6de0ec694f2bd83c011dad2f213d82f0938a1dfe8b0"
+    },
+    {
+      "path": "reports/tables/synthetic_correlation_differences.csv",
+      "bytes": 37774,
+      "sha256": "7e3d2d53f829e31534b71430aa0373e5a3a8d3258f7ac7e8365a4523262ae8e2"
+    },
+    {
+      "path": "reports/tables/synthetic_relational_consistency.csv",
+      "bytes": 1905,
+      "sha256": "d6476236db6d797cae9a36bb7a4145aec3a92232a3332dee68c154343987be10"
+    },
+    {
+      "path": "reports/tables/synthetic_diversity_summary.csv",
+      "bytes": 1141,
+      "sha256": "a0ac93a545943eb6c96a651ce1b910149fb21b33a9ad4246e4feac6093eaff56"
+    },
+    {
+      "path": "reports/tables/synthetic_matched_size_sensitivity.csv",
+      "bytes": 4273,
+      "sha256": "c35c869d973b08ef36b74418a21cae58181343c2dd1f4f3a3d4dfd737f52a1d2"
+    },
+    {
+      "path": "reports/tables/ctgan_recovery_fidelity.csv",
+      "bytes": 1109,
+      "sha256": "d7adb21228fab8c8973573be2bd640dd42c4087b62704f92c2c8a472d258a91c"
+    },
+    {
+      "path": "reports/tables/synthetic_fidelity_comparison.csv",
+      "bytes": 3379,
+      "sha256": "872a0e01a0132267cff959eaa223d8807cf1e37c8d57c9a2fbd4684ed3d4cd81"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/01_real_vs_synthetic_numerical_kde_histogram.png",
+      "bytes": 514150,
+      "sha256": "544c3bf4feb456f41e4453e46612b3b0ef5de7b7f9cc5cfe472fda2f1156f940"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/02_absolute_correlation_difference_matrix.png",
+      "bytes": 586339,
+      "sha256": "9987e7f89a0ccf8dac215dbd9079229fee537c1d03788af17a8ebce2df7581d2"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/03_ks_statistic_comparison_by_feature.png",
+      "bytes": 238695,
+      "sha256": "873f51459c734f12c2c3ddc889e32d6dbe54f661ade0eb18870e3705d5ac9c32"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/04_normalized_wasserstein_distance_comparison.png",
+      "bytes": 252587,
+      "sha256": "a5cecfa12b55914fb4657a6afac877d9f74d8faacee2b787d41ba2936ddd83ef"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/05_categorical_distribution_fidelity.png",
+      "bytes": 290770,
+      "sha256": "494cd393b5902f6ee37ee94f952be2578faba29f483bcfa130457bf820d066be"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/06_boolean_feature_frequency_comparison.png",
+      "bytes": 202868,
+      "sha256": "3584f36a9c5f002cb79c2e71dca5c8c4daf7904bf8031c750f0e78708956cc2d"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/07_real_vs_synthetic_coordinate_scatter.png",
+      "bytes": 1564265,
+      "sha256": "0d94c1dd45e4867acd56a0cb643775486b1b535d2dc47f93677772ce22615cc2"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/08_relational_consistency_diagnostics.png",
+      "bytes": 247340,
+      "sha256": "9c635741dd039cb6abc3faa4cffa6534255746ccca013c80398fd28b9130f253"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/09_synthetic_diversity_and_duplicate_analysis.png",
+      "bytes": 175912,
+      "sha256": "851dd44b51d0387e9f8825239749e73f04e6759f7e1d89c2a79a5282b6780b23"
+    },
+    {
+      "path": "reports/figures/synthetic_fidelity/10_class_specific_fidelity_summary.png",
+      "bytes": 209930,
+      "sha256": "c2ee7b4c45ea146b93dc1d5500cb62ec34bb7a3676403c3ff899e9216312198a"
+    }
+  ],
+  "implementation_checksums": {
+    "src/15_synthetic_fidelity_analysis.py": "6d9a49ef5fdaf4ef38e1648b9a3792f2d7488b4d3c957d9d5c935dc6a883c44c",
+    "src/fidelity_metrics.py": "679b3fb2ebf9d953f37cac42f1f6d59d18bbe05f6a22d0f0898bd910e84d795a",
+    "src/fidelity_materials.py": "747590c405d2390a84740c09109d098649babae3e8a2196b6e2c6bc94ce39ef5",
+    "tests/test_task15_fidelity.py": "69b504d82e58ab139ca54c7df732a15650a410bcffa4a3793cebd5f830caf3d3"
+  }
+}

@@ -1,0 +1,13 @@
+﻿partition,Severity,original_population,proposed_excluded_rows,eligible_population,exclusion_percentage,planned_sample_size,remaining_class_count,expected_sample_class_count,sampling_feasible,status,test_policy
+TRAIN,1,3328427,0,3328427,0.0,150000,14778,665.9902710800027,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TRAIN,2,3328427,0,3328427,0.0,150000,2254735,101612.63864281836,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TRAIN,3,3328427,0,3328427,0.0,150000,955131,43044.251834274866,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TRAIN,4,3328427,0,3328427,0.0,150000,103783,4677.1192518267635,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+VALIDATION,1,2390882,0,2390882,0.0,50000,14713,307.68979815816925,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+VALIDATION,2,2390882,0,2390882,0.0,50000,2059328,43066.28265217606,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+VALIDATION,3,2390882,0,2390882,0.0,50000,266249,5568.007956896242,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+VALIDATION,4,2390882,0,2390882,0.0,50000,50592,1058.0195927695302,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TEST,1,2009085,0,2009085,0.0,50000,37875,942.5932700707039,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TEST,2,2009085,0,2009085,0.0,50000,1842918,45864.61000903396,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TEST,3,2009085,0,2009085,0.0,50000,77957,1940.1120410535143,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only
+TEST,4,2009085,0,2009085,0.0,50000,50335,1252.6846798418185,True,PROPOSED_ELIGIBILITY_NOT_CLEANED_DATASET,Fixed label-independent exclusions and aggregate class support only

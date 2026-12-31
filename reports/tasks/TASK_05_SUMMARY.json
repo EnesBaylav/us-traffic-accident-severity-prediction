@@ -1,0 +1,306 @@
+{
+  "task": "TASK-05",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "totals": {
+    "raw_rows": 7728394,
+    "exact_groups": 0,
+    "exact_excess": 0,
+    "duplicate_id_groups": 0,
+    "confirmed_repeated_record_groups": 0,
+    "strong_candidate_groups": 410466,
+    "strong_candidate_rows": 950503,
+    "boundary_relaxed_pairs": 0,
+    "development_conflict_groups_by_category": [
+      {
+        "category": "CONFIRMED_NON_TARGET_RECORD_IDENTITY",
+        "group_count": 0
+      },
+      {
+        "category": "POTENTIAL_REPEATED_INCIDENT",
+        "group_count": 21364
+      },
+      {
+        "category": "DUPLICATE_ID_LABEL_DISAGREEMENT_UNVERIFIED",
+        "group_count": 0
+      }
+    ],
+    "hard_invalid_unique_numeric_cells": 3,
+    "suspicious_rule_hits": 249,
+    "invalid_categorical_cells": 0,
+    "invalid_boolean_cells": 0,
+    "proposed_unique_excluded_rows": 0
+  },
+  "ingest": {
+    "complete": true,
+    "version": "TASK05_AUDIT_V1",
+    "rows": 7728394,
+    "columns": [
+      "ID",
+      "Source",
+      "Severity",
+      "Start_Time",
+      "End_Time",
+      "Start_Lat",
+      "Start_Lng",
+      "End_Lat",
+      "End_Lng",
+      "Distance(mi)",
+      "Description",
+      "Street",
+      "City",
+      "County",
+      "State",
+      "Zipcode",
+      "Country",
+      "Timezone",
+      "Airport_Code",
+      "Weather_Timestamp",
+      "Temperature(F)",
+      "Wind_Chill(F)",
+      "Humidity(%)",
+      "Pressure(in)",
+      "Visibility(mi)",
+      "Wind_Direction",
+      "Wind_Speed(mph)",
+      "Precipitation(in)",
+      "Weather_Condition",
+      "Amenity",
+      "Bump",
+      "Crossing",
+      "Give_Way",
+      "Junction",
+      "No_Exit",
+      "Railway",
+      "Roundabout",
+      "Station",
+      "Stop",
+      "Traffic_Calming",
+      "Traffic_Signal",
+      "Turning_Loop",
+      "Sunrise_Sunset",
+      "Civil_Twilight",
+      "Nautical_Twilight",
+      "Astronomical_Twilight"
+    ],
+    "file_stat": {
+      "bytes": 3058183727,
+      "mtime_ns": 1685224862000000000
+    },
+    "sha256": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
+    "bytes_hashed": 3058183727,
+    "csv_passes_initial_audit": 1,
+    "csv_passes_this_invocation": 0,
+    "checksum_this_invocation": "NOT_RECOMPUTED_CACHE_REUSE",
+    "raw_row_index_definition": "Zero-based parsed CSV data-record position; header excluded; quoted multiline field remains one record.",
+    "raw_equality": "Parsed field strings exactly equal, including empty and NA literal spellings. No whitespace, case or missing normalization for full-record equality.",
+    "hash": "pandas hash_pandas_object uint64 candidates only; real column equality verified in DuckDB group-by",
+    "disk_free_before_bytes": 23407521792
+  },
+  "strict_candidates": {
+    "groups": 410466,
+    "rows_in_groups": 950503,
+    "largest": 42
+  },
+  "relaxed_scope": [
+    {
+      "boundary": "2020-05-01",
+      "window_minutes_each_side": 5,
+      "valid_point_rows": 7,
+      "scope": "SPLIT_BOUNDARY_WINDOWS_ONLY",
+      "full_relaxed_scan": "NOT_MEASURED"
+    },
+    {
+      "boundary": "2022-01-01",
+      "window_minutes_each_side": 5,
+      "valid_point_rows": 11,
+      "scope": "SPLIT_BOUNDARY_WINDOWS_ONLY",
+      "full_relaxed_scan": "NOT_MEASURED"
+    }
+  ],
+  "validation": [
+    {
+      "check": "Raw checksum matches TASK-01",
+      "status": "PASS"
+    },
+    {
+      "check": "Raw row indices unique, dense and deterministic",
+      "status": "PASS"
+    },
+    {
+      "check": "Exact counts reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "Real equality used after hash candidates",
+      "status": "PASS"
+    },
+    {
+      "check": "Exclusion manifest unique",
+      "status": "PASS"
+    },
+    {
+      "check": "Only supported exclusion rules",
+      "status": "PASS"
+    },
+    {
+      "check": "Fuzzy groups never excluded by similarity",
+      "status": "PASS"
+    },
+    {
+      "check": "Eligibility totals reconcile",
+      "status": "PASS"
+    },
+    {
+      "check": "Accepted dates unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "Earlier report artifacts preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "Raw file stat unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "Exact duplicates include target and literal whitespace",
+      "status": "PASS"
+    },
+    {
+      "check": "Non-target equality detects conflicting record",
+      "status": "PASS"
+    },
+    {
+      "check": "Raw whitespace not normalized",
+      "status": "PASS"
+    },
+    {
+      "check": "Deterministic canonical uses smallest raw index",
+      "status": "PASS"
+    },
+    {
+      "check": "Invalid humidity separated from suspicious temperature",
+      "status": "PASS"
+    },
+    {
+      "check": "Finite check treats infinity as hard invalid",
+      "status": "PASS"
+    },
+    {
+      "check": "Haversine within diagnostic radius",
+      "status": "PASS"
+    },
+    {
+      "check": "Weather contract BEFORE_START",
+      "status": "PASS"
+    },
+    {
+      "check": "Weather contract AT_START",
+      "status": "PASS"
+    },
+    {
+      "check": "Weather contract AFTER_START",
+      "status": "PASS"
+    },
+    {
+      "check": "Weather contract UNKNOWN",
+      "status": "PASS"
+    },
+    {
+      "check": "Exclusion indices union is unique",
+      "status": "PASS"
+    },
+    {
+      "check": "Actual SQL fixtures: hash collisions, repeat/conflict eligibility and test-label isolation",
+      "status": "PASS"
+    },
+    {
+      "check": "SQL fixtures including train-mode aggregation pass after final code edits",
+      "status": "PASS"
+    },
+    {
+      "check": "Actual event timestamps reconcile with chronological assignments; no future rows moved",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN statistics use exact TRAIN population denominator",
+      "status": "PASS"
+    },
+    {
+      "check": "Only existing constant features excluded; diagnostic rare features retained",
+      "status": "PASS"
+    },
+    {
+      "check": "All 13 requested tables present",
+      "status": "PASS"
+    },
+    {
+      "check": "All five PNG figures have 300 DPI metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "Every Parquet audit manifest contains row-index key, rule ID and reason",
+      "status": "PASS"
+    },
+    {
+      "check": "Saved hard-invalid numeric manifest matches summary cells",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 32,
+  "failed_checks": 0,
+  "resources": {
+    "execution_seconds": 165.053,
+    "peak_process_ram_bytes": 2308915200,
+    "peak_process_ram_mib": 2201.95,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "resource_scope": "Successful resumed invocation only. Initial CSV ingestion and failed-invocation RAM/runtime peaks NOT_MEASURED; see run log for chronology. Disk peak is for this invocation including retained cache.",
+  "execution_recovery": "Two SQL reserved-alias errors corrected; completed checksum-verified cache reused with zero extra raw CSV passes. Historical failure retained in quality/resolved_execution_failure.json.",
+  "peak_quality_disk_bytes": 4819846123,
+  "current_quality_disk_bytes": 1207664471,
+  "generated_tables": [
+    "data_quality_summary",
+    "exact_duplicate_summary",
+    "duplicate_id_summary",
+    "repeated_incident_summary",
+    "conflicting_label_summary",
+    "cross_partition_duplicate_summary",
+    "numerical_validity_summary",
+    "categorical_validity_summary",
+    "datetime_validity_summary",
+    "zero_variance_summary",
+    "near_zero_variance_summary",
+    "data_quality_decision_register",
+    "post_quality_sampling_feasibility"
+  ],
+  "generated_figures": [
+    "duplicate_issue_distribution.png",
+    "numerical_validity_issues.png",
+    "boolean_feature_rarity.png",
+    "quality_eligibility_by_partition.png",
+    "data_quality_decisions.png"
+  ],
+  "manifests": [
+    "confirmed_development_conflict_rows.parquet",
+    "confirmed_duplicate_groups.parquet",
+    "duplicate_id_review.parquet",
+    "invalid_numeric_cells.parquet",
+    "potential_repeated_incidents.parquet",
+    "proposed_row_exclusions.parquet",
+    "relaxed_boundary_candidates.parquet",
+    "verified_nontarget_record_groups.parquet"
+  ],
+  "limitations": [
+    "Full relaxed matching NOT_MEASURED; exhaustive strict candidates plus relaxed split-boundary windows",
+    "Record identity differs from verified incident identity; fuzzy matches remain unresolved",
+    "Physical operational thresholds beyond user hard rules are suspicious only",
+    "No cleaned/final dataset, feature fit, sampling, imputation or model training executed"
+  ],
+  "material_refresh": {
+    "scope": "Existing aggregate tables and audit store only; zero raw CSV reads",
+    "elapsed_seconds": 3.014,
+    "source": "src/refresh_quality_materials.py using src/05_data_quality_audit.py and src/quality_figures.py"
+  }
+}

@@ -1,0 +1,62 @@
+============================================================
+TASK-06 — WORKING DATASET CREATION
+============================================================
+Original rows: 7728394
+Selected real rows: 250000
+Dataset reduction percentage: 96.7652%
+Row reduction factor: 30.9136
+
+DATA SOURCE
+DuckDB cache reused: YES
+Raw CSV passes: 0
+Sampling method: ordered eligibility + PCG64 simple random choice, without replacement
+Random seed: 42
+
+TEMPORAL SPLIT
+TRAIN rows: 150000
+TRAIN date range: 2016-02-09T08:06:39 – 2020-04-30T23:35:07
+VALIDATION rows: 50000
+VALIDATION date range: 2020-05-01T02:07:22 – 2021-12-31T23:12:37
+TEST rows: 50000
+TEST date range: 2022-01-01T00:21:00 – 2023-03-31T22:29:30
+
+REALIZED CLASS DISTRIBUTION
+Severity 1 — Train / Validation / Test: 631 / 294 / 944
+Severity 2 — Train / Validation / Test: 101674 / 43071 / 45843
+Severity 3 — Train / Validation / Test: 43079 / 5550 / 1991
+Severity 4 — Train / Validation / Test: 4616 / 1085 / 1222
+
+DATA QUALITY
+Selected hard-invalid cells: 0
+Selected suspicious rule hits: 4
+Duplicate source rows: 0
+Cross-partition row-index overlap: 0; incident overlap in quality table; full relaxed NOT_MEASURED
+Train zero variance features: []
+Train all-missing features: []
+
+MISSINGNESS
+Raw-column natural missing percentage: 4.376704%
+Candidate natural missing percentage: 3.282124%
+Minimum 5% condition: FAIL (natural candidate missingness; no injection)
+
+STORAGE
+TRAIN Parquet size: 9737849 bytes
+VALIDATION Parquet size: 4028776 bytes
+TEST Parquet size: 4308374 bytes
+Total working dataset size (3 source partitions): 18074999 bytes
+
+VALIDATION
+Passed checks: 37
+Failed checks: 0
+Synthetic records: 0
+Original data modified: NO
+Model training executed: NO
+
+RESOURCE USAGE
+Execution time: 22.147 seconds
+Peak RAM usage: 2103.67 MiB
+
+DATASET VERSION: WORKING_DATASET_V1
+DATASET LOCK STATUS: LOCKED
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

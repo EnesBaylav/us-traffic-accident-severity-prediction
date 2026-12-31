@@ -1,0 +1,28 @@
+{
+  "status": "PRELIMINARY_MEASURED_TRADEOFF",
+  "preferred_reconstruction_method": "MVI-A1",
+  "preferred_downstream_method": "MVI-B0",
+  "overall_NRMSE_relative_improvement_percentage": 16.859936761418965,
+  "overall_NMAE_relative_improvement_percentage": 17.78618453473696,
+  "recommendation": "Retain both as controlled alternatives until TASK11/12 and model validation; prefer measured reconstruction winner for reconstruction, downstream winner for this fixed learner. No automatic universal winner.",
+  "convergence": {
+    "MVI-B0": {
+      "reconstruction": "NOT_APPLICABLE_MEDIAN_MODE",
+      "academic_train": "NOT_APPLICABLE_MEDIAN_MODE"
+    },
+    "MVI-A1": {
+      "reconstruction": "CONVERGED_NO_WARNING",
+      "academic_train": "NOT_CONVERGED_MAX_ITER"
+    }
+  },
+  "pilot_convergence": "NOT_CONVERGED_MAX_ITER",
+  "no_weather_control_preserved": true,
+  "suspicious_wind": {
+    "raw_row_index": 2638812,
+    "in_fit": true,
+    "observed_value": 703.1,
+    "action": "Preserve original observed value; never reconstruction truth"
+  },
+  "final_preprocessing_strategy": "TO_BE_VALIDATED_IN_TASK11_12_AND_LATER_MODEL_EXPERIMENTS",
+  "no_truth_based_parameter_retuning": true
+}

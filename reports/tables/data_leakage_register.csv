@@ -1,0 +1,47 @@
+﻿attribute_name,policy,direct_model_input,rationale,risk,mitigation,stage
+ID,EXCLUDE_IDENTIFIER,False,Record identifier without predictive context.,Record identifier without predictive context.,EXCLUDE_IDENTIFIER,DESIGN_ONLY
+Source,METADATA_ONLY,False,Provider-specific labels and coverage; audit only.,Provider-specific labels and coverage; audit only.,METADATA_ONLY,DESIGN_ONLY
+Severity,TARGET,False,"Reported traffic impact class, outcome only.","Reported traffic impact class, outcome only.",TARGET,DESIGN_ONLY
+Start_Time,DERIVE_FEATURES,False,Partition assignment and six recorded-time cyclical components only.,Partition assignment and six recorded-time cyclical components only.,DERIVE_FEATURES,DESIGN_ONLY
+End_Time,EXCLUDE_LEAKAGE,False,End time becomes available after start.,End time becomes available after start.,EXCLUDE_LEAKAGE,DESIGN_ONLY
+Start_Lat,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Start_Lng,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+End_Lat,EXCLUDE_LEAKAGE,False,Final affected-area endpoint may be revised.,Final affected-area endpoint may be revised.,EXCLUDE_LEAKAGE,DESIGN_ONLY
+End_Lng,EXCLUDE_LEAKAGE,False,Final affected-area endpoint may be revised.,Final affected-area endpoint may be revised.,EXCLUDE_LEAKAGE,DESIGN_ONLY
+Distance(mi),EXCLUDE_LEAKAGE,False,Affected road extent may reflect later updates.,Affected road extent may reflect later updates.,EXCLUDE_LEAKAGE,DESIGN_ONLY
+Description,EXCLUDE_LEAKAGE,False,Free text may include impact or later incident updates.,Free text may include impact or later incident updates.,EXCLUDE_LEAKAGE,DESIGN_ONLY
+Street,EXCLUDE_HIGH_CARDINALITY,False,Fine location identity and many levels; State is the chosen location granularity.,Fine location identity and many levels; State is the chosen location granularity.,EXCLUDE_HIGH_CARDINALITY,DESIGN_ONLY
+City,EXCLUDE_HIGH_CARDINALITY,False,Fine location and many observed levels; generalization review deferred.,Fine location and many observed levels; generalization review deferred.,EXCLUDE_HIGH_CARDINALITY,DESIGN_ONLY
+County,EXCLUDE_REDUNDANCY,False,Design choice to use State-level location; statistical redundancy has not been established.,Design choice to use State-level location; statistical redundancy has not been established.,EXCLUDE_REDUNDANCY,DESIGN_ONLY
+State,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Zipcode,EXCLUDE_HIGH_CARDINALITY,False,Nominal postal identifier with fine geographic granularity; preserve leading zeros in audit.,Nominal postal identifier with fine geographic granularity; preserve leading zeros in audit.,EXCLUDE_HIGH_CARDINALITY,DESIGN_ONLY
+Country,EXCLUDE_ZERO_VARIANCE,False,Single observed country value in TASK-01.,Single observed country value in TASK-01.,EXCLUDE_ZERO_VARIANCE,DESIGN_ONLY
+Timezone,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Airport_Code,METADATA_ONLY,False,Station provenance and selection audit; availability review remains pending.,Station provenance and selection audit; availability review remains pending.,METADATA_ONLY,DESIGN_ONLY
+Weather_Timestamp,METADATA_ONLY,False,Weather guard and timing audit only.,Weather guard and timing audit only.,METADATA_ONLY,DESIGN_ONLY
+Temperature(F),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Wind_Chill(F),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Humidity(%),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Pressure(in),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Visibility(mi),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Wind_Direction,INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Wind_Speed(mph),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Precipitation(in),INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Weather_Condition,INCLUDE_CONDITIONAL,True,Use only after weather timestamp guard.,Future observation/access uncertainty and mask-pattern proxy,Timestamp guard before every learned fit; No-Weather control,DESIGN_ONLY
+Amenity,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Bump,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Crossing,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Give_Way,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Junction,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+No_Exit,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Railway,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Roundabout,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Station,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Stop,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Traffic_Calming,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Traffic_Signal,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Turning_Loop,EXCLUDE_ZERO_VARIANCE,False,Single nonmissing Boolean level over the full raw dataset.,Single nonmissing Boolean level over the full raw dataset.,EXCLUDE_ZERO_VARIANCE,DESIGN_ONLY
+Sunrise_Sunset,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Civil_Twilight,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Nautical_Twilight,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY
+Astronomical_Twilight,INCLUDE,True,Base event-context candidate; train quality audit still pending.,Base event-context candidate; train quality audit still pending.,INCLUDE,DESIGN_ONLY

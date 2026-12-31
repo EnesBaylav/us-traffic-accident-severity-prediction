@@ -1,0 +1,9 @@
+﻿feature,canonical_candidate,literal_variants,collision_category_count,rows,transformation,status,risk
+State,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping
+Timezone,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping
+Wind_Direction,calm,"[[""Calm"", 8138], [""CALM"", 4477]]",2,12615,strip + casefold (diagnostic only),NOT_APPLIED,Different literal categories would collide; semantic equivalence unverified
+Weather_Condition,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping
+Sunrise_Sunset,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping
+Civil_Twilight,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping
+Nautical_Twilight,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping
+Astronomical_Twilight,NONE,[],0,0,strip + casefold (diagnostic only),NOT_APPLIED,No TRAIN variants detected; no semantic synonym mapping

@@ -1,0 +1,45 @@
+============================================================
+TASK-02 — ATTRIBUTE & VARIABLE ANALYSIS
+============================================================
+Total attributes: 46
+Documented attributes: 46
+Verified descriptions: 0
+Inferred descriptions: 46
+Unverified descriptions: 0
+Feature groups: 12
+Provisional candidate features: 29
+Categorical + Boolean candidate ratio: 68.9655%
+
+WORKING DATASET PLAN
+Target real rows: 250000
+Planned train rows: 150000
+Planned validation rows: 50000
+Planned test rows: 50000
+
+TEMPORAL SAMPLING
+Sampling executed: NO
+Temporal split finalized: NO
+Rare class feasibility:
+         plan      split  population_class_count  expected_sample_class_count
+    A_CURRENT      Train                   29340                  1059.064058
+    A_CURRENT Validation                     151                     4.828128
+    A_CURRENT       Test                   37875                   942.593270
+B_ALTERNATIVE      Train                     969                    48.830175
+B_ALTERNATIVE Validation                   28522                   519.968527
+B_ALTERNATIVE       Test                   37875                   942.593270
+Recommended split: B_ALTERNATIVE, provisional; train rare class remains limited
+
+VALIDATION
+Schema consistency: PASS
+Missingness consistency: PASS
+Data dictionary completeness: PASS
+Raw data modified: NO
+Generated figures: 4
+Generated tables: 11
+
+RESOURCE USAGE
+Execution time: 1.044 seconds
+Peak RAM usage: 167.86 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

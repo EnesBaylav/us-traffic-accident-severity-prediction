@@ -1,0 +1,55 @@
+============================================================
+TASK-14 — CTGAN SYNTHETIC GENERATION
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+CTGAN version: 0.13.0
+PyTorch version: 2.15.0+cpu
+Device: CPU (4 threads, enable_gpu=False)
+Random seed: 42
+Configured epochs: 50
+Actual completed epochs: FULL=50, F1=50, F2=50, F3=50 (TRAINING_COMPLETED)
+
+FIT
+Full-TRAIN eligible donors: 149999
+Actual CTGAN fit rows: 30000
+Fit Severity 1 / 2 / 3 / 4 counts: 631 / 17386 / 7367 / 4616
+
+GENERATION
+Full Severity 1 synthetic: 1954
+Full Severity 4 synthetic: 9232
+Total full synthetic: 11186
+Augmented TRAIN: 161186
+Fold 1 / 2 / 3 synthetic: 4064 / 5689 / 7590
+Candidate acceptance rates: Full Sev1=1.55%, Full Sev4=8.75%
+Rejected wrong-class records: 477592 (all scopes; Full=214179)
+Rejected invalid records: 9604 (all scopes; Full=7077)
+
+QUALITY
+Accepted invalid records: 0
+Synthetic-real exact matches: 0 (Full-TRAIN)
+Synthetic duplicates: 0 repeated after first (Full-TRAIN; 11186 unique vectors)
+State-coordinate diagnostic: 10043 outside observed TRAIN State bounding box (Full-TRAIN)
+Unseen daylight-hour combinations: 1443 (Full-TRAIN)
+
+REPRODUCIBILITY
+Generator save/load: PASS (all 4 scopes verified by SHA-256 & reload)
+Checkpoint sampling replay: EXACT_MATCH (all 4 scopes, max_diff=0.0)
+Independent retraining determinism: NOT_MEASURED
+
+RESOURCE USAGE
+Pilot time: 73.01s fit (3 epochs; est 50 ep = 20.28 min; total pilot 77.63s)
+Full CTGAN fit time: 421.00s (8.42s/epoch)
+Fold fit times: FOLD_1=351.8s / FOLD_2=409.4s / FOLD_3=380.2s
+Sampling times: FULL_TRAIN=17.2s / FOLD_1=4.8s / FOLD_2=6.5s / FOLD_3=11.2s
+Peak RAM: 883.93 MiB (max scope child process; controller parent 593.94 MiB)
+Total measured execution time: 1662.29s (controller end-to-end)
+
+VALIDATION
+Passed checks: 64
+Failed checks: 4
+TEST accessed: NO
+Classifier training: NO
+Original data modified: NO
+
+FINAL STATUS: PARTIAL — NOT_READY_FOR_TASK15
+============================================================

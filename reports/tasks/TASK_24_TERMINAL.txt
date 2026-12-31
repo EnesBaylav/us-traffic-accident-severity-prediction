@@ -1,0 +1,46 @@
+============================================================
+TASK-24 — FINAL ACADEMIC PROJECT REPORT
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Source tasks consolidated: TASK-01 through TASK-23 (including TASK-14A)
+Source artefacts verified: 24 task reports, 259 tables, 190 figures, 10 locked TEST predictions
+
+FINAL REPORT
+Report chapters: 15 chapters + Front Matter + Verified References + Appendices A-E (EN + TR)
+Word document generated: YES (reports/final/FINAL_ACADEMIC_REPORT_EN.docx; 11 embedded 300-DPI figures, 3 tables)
+Tables: 15 indexed report tables + 6 master CSV registries
+Figures: 19 curated figures indexed (all 6/6 mandatory diagnostic plots verified)
+References: 9 verified bibliographic references
+
+ACADEMIC COMPLIANCE
+PASS requirements: 15 / 18
+Conditional requirements: 1 (REQ-04: 5.00% on 29-base vs 4.14% on 35-engineered)
+Partial/failed requirements: 0
+Unverified requirements: 0
+Oral defense pending: 2 (REQ-17 team allocation, REQ-18 live oral/code defense)
+
+SCIENTIFIC CONCLUSIONS
+Best primary model: PRIM_LGBM_I20-L02_LGBM_ROS_W025 (TEST Macro F1=0.268774, ROC-AUC=0.6189)
+Best observed registered model: SEC_DEV_L18_08_ROS (TEST Macro F1=0.278932)
+Best real-only model: REF_L18_10_NO_WEATHER (0.273161; 35-feature Real B0 LGBM=0.269112)
+Synthetic data findings: SMOTENC >> CTGAN in fidelity (KS 0.0289 vs 0.5142); TabNet+SMOTENC gained +0.0216 on TEST while ROS led LightGBM
+Imputation findings: A1 (MICE BayesianRidge) improved numerical reconstruction over B0 (Median/Mode) without consistent downstream classification gain
+Major limitations: Extreme imbalance, severe TRAIN->TEST label/Source shift (TVD=0.2537, Source1 27.5%->88.1%), Sev1 ranking collapse (AUC <0.50), uncalibrated scores
+Deployment readiness: NOT_READY_FOR_OPERATIONAL_DEPLOYMENT (retrospective traffic-impact research only)
+
+PRESENTATION HANDOFF
+Planned slides: 50 slides (reports/final/TASK25_PRESENTATION_BLUEPRINT.md)
+Mandatory figures available: YES (6 / 6 verified at 300 DPI)
+Defense questions: 45 bilingual EN/TR Q&A (reports/final/ORAL_DEFENSE_QA_EN_TR.md)
+Blueprint generated: YES (PowerPoint NOT generated in TASK-24)
+
+VALIDATION
+Passed checks: 11
+Failed checks: 0
+Previous artefacts modified: NO
+New model training: NO
+New inference: NO
+TEST-based tuning: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK25
+============================================================

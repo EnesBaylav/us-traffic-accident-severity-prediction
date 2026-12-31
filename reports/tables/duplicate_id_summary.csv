@@ -1,0 +1,2 @@
+﻿missing_id_count,unique_id_count,duplicate_id_groups,rows_with_duplicate_ids,duplicate_id_excess,duplicate_ids_identical_content,duplicate_ids_differing_content,duplicate_ids_across_sources,duplicate_ids_across_partitions,source_id_excess,identity_policy
+0,7728394,0,0.0,0.0,0,0,0,0,0,ID alone is not verified global incident identity; differing content REVIEW_REQUIRED

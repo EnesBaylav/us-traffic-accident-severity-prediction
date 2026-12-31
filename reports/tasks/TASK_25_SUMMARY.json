@@ -1,0 +1,60 @@
+{
+  "task": "TASK-25A",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "project_status": "PROJECT_TECHNICAL_AND_PRESENTATION_WORK_COMPLETE",
+  "presentation": {
+    "editable_tables": 33,
+    "embedded_figures": 20,
+    "internal_ooxml_relationships": 395,
+    "main_slides": 50,
+    "appendix_slides": 18,
+    "total_slides": 68,
+    "notes_present": 68,
+    "mandatory_plot_components": 8,
+    "mandatory_categories": 6
+  },
+  "visual_qa": "POWERPOINT_RENDER_AND_VISUAL_REVIEW_PASS",
+  "checks": {
+    "locked_dataset": true,
+    "prior_report_config_artefacts_unchanged": true,
+    "candidate_registry_unchanged": true,
+    "ten_prediction_file_hashes_match": true,
+    "no_model_training_or_inference": true,
+    "no_test_partition_access_or_tuning": true,
+    "main_and_appendix_slide_counts": true,
+    "ooxml_integrity": true,
+    "turkish_notes_all_slides": true,
+    "mandatory_diagnostics": true,
+    "verified_sources_and_figures": true,
+    "conditional_missingness_preserved": true,
+    "all_three_model_families": true,
+    "tstr_trtr_distinguished": true,
+    "word_delivery_audit": true,
+    "code_defense_and_qa_bank": true,
+    "native_tables_and_shapes": true,
+    "figure_aspect_ratios": true,
+    "powerpoint_render": true,
+    "text_bounds": true,
+    "visual_review": true
+  },
+  "academic": {
+    "PASS": 15,
+    "CONDITIONAL": 1,
+    "PENDING_ORAL_DEFENSE": 2
+  },
+  "resources": {
+    "execution_seconds": 2.818,
+    "peak_python_process_mib": 100.64,
+    "powerpoint_peak_ram": "NOT_MEASURED",
+    "pptx_bytes": 7128295,
+    "powerpoint_render_seconds": 24.653,
+    "finalization_seconds": 1.165,
+    "measurement_scope": "Python build and PowerPoint render measured separately. PowerPoint peak memory was not sampled."
+  },
+  "oral_defense_pending": true,
+  "new_model_training": false,
+  "new_inference": false,
+  "test_partition_accessed": false,
+  "test_based_tuning": false,
+  "prior_artifacts_modified": false
+}

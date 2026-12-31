@@ -1,0 +1,62 @@
+============================================================
+TASK-05 — DATA QUALITY AUDIT
+============================================================
+Raw dataset rows: 7728394
+CSV passes: 0 this invocation; 1 initial ingest
+
+DUPLICATES
+Exact duplicate groups: 0
+Excess exact duplicate rows: 0
+Duplicate ID groups: 0
+Confirmed repeated-record groups: 0
+Potential repeated-incident candidates: 410466 strict groups; 0 boundary pairs; full relaxed NOT_MEASURED
+Conflicting label groups: [{'category': 'CONFIRMED_NON_TARGET_RECORD_IDENTITY', 'group_count': 0}, {'category': 'POTENTIAL_REPEATED_INCIDENT', 'group_count': 21364}, {'category': 'DUPLICATE_ID_LABEL_DISAGREEMENT_UNVERIFIED', 'group_count': 0}]
+Cross-partition confirmed groups: 0
+Cross-partition potential groups: 0
+
+VALIDITY
+Hard-invalid numerical cells: 3
+Suspicious numerical cells: 249 per-rule hits
+Invalid categorical cells: 0
+Invalid Boolean cells: 0
+Invalid Start_Time records: 0
+Date consistency issues: [{'rule_id': 'D_START_MISSING', 'affected_count': 0}, {'rule_id': 'D_START_PARSE', 'affected_count': 0}, {'rule_id': 'D_START_PERIOD', 'affected_count': 0}, {'rule_id': 'D_END_MISSING', 'affected_count': 0}, {'rule_id': 'D_END_PARSE', 'affected_count': 0}, {'rule_id': 'D_END_BEFORE', 'affected_count': 0}, {'rule_id': 'D_WEATHER_PARSE', 'affected_count': 0}, {'rule_id': 'D_WEATHER_FUTURE', 'affected_count': 3787674}, {'rule_id': 'D_WEATHER_UNKNOWN', 'affected_count': 120228}]
+Proposed invalid-to-missing cells: 3 numerical; see category validity separately
+
+FEATURE QUALITY
+Train zero variance features: ['Country', 'Turning_Loop']
+Train all-missing features: []
+Train near-zero variance features: ['Bump', 'Roundabout', 'Traffic_Calming']
+Recommended feature exclusions: Country, Turning_Loop (existing policy); sample/fold filtering pending
+Retained rare features: Roundabout, Bump, Traffic_Calming, No_Exit
+
+POST-QUALITY FEASIBILITY
+Unique proposed excluded rows: 0
+Eligible train population: 3328427
+Eligible validation population: 2390882
+Eligible test population: 2009085
+Expected train Severity 1: 665.99
+Expected validation Severity 1: 307.69
+Expected test Severity 1: 942.59
+250,000-record sampling feasible: True
+
+VALIDATION
+Passed checks: 32
+Failed checks: 0
+Raw data modified: NO
+Final sampling executed: NO
+Model training executed: NO
+
+ARTIFACTS
+Generated tables: 13
+Generated figures: 5
+Generated manifests: 8
+
+RESOURCE USAGE
+Measurement scope: Successful resumed invocation only. Initial CSV ingestion and failed-invocation RAM/runtime peaks NOT_MEASURED; see run log for chronology. Disk peak is for this invocation including retained cache.
+Execution time: 165.053 seconds
+Peak RAM usage: 2201.95 MiB
+Temporary disk usage: peak 4819846123 bytes; includes retained audit store
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

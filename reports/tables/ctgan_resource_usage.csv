@@ -1,0 +1,6 @@
+﻿scope,actual_fit_rows,completed_epochs,fit_seconds,mean_epoch_seconds,sampling_seconds,replay_seconds,scope_execution_seconds,peak_scope_process_ram_mib,resource_scope
+PILOT_3EP_FULL_TRAIN,30000,3,73.0088,24.3363,0.2065,0.0,77.6304,698.05,3-epoch feasibility pilot child process (not used as final generator)
+FULL_TRAIN,30000,50,421.0037,8.4201,17.1751,0.4373,446.596,883.93,Independent scope child process (fit + rejection sampling + replay + transforms)
+FOLD_1,30000,50,351.8193,7.0364,4.8191,0.452,360.072,631.14,Independent scope child process (fit + rejection sampling + replay + transforms)
+FOLD_2,30000,50,409.4441,8.1889,6.5269,0.6396,420.971,706.62,Independent scope child process (fit + rejection sampling + replay + transforms)
+FOLD_3,30000,50,380.2365,7.6047,11.1805,0.6627,397.531,794.85,Independent scope child process (fit + rejection sampling + replay + transforms)

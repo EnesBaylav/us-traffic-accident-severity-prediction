@@ -1,0 +1,147 @@
+{
+  "version": "TASK12_EXPERIMENT_EXECUTION_V1",
+  "required_fields": [
+    "experiment_id",
+    "dataset_version",
+    "feature_set",
+    "training_view",
+    "imputation_method",
+    "scaler",
+    "representation",
+    "fit_scope",
+    "fold_id",
+    "augmentation_method",
+    "random_seed",
+    "model_id",
+    "source_manifest_checksum"
+  ],
+  "augmentation_options": [
+    "NONE",
+    "SMOTENC",
+    "CTGAN"
+  ],
+  "model_options": [
+    "DUMMY",
+    "PERCEPTRON",
+    "LIGHTGBM",
+    "TABNET"
+  ],
+  "pipeline_variants": [
+    "P0_PRIMARY_B0",
+    "P1_PRIMARY_A1",
+    "C0_NO_WEATHER",
+    "C1_GUARDED_B0"
+  ],
+  "representation_model_contract": {
+    "PERCEPTRON": "P1_PERCEPTRON",
+    "LIGHTGBM": "P2_LIGHTGBM",
+    "TABNET": "P3_TABNET",
+    "DUMMY": "Target-only baseline; no preprocessing-derived predictor needed"
+  },
+  "lightgbm_required_parameters": {
+    "zero_as_missing": false,
+    "use_missing": true
+  },
+  "tabnet_unknown_embedding": "Unknown index 0 is in range but may be untrained; do not claim unseen-level embedding was learned",
+  "planned_experiments": [
+    {
+      "experiment_id": "REAL_B0",
+      "dataset_version": "WORKING_DATASET_V1",
+      "feature_set": "PRIMARY",
+      "training_view": "ACADEMIC_INJECTED",
+      "imputation_method": "MVI-B0",
+      "scaler": "NONE",
+      "representation": "P2_LIGHTGBM",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "augmentation_method": "NONE",
+      "random_seed": 42,
+      "model_id": "LIGHTGBM",
+      "source_manifest_checksum": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+      "status": "CONFIGURATION_ONLY_NOT_EXECUTED"
+    },
+    {
+      "experiment_id": "REAL_A1",
+      "dataset_version": "WORKING_DATASET_V1",
+      "feature_set": "PRIMARY",
+      "training_view": "ACADEMIC_INJECTED",
+      "imputation_method": "MVI-A1",
+      "scaler": "NONE",
+      "representation": "P2_LIGHTGBM",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "augmentation_method": "NONE",
+      "random_seed": 42,
+      "model_id": "LIGHTGBM",
+      "source_manifest_checksum": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+      "status": "CONFIGURATION_ONLY_NOT_EXECUTED"
+    },
+    {
+      "experiment_id": "NO_WEATHER",
+      "dataset_version": "WORKING_DATASET_V1",
+      "feature_set": "NO_WEATHER",
+      "training_view": "ACADEMIC_INJECTED",
+      "imputation_method": "MVI-B0",
+      "scaler": "NONE",
+      "representation": "P2_LIGHTGBM",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "augmentation_method": "NONE",
+      "random_seed": 42,
+      "model_id": "LIGHTGBM",
+      "source_manifest_checksum": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+      "status": "CONFIGURATION_ONLY_NOT_EXECUTED"
+    },
+    {
+      "experiment_id": "GUARDED_SENSITIVITY",
+      "dataset_version": "WORKING_DATASET_V1",
+      "feature_set": "PRIMARY",
+      "training_view": "GUARDED_ORIGINAL",
+      "imputation_method": "MVI-B0",
+      "scaler": "NONE",
+      "representation": "P2_LIGHTGBM",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "augmentation_method": "NONE",
+      "random_seed": 42,
+      "model_id": "LIGHTGBM",
+      "source_manifest_checksum": "e7be02fae56ad4a0c0376ad284f30cf923f5b8cbe8d3912800fc64829bef4c25",
+      "status": "CONFIGURATION_ONLY_NOT_EXECUTED"
+    },
+    {
+      "experiment_id": "B0_SMOTENC",
+      "dataset_version": "WORKING_DATASET_V1",
+      "feature_set": "PRIMARY",
+      "training_view": "ACADEMIC_INJECTED",
+      "imputation_method": "MVI-B0",
+      "scaler": "NONE",
+      "representation": "P2_LIGHTGBM",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "augmentation_method": "SMOTENC",
+      "random_seed": 42,
+      "model_id": "LIGHTGBM",
+      "source_manifest_checksum": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+      "status": "CONFIGURATION_ONLY_NOT_EXECUTED"
+    },
+    {
+      "experiment_id": "B0_CTGAN",
+      "dataset_version": "WORKING_DATASET_V1",
+      "feature_set": "PRIMARY",
+      "training_view": "ACADEMIC_INJECTED",
+      "imputation_method": "MVI-B0",
+      "scaler": "NONE",
+      "representation": "P2_LIGHTGBM",
+      "fit_scope": "FULL_TRAIN",
+      "fold_id": null,
+      "augmentation_method": "CTGAN",
+      "random_seed": 42,
+      "model_id": "LIGHTGBM",
+      "source_manifest_checksum": "3a7249496b7cdd5f633872e7da31f2530be47c4fc274a57fb5ccd2e45b0aa309",
+      "status": "CONFIGURATION_ONLY_NOT_EXECUTED"
+    }
+  ],
+  "configuration_only": true,
+  "classifiers_executed": false,
+  "augmentation_executed": false
+}

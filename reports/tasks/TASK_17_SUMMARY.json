@@ -1,0 +1,126 @@
+{
+  "task": "TASK-17",
+  "dataset_version": "WORKING_DATASET_V1 LOCKED",
+  "grid_configuration_count": 12,
+  "selected_config": {
+    "config_id": "G04_ROB_e0.01_pl2",
+    "config_order": 4,
+    "scaler": "ROBUST_FALLBACK",
+    "eta0": 0.01,
+    "penalty": "l2",
+    "alpha": 0.0001,
+    "epochs": 20,
+    "mean_eval_macro_f1": 0.29314,
+    "mean_eval_balanced_accuracy": 0.295336,
+    "pooled_oof_macro_f1": 0.298693
+  },
+  "validation_macro_f1": {
+    "P17-01_REAL_B0": 0.263042,
+    "P17-02_SQRT_WEIGHT": 0.250599,
+    "P17-03_BALANCED_WEIGHT": 0.187363,
+    "P17-04_SMOTENC": 0.237634,
+    "P17-05_CTGAN": 0.236922,
+    "P17-06_ROS": 0.241933,
+    "P17-07_REAL_A1": 0.249511,
+    "P17-08_NO_WEATHER": 0.242808,
+    "P17-09_GUARDED_B0": 0.254384
+  },
+  "minority_summary": {
+    "severity_1": "P17-01:0.041/0.038(TP=12,FP=323), P17-02:0.160/0.071(TP=47,FP=980), P17-03:0.721/0.039(TP=212,FP=10373), P17-04:0.000/0.000(TP=0,FP=109), P17-05:0.000/0.000(TP=0,FP=284), P17-06:0.017/0.022(TP=5,FP=164), P17-07:0.000/0.000(TP=0,FP=35), P17-08:0.000/0.000(TP=0,FP=0), P17-09:0.003/0.006(TP=1,FP=39)",
+    "severity_4": "P17-01:0.057/0.043, P17-02:0.158/0.059, P17-03:0.361/0.065, P17-04:0.189/0.059, P17-05:0.097/0.039, P17-06:0.319/0.062, P17-07:0.003/0.005, P17-08:0.129/0.043, P17-09:0.000/0.000"
+  },
+  "best_strategy": {
+    "experiment_id": "P17-01_REAL_B0",
+    "macro_f1": 0.263042,
+    "delta_vs_real": 0.0
+  },
+  "resource_usage": {
+    "total_fit_seconds": 52.26,
+    "execution_seconds": 176.86,
+    "peak_ram_mib": 1927.18
+  },
+  "validation": {
+    "passed_checks": 15,
+    "failed_checks": 0,
+    "fixtures_passed": 6,
+    "checks": [
+      {
+        "check": "working_dataset_v1_locked",
+        "passed": true,
+        "detail": "LOCKED"
+      },
+      {
+        "check": "prior_task01_16_artifacts_unchanged",
+        "passed": true,
+        "detail": "8 files verified"
+      },
+      {
+        "check": "no_test_or_truth_accessed",
+        "passed": true,
+        "detail": "Enforced by sys.addaudithook(task16_hook)"
+      },
+      {
+        "check": "no_outer_validation_fit_or_tuning",
+        "passed": true,
+        "detail": "VALIDATION strictly closed until all 9 full-TRAIN models fitted"
+      },
+      {
+        "check": "fold_preprocessing_and_synthetic_isolation",
+        "passed": true,
+        "detail": "Each fold used only its own fitted pipeline & synthetic partition"
+      },
+      {
+        "check": "real_only_grid_selection_completed",
+        "passed": true,
+        "detail": "Selected G04_ROB_e0.01_pl2 @ epoch 20"
+      },
+      {
+        "check": "class_weights_exact_and_no_double_weighting",
+        "passed": true,
+        "detail": "SQRT mean=1.0, BALANCED exact, Perceptron class_weight=None"
+      },
+      {
+        "check": "full_train_augmentation_class_budgets_identical",
+        "passed": true,
+        "detail": "{1: 3155, 2: 101674, 3: 43079, 4: 13848}"
+      },
+      {
+        "check": "feature_dimensions_exact",
+        "passed": true,
+        "detail": "Full=182, No-Weather=81, Folds=153/154/172"
+      },
+      {
+        "check": "no_nonfinite_coefficients_or_scores",
+        "passed": true,
+        "detail": "0 nonfinite coefficients across all 9 models"
+      },
+      {
+        "check": "model_serialization_equivalence_verified",
+        "passed": true,
+        "detail": "All 9 joblib models exact predict & decision_function match"
+      },
+      {
+        "check": "all_9_tables_present",
+        "passed": true,
+        "detail": "9 CSV files"
+      },
+      {
+        "check": "all_9_figures_300dpi",
+        "passed": true,
+        "detail": "9 PNG files @ 300 DPI"
+      },
+      {
+        "check": "unit_fixtures_all_passed",
+        "passed": true,
+        "detail": "6/6 PASS"
+      },
+      {
+        "check": "no_new_synthetic_generation",
+        "passed": true,
+        "detail": "Reused existing TASK-13/14A partitions only"
+      }
+    ]
+  },
+  "final_status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK18",
+  "ready_for_task18": true
+}

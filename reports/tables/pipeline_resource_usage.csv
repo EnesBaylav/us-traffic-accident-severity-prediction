@@ -1,0 +1,12 @@
+﻿pipeline_id,fit_rows,setup_or_fit_seconds,fit_performed_this_invocation,transform_validation_replay_seconds,method_specific_peak_ram,scope,execution_seconds,peak_process_ram_mib
+P0_PRIMARY_B0__FULL_TRAIN,150000.0,0.8612950000097044,False,13.607750700000906,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+P1_PRIMARY_A1__FULL_TRAIN,150000.0,0.6006464999809396,False,16.2742221999506,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+C0_NO_WEATHER__FULL_TRAIN,150000.0,0.5102994000189938,False,9.455574499996146,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+C1_GUARDED_B0__FULL_TRAIN,150000.0,2.5187689999875147,True,8.079143100010697,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+P0_PRIMARY_B0__FOLD_1,60000.0,0.7644429000210948,True,3.076156800001627,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+P0_PRIMARY_B0__FOLD_2,90000.0,1.411797500011744,True,4.7385684000037145,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+P0_PRIMARY_B0__FOLD_3,120000.0,1.811674500000663,True,6.539406600000802,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+P1_PRIMARY_A1__FOLD_1,60000.0,3.7879962000006344,True,3.0623299999861047,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+C0_NO_WEATHER__FOLD_1,60000.0,0.5663255999970715,True,2.0384748999786098,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+C1_GUARDED_B0__FOLD_1,60000.0,0.697767700010445,True,2.816992600011872,NOT_MEASURED,Controller process; per-job RAM not independently measured,NOT_MEASURED,NOT_MEASURED
+CONTROLLER,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,NOT_MEASURED,Single controller through calculations/figures/checks; sampled just before final small report writes; not method-specific RAM,114.627,757.45

@@ -1,0 +1,48 @@
+============================================================
+TASK-16 — SYNTHETIC DATA UTILITY
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+SMOTENC utility class counts: {1: 2000, 2: 2000, 3: 2000, 4: 2000}
+CTGAN utility class counts: {1: 2000, 2: 2000, 3: 2000, 4: 2000}
+Utility generation shortfall: SMOTENC=0, CTGAN=0
+Matched-size comparison rows: 631/class (2524 total)
+
+CLASSIFICATION — MACRO F1
+U0 Dummy: 0.231388
+U1 TRTR Full: 0.304781
+U2 TSTR SMOTENC: 0.242698
+U3 TSTR CTGAN: 0.170989
+U4 TRTR Balanced: 0.205031
+U5 TSTR SMOTENC Balanced: 0.222750
+U6 TSTR CTGAN Balanced: 0.191790
+U7 Real + SMOTENC: 0.312788
+U8 Real + CTGAN: 0.301158
+U9 Random Oversampling: 0.310250
+
+MINORITY CLASS PERFORMANCE
+Severity 1 Recall/F1 by experiment: U1:0.000/0.000, U2:0.000/0.000, U3:0.218/0.011, U4:0.000/0.000, U5:0.000/0.000, U6:0.190/0.013, U7:0.000/0.000, U8:0.000/0.000, U9:0.000/0.000
+Severity 4 Recall/F1 by experiment: U1:0.064/0.076, U2:0.488/0.081, U3:0.075/0.037, U4:0.554/0.072, U5:0.469/0.069, U6:0.192/0.044, U7:0.144/0.099, U8:0.051/0.064, U9:0.183/0.098
+
+UTILITY
+SMOTENC TSTR/TRTR ratio: Balanced(U5/U4)=1.086418, Full(U2/U1)=0.796303
+CTGAN TSTR/TRTR ratio: Balanced(U6/U4)=0.93542, Full(U3/U1)=0.561021
+Best augmentation method: U7_REAL_PLUS_SMOTENC
+Macro F1 change vs real-only: +0.008006 (+2.63%)
+Fidelity and utility ranking agreement: AGREE (SMOTENC leads both TASK-15 fidelity and TASK-16 TSTR + augmentation utility)
+Synthetic-only preprocessing sensitivity: S1_SMOTENC=0.2427 (132 cols vs U2=0.2427); S2_CTGAN=0.1692 (163 cols vs U3=0.1710)
+
+RESOURCE USAGE
+Generation time: 569.39s
+Classifier training time: 12.73s
+Execution time: 614.74s
+Peak RAM: 1034.73 MiB
+
+VALIDATION
+Passed checks: 19
+Failed checks: 0
+Generator retrained: NO
+TEST accessed: NO
+Hyperparameter tuning: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK17
+============================================================

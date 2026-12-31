@@ -1,0 +1,400 @@
+{
+  "dataset_version": "WORKING_DATASET_V1",
+  "lock_status": "LOCKED",
+  "source_dataset_sha256": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
+  "source_provenance": {
+    "dataset_name": {
+      "value": "US Accidents",
+      "status": "SOURCE_REPORTED"
+    },
+    "dataset_author": {
+      "value": "Sobhan Moosavi and collaborators",
+      "status": "VERIFIED_EXTERNAL_PRIMARY"
+    },
+    "original_url": {
+      "value": "https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents",
+      "status": "USER_DESIGNATED"
+    },
+    "version": {
+      "value": "March 2023",
+      "status": "EXPECTED_NOT_AUTHENTICATED",
+      "evidence": "Filename and observed coverage only; no publisher checksum provided"
+    },
+    "local_filename": "US_Accidents_March23.csv",
+    "local_path_template": "${US_ACCIDENTS_CSV:-../US_Accidents_March23.csv}",
+    "file_format": "CSV",
+    "file_size_bytes": 3058183727,
+    "file_size_gib": 2.8481555422767997,
+    "sha256": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
+    "local_measurement_status": "VERIFIED_LOCAL",
+    "total_rows": 7728394,
+    "total_columns": 46,
+    "observed_start_date": "2016-01-14T20:18:33",
+    "observed_end_date": "2023-03-31T23:30:00",
+    "target": "Severity",
+    "collection_methodology": {
+      "value": "Streaming traffic APIs aggregate incidents from transport agencies, police, cameras and sensors.",
+      "status": "SOURCE_REPORTED_SECONDARY"
+    },
+    "license": {
+      "value": "CC BY-NC-SA 4.0, research/noncommercial academic use",
+      "status": "SOURCE_REPORTED_SECONDARY_PRIMARY_CONFIRMATION_PENDING"
+    },
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1906.05409",
+        "status": "VERIFIED_EXTERNAL_PRIMARY",
+        "supports": "2019 paper authorship and collection/integration methodology; older release"
+      },
+      {
+        "url": "https://huggingface.co/datasets/yuvidhepe/us-accidents-updated/raw/main/README.md",
+        "status": "SOURCE_REPORTED_SECONDARY",
+        "supports": "March 2023 release description, streaming traffic APIs, CC BY-NC-SA 4.0",
+        "limitation": "Mirror contains an older December 2021 sentence. Primary Kaggle body was not readable."
+      }
+    ]
+  },
+  "source_verification": {
+    "raw_stat": {
+      "bytes": 3058183727,
+      "mtime_ns": 1685224862000000000
+    },
+    "checksum": "Prior TASK05 streaming SHA-256 reused; source stat unchanged. No new source checksum pass.",
+    "cache_file": "data/interim/quality/audit_v1.duckdb",
+    "cache_open_mode": "READ_ONLY_ATTACHED",
+    "cache_rows": 7728394
+  },
+  "sampling_method": "Equal-probability simple random sample without replacement within each fixed temporal partition",
+  "random_seed": 42,
+  "sampling_implementation_version": "ORDERED_ELIGIBLE_PCG64_CHOICE_V1",
+  "sampling_details": "Ascending raw_row_index eligibility pools. NumPy SeedSequence(42).spawn(3), fixed TRAIN/VALIDATION/TEST order; PCG64.choice(N,n,replace=False). Sort selected raw indices for export. No target access during selection.",
+  "library_versions": {
+    "python": "3.11.0",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "duckdb": "1.4.3"
+  },
+  "temporal_boundaries": [
+    {
+      "partition": "TRAIN",
+      "start_inclusive": "2016-01-01",
+      "end_exclusive": "2020-05-01",
+      "target_real_rows": 150000,
+      "population_rows_before_quality": 3328427,
+      "expected_severity_1": 665.9902710800027,
+      "counts_status": "POPULATION_MEASURED_PRE_QUALITY; SAMPLE_COUNTS_EXPECTED",
+      "sampling_status": "NOT_EXECUTED",
+      "design_status": "ACCEPTED_WORKING_PLAN",
+      "recheck": "TASK-05 quality feasibility; TASK-07 realized class distribution"
+    },
+    {
+      "partition": "VALIDATION",
+      "start_inclusive": "2020-05-01",
+      "end_exclusive": "2022-01-01",
+      "target_real_rows": 50000,
+      "population_rows_before_quality": 2390882,
+      "expected_severity_1": 307.68979815816925,
+      "counts_status": "POPULATION_MEASURED_PRE_QUALITY; SAMPLE_COUNTS_EXPECTED",
+      "sampling_status": "NOT_EXECUTED",
+      "design_status": "ACCEPTED_WORKING_PLAN",
+      "recheck": "TASK-05 quality feasibility; TASK-07 realized class distribution"
+    },
+    {
+      "partition": "TEST",
+      "start_inclusive": "2022-01-01",
+      "end_exclusive": "2023-04-01",
+      "target_real_rows": 50000,
+      "population_rows_before_quality": 2009085,
+      "expected_severity_1": 942.593270070704,
+      "counts_status": "POPULATION_MEASURED_PRE_QUALITY; SAMPLE_COUNTS_EXPECTED",
+      "sampling_status": "NOT_EXECUTED",
+      "design_status": "ACCEPTED_WORKING_PLAN",
+      "recheck": "TASK-05 quality feasibility; TASK-07 realized class distribution"
+    }
+  ],
+  "partition_row_counts": {
+    "TRAIN": 150000,
+    "VALIDATION": 50000,
+    "TEST": 50000
+  },
+  "files": {
+    "TRAIN": {
+      "path": "data/interim/working_dataset/train_raw.parquet",
+      "rows": 150000,
+      "columns": 47,
+      "original_columns": 46,
+      "audit_columns": 1,
+      "bytes": 9737849,
+      "sha256": "169b34d37ba68a78a35ba29537367385d2138a0ee7bf82fc622335cb57dc05c7",
+      "min_Start_Time": "2016-02-09T08:06:39",
+      "max_Start_Time": "2020-04-30T23:35:07",
+      "schema_fingerprint": "fe253c515f705e0cf8ee097b209c0896fc3c0dd7e89579431b90174ea09d01a8"
+    },
+    "VALIDATION": {
+      "path": "data/interim/working_dataset/validation_raw.parquet",
+      "rows": 50000,
+      "columns": 47,
+      "original_columns": 46,
+      "audit_columns": 1,
+      "bytes": 4028776,
+      "sha256": "9d192464dcd8dc58055a4156192591338459dbe8324b9d24bfbf9596bae24e40",
+      "min_Start_Time": "2020-05-01T02:07:22",
+      "max_Start_Time": "2021-12-31T23:12:37",
+      "schema_fingerprint": "fe253c515f705e0cf8ee097b209c0896fc3c0dd7e89579431b90174ea09d01a8"
+    },
+    "TEST": {
+      "path": "data/interim/working_dataset/test_raw.parquet",
+      "rows": 50000,
+      "columns": 47,
+      "original_columns": 46,
+      "audit_columns": 1,
+      "bytes": 4308374,
+      "sha256": "ca089b1dc25225293f5d5f7fdd5287a641464a438ccab17a26f8d3bfc424d983",
+      "min_Start_Time": "2022-01-01T00:21:00",
+      "max_Start_Time": "2023-03-31T22:29:30",
+      "schema_fingerprint": "fe253c515f705e0cf8ee097b209c0896fc3c0dd7e89579431b90174ea09d01a8"
+    },
+    "SAMPLING_MANIFEST": {
+      "path": "data/interim/working_dataset/sampling_manifest.parquet",
+      "rows": 250000,
+      "columns": 2,
+      "bytes": 315864,
+      "sha256": "b1ef0a2365a937c882381d59f172c721206226a025dc0828ea4f80fd5e8614b5",
+      "min_Start_Time": "NOT_APPLICABLE",
+      "max_Start_Time": "NOT_APPLICABLE",
+      "schema_fingerprint": "90514b4d55a7a1b25829b864f1aa316471ed829941aecbd6ea5fe658c9e60585"
+    }
+  },
+  "sampling_manifest_sha256": "b1ef0a2365a937c882381d59f172c721206226a025dc0828ea4f80fd5e8614b5",
+  "original_schema": [
+    {
+      "name": "ID",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Source",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Severity",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Start_Time",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "End_Time",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Start_Lat",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Start_Lng",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "End_Lat",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "End_Lng",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Distance(mi)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Description",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Street",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "City",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "County",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "State",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Zipcode",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Country",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Timezone",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Airport_Code",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Weather_Timestamp",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Temperature(F)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Wind_Chill(F)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Humidity(%)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Pressure(in)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Visibility(mi)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Wind_Direction",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Wind_Speed(mph)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Precipitation(in)",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Weather_Condition",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Amenity",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Bump",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Crossing",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Give_Way",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Junction",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "No_Exit",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Railway",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Roundabout",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Station",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Stop",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Traffic_Calming",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Traffic_Signal",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Turning_Loop",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Sunrise_Sunset",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Civil_Twilight",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Nautical_Twilight",
+      "type": "VARCHAR"
+    },
+    {
+      "name": "Astronomical_Twilight",
+      "type": "VARCHAR"
+    }
+  ],
+  "original_schema_rationale": "Lossless raw field strings. Empty and NA spellings remain literal strings; no native SQL NULLs introduced. Leading zeros and original timestamp strings preserved.",
+  "audit_metadata_definitions": {
+    "raw_row_index": "Zero-based parsed CSV data-record position; header excluded; quoted multiline field remains one record.",
+    "model_input": false
+  },
+  "natural_missing_tokens": [
+    "",
+    "#N/A",
+    "#N/A N/A",
+    "#NA",
+    "-1.#IND",
+    "-1.#QNAN",
+    "-NaN",
+    "-nan",
+    "1.#IND",
+    "1.#QNAN",
+    "<NA>",
+    "N/A",
+    "NA",
+    "NULL",
+    "NaN",
+    "None",
+    "n/a",
+    "nan",
+    "null"
+  ],
+  "quality_policy_version": "TASK05_QUALITY_V1",
+  "feature_policy_version": "TASK-04",
+  "natural_missingness_summary": {
+    "raw_46_percentage": 4.376704347826086,
+    "base_29_percentage": 3.282124137931035,
+    "engineered_35": "PENDING"
+  },
+  "test_isolation_policy": {
+    "selection_and_tuning": "Train and development validation only",
+    "test_role": "Final locked evaluation after models, hyperparameters and decision rules are fixed",
+    "prior_exposure": "TASK-01/02 full descriptive summaries included test; TASK-03 feature-target EDA used 2016–2021 only",
+    "validation_role": "Development data; included in TASK-03 EDA, not an untouched confirmatory set",
+    "test_artificial_injection": false,
+    "test_rebalancing": false
+  },
+  "raw_csv_passes": 0,
+  "test_file_policy": "Never modify test_raw.parquet; future transformations only with predeclared rules and parameters learned from TRAIN.",
+  "future_scope": "TASK07–23 default to sealed working partitions. New full-population analysis requires explicit reason and user approval.",
+  "selection_membership_change_requires_new_version_and_user_approval": true
+}

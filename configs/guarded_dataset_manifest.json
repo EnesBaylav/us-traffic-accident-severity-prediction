@@ -1,0 +1,626 @@
+{
+  "version": "GUARDED_DEVELOPMENT_V1",
+  "source_dataset_version": "WORKING_DATASET_V1",
+  "source_manifest_path": "configs/working_dataset_manifest.json",
+  "source_manifest_sha256": "38567f57bad41bff2711871ddfb18b451a6d99c74b196de4f8e7ca5d412450af",
+  "source_partition_checksums": {
+    "TRAIN": "169b34d37ba68a78a35ba29537367385d2138a0ee7bf82fc622335cb57dc05c7",
+    "VALIDATION": "9d192464dcd8dc58055a4156192591338459dbe8324b9d24bfbf9596bae24e40"
+  },
+  "preparation_module": "src/deterministic_preparation.py",
+  "preparation_version": "DETERMINISTIC_PREPARATION_V1",
+  "quality_policy_version": "TASK05_QUALITY_V1",
+  "feature_policy_version": "TASK-04",
+  "feature_columns": [
+    "Start_Lat",
+    "Start_Lng",
+    "State",
+    "Timezone",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Direction",
+    "Wind_Speed(mph)",
+    "Precipitation(in)",
+    "Weather_Condition",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight"
+  ],
+  "feature_count": 29,
+  "index_metadata": "raw_row_index (not a feature)",
+  "target_metadata": "Separate train_metadata/validation_metadata; Severity preserved as original string",
+  "files": {
+    "TRAIN": {
+      "path": "data/interim/prepared/train_guarded.parquet",
+      "rows": 150000,
+      "columns": 30,
+      "bytes": 2398805,
+      "sha256": "e10a40a79d280a24b7dc3f1819948f8e116a103bb0d281eaf3ab508f9375a6cc",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Start_Lat",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Start_Lng",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Timezone",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Temperature(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Chill(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Humidity(%)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Pressure(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Visibility(mi)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Direction",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Wind_Speed(mph)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Precipitation(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Amenity",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Bump",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Crossing",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Give_Way",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Junction",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "No_Exit",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Railway",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Roundabout",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Station",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Stop",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Calming",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Signal",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Sunrise_Sunset",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Civil_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Nautical_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Astronomical_Twilight",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+    },
+    "TRAIN_METADATA": {
+      "path": "data/interim/prepared/train_metadata.parquet",
+      "rows": 150000,
+      "columns": 6,
+      "bytes": 1447339,
+      "sha256": "65da7bc727ec3c8a1aae29e2b9b2f53f35e8b9fdc486e70ed069a600d798cdec",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Severity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Start_Time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Timestamp",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Availability_Group",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "e84e54427e1e6071fe35c1312aafc6662d3b754cb7fcc9ce1f8cf87d77141b3e"
+    },
+    "VALIDATION": {
+      "path": "data/interim/prepared/validation_guarded.parquet",
+      "rows": 50000,
+      "columns": 30,
+      "bytes": 960237,
+      "sha256": "1ddd0836eb1cf482e5a4168942a865a612cba87e46fa50d096c6c813a1b94c81",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Start_Lat",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Start_Lng",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Timezone",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Temperature(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Chill(F)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Humidity(%)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Pressure(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Visibility(mi)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Wind_Direction",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Wind_Speed(mph)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Precipitation(in)",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "Weather_Condition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Amenity",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Bump",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Crossing",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Give_Way",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Junction",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "No_Exit",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Railway",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Roundabout",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Station",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Stop",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Calming",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Traffic_Signal",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "Sunrise_Sunset",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Civil_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Nautical_Twilight",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Astronomical_Twilight",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "89aeec834ce443b2296020a8a7f442d63b3d92e938184baa8e12719debd4562d"
+    },
+    "VALIDATION_METADATA": {
+      "path": "data/interim/prepared/validation_metadata.parquet",
+      "rows": 50000,
+      "columns": 6,
+      "bytes": 546900,
+      "sha256": "4f0e76732b8a8888beb95b128fcd23a77215094ed01967be000eb9f31f1e7c43",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "Severity",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Start_Time",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Timestamp",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "Weather_Availability_Group",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "e84e54427e1e6071fe35c1312aafc6662d3b754cb7fcc9ce1f8cf87d77141b3e"
+    },
+    "PROVENANCE": {
+      "path": "data/interim/prepared/missingness_provenance.parquet",
+      "rows": 1008671,
+      "columns": 4,
+      "bytes": 1323980,
+      "sha256": "535af4819d7fbc551e492e7f917789f5197de28bd69ac284829bd5e333af9cf8",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cause",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "2e434139481259d9375b79772ff744d9d5cf54b8ff622db03948a878301d7091"
+    },
+    "VALIDITY_FLAGS": {
+      "path": "data/interim/prepared/validity_audit_flags.parquet",
+      "rows": 1,
+      "columns": 9,
+      "bytes": 1739,
+      "sha256": "d85489e623808fe365d27e669eae2850dadbe66ca2780a9c23c3769a78d3bf89",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "INTEGER"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "rule_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "original_value",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reason",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "guarded_value_observed",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "final_missing_cause",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "5055afbe61d9530567fa9fab5b7d68b5253ab6b0ce44d69fca09f9dccaadcd5e"
+    },
+    "IQR_FLAGS": {
+      "path": "data/interim/prepared/statistical_outlier_flags.parquet",
+      "rows": 47575,
+      "columns": 7,
+      "bytes": 81785,
+      "sha256": "b34af2b007da1c814543048227b0ddfdc3f4fe017cfa37e42a2b4ed796b7cab3",
+      "schema": [
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "partition",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "feature",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "category",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "valid_extreme_candidate",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "valid_extreme_definition",
+          "type": "VARCHAR"
+        }
+      ],
+      "schema_fingerprint": "f22c37c8ec6bbf6273b9e27074b95707c6c0232efb5001bb292593e1021d1573"
+    }
+  },
+  "missing_tokens": [
+    "",
+    "#N/A",
+    "#N/A N/A",
+    "#NA",
+    "-1.#IND",
+    "-1.#QNAN",
+    "-NaN",
+    "-nan",
+    "1.#IND",
+    "1.#QNAN",
+    "<NA>",
+    "N/A",
+    "NA",
+    "NULL",
+    "NaN",
+    "None",
+    "n/a",
+    "nan",
+    "null"
+  ],
+  "missingness_codes": {
+    "1": "NATURAL_MISSING",
+    "2": "INVALID_TO_MISSING",
+    "3": "TIMESTAMP_MASKED"
+  },
+  "stages": [
+    {
+      "partition": "TRAIN",
+      "stage": "RAW_29_NATURAL",
+      "rows": 150000,
+      "features": 29,
+      "missing_cells": 211695,
+      "total_cells": 4350000,
+      "missing_percentage": 4.866551724137931,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "TRAIN",
+      "stage": "AFTER_VALIDITY",
+      "rows": 150000,
+      "features": 29,
+      "missing_cells": 211695,
+      "total_cells": 4350000,
+      "missing_percentage": 4.866551724137931,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "TRAIN",
+      "stage": "AFTER_TIMESTAMP_GUARD",
+      "rows": 150000,
+      "features": 29,
+      "missing_cells": 778074,
+      "total_cells": 4350000,
+      "missing_percentage": 17.886758620689655,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "VALIDATION",
+      "stage": "RAW_29_NATURAL",
+      "rows": 50000,
+      "features": 29,
+      "missing_cells": 12918,
+      "total_cells": 1450000,
+      "missing_percentage": 0.890896551724138,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "VALIDATION",
+      "stage": "AFTER_VALIDITY",
+      "rows": 50000,
+      "features": 29,
+      "missing_cells": 12918,
+      "total_cells": 1450000,
+      "missing_percentage": 0.890896551724138,
+      "engineered_35_missingness": "PENDING"
+    },
+    {
+      "partition": "VALIDATION",
+      "stage": "AFTER_TIMESTAMP_GUARD",
+      "rows": 50000,
+      "features": 29,
+      "missing_cells": 230597,
+      "total_cells": 1450000,
+      "missing_percentage": 15.903241379310344,
+      "engineered_35_missingness": "PENDING"
+    }
+  ],
+  "weather_guard": [
+    {
+      "partition": "TRAIN",
+      "rows": 150000,
+      "before_start_records": 74081,
+      "at_start_records": 290,
+      "after_start_records": 73763,
+      "unknown_records": 1866,
+      "weather_cells": 1350000,
+      "already_missing_weather_cells": 211520,
+      "natural_missing_weather_cells": 211520,
+      "invalid_weather_cells": 0,
+      "newly_masked_weather_cells": 566379,
+      "remaining_observed_weather_cells": 572101,
+      "blocked_records": 75629,
+      "already_missing_cells_in_blocked_records": 114282,
+      "timestamp_semantics": "Recorded naive timestamps, pandas format=mixed; no timezone conversion; publication/access time unverified"
+    },
+    {
+      "partition": "VALIDATION",
+      "rows": 50000,
+      "before_start_records": 24277,
+      "at_start_records": 385,
+      "after_start_records": 24411,
+      "unknown_records": 927,
+      "weather_cells": 450000,
+      "already_missing_weather_cells": 12348,
+      "natural_missing_weather_cells": 12348,
+      "invalid_weather_cells": 0,
+      "newly_masked_weather_cells": 217679,
+      "remaining_observed_weather_cells": 219973,
+      "blocked_records": 25338,
+      "already_missing_cells_in_blocked_records": 10363,
+      "timestamp_semantics": "Recorded naive timestamps, pandas format=mixed; no timezone conversion; publication/access time unverified"
+    }
+  ],
+  "numeric_types": "float64",
+  "boolean_types": "nullable Boolean, no numeric label encoding",
+  "categorical_types": "nullable strings; no learned encoder",
+  "timestamp_semantics": "Compare recorded timestamps only if comparable; no unverified timezone conversion.",
+  "publication_access_times": "UNVERIFIED",
+  "future_unknown_weather": "All nine features masked before any fit or learned transformation",
+  "test_prepared": false,
+  "engineered_35_missingness": "PENDING",
+  "rows_removed": 0,
+  "fit_parameters": "None in deterministic preparation",
+  "no_imputation": true,
+  "no_scaling": true,
+  "no_learned_encoding": true,
+  "no_synthetic_data": true
+}

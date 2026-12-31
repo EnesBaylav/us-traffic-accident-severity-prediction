@@ -1,0 +1,13 @@
+task,scope,measured_wall_seconds,peak_ram_mib,note
+TASK-13,Historical technical stage TASK-13,SEE_TASK_REPORT,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-14,Historical technical stage TASK-14,SEE_TASK_REPORT,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-14A,Historical technical stage TASK-14A,SEE_TASK_REPORT,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-15,Historical technical stage TASK-15,SEE_TASK_REPORT,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-16,Historical technical stage TASK-16,614.74,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-17,Historical technical stage TASK-17,176.86,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-18,Historical technical stage TASK-18,1550.56,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-19,Historical technical stage TASK-19,3655.99,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-20,Historical technical stage TASK-20,1189.34,SEE_TASK_REPORT,Not summed into synthetic project total to prevent overlap/aborted-run distortion
+TASK-21,"Final locked TEST evaluation (10 candidates, 1,000x bootstraps)",47.25,878.65,Successful final run only; cumulative aborted pre-scoring runs = NOT_MEASURED
+TASK-22,"Post-evaluation error analysis & temporal shift (14 tables, 12 figures)",15.25,NOT_MEASURED,Final polished run=15.25s (initial run=16.09s); Peak RAM=0.0 MiB in TASK-22 log corrected to NOT_MEASURED due to key mismatch
+TASK-23,"Explainability: 6x grouped perm (10k), TreeSHAP (512), TabNet masks, 12 figures",201.42,769.34,Valid Windows OS peak working set recorded via peak_process_ram_mib

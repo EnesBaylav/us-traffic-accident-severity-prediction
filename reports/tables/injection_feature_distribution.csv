@@ -1,0 +1,8 @@
+﻿experiment_id,feature,eligible_cells,injected_cells,masking_percentage_among_eligible,original_observed_cells,remaining_observed_cells,global_sampling_fraction,selection
+INJ-A0-WORKING29-MCAR,Temperature(F),73925,21737,29.404125803178896,73925,52188,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas
+INJ-A0-WORKING29-MCAR,Wind_Chill(F),33395,9668,28.95044168288666,33395,23727,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas
+INJ-A0-WORKING29-MCAR,Humidity(%),73828,21536,29.17050441566885,73828,52292,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas
+INJ-A0-WORKING29-MCAR,Pressure(in),74078,21841,29.483787359269957,74078,52237,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas
+INJ-A0-WORKING29-MCAR,Visibility(mi),73702,21707,29.45238935171366,73702,51995,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas
+INJ-A0-WORKING29-MCAR,Wind_Speed(mph),65344,19170,29.337047012732615,65345,46175,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas
+INJ-A0-WORKING29-MCAR,Precipitation(in),30052,8887,29.572075069878878,30052,21165,0.29351627529906393,Uniform WOR across all eligible row-feature pairs; no per-feature quotas

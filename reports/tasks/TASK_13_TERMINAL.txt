@@ -1,0 +1,59 @@
+============================================================
+TASK-13 — SMOTENC SYNTHETIC GENERATION
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Source pipeline: P0_PRIMARY_B0__FULL_TRAIN
+SMOTENC version: 0.14.2
+Random seed: 42
+k_neighbors: 5
+
+FULL TRAIN
+Real records: 150000
+Synthetic Severity1: 2524
+Synthetic Severity4: 9232
+Total synthetic records: 11756
+Augmented TRAIN records: 161756
+Class distribution before: {'2': 101674, '3': 43079, '4': 4616, '1': 631}
+Class distribution after: {'2': 101674, '3': 43079, '4': 13848, '1': 3155}
+Imbalance ratio before: 161.131537
+Imbalance ratio after: 32.226307
+
+TEMPORAL CV
+Fold1 synthetic records: 4160
+Fold2 synthetic records: 5806
+Fold3 synthetic records: 7716
+Fold isolation verified: YES
+
+DATA QUALITY
+Invalid synthetic records: 0
+Missing synthetic cells: 0
+Full synthetic-real exact matches: 6
+Full synthetic-synthetic duplicates after first: 4
+Temporal consistency: PASS (integral helpers and unit circle)
+Generator-only excluded donors: see per-scope membership; real records retained
+Full TRAIN support diagnostic warnings (State-box / hour-daylight): 3421 / 66
+
+INTEGRATION
+Perceptron synthetic representation: (11756, 182)
+LightGBM synthetic representation: (11756, 182)
+TabNet synthetic representation: (11756, 35)
+Frozen pipeline unchanged: YES
+
+RESOURCE USAGE
+FULL_TRAIN: generation 36.921s + reproduction 35.805s; process elapsed 81.697s; peak 886.68 MiB
+FOLD_1: generation 8.728s + reproduction 7.502s; process elapsed 20.790s; peak 422.16 MiB
+FOLD_2: generation 13.485s + reproduction 10.067s; process elapsed 28.896s; peak 542.84 MiB
+FOLD_3: generation 13.397s + reproduction 13.093s; process elapsed 31.846s; peak 709.37 MiB
+Controller elapsed: 102.120s; parent peak 352.87 MiB (excludes child RAM)
+Total end-to-end wall time across invocations: NOT_MEASURED
+
+VALIDATION
+Passed checks: 59
+Failed checks: 0
+Fixtures passed: 6
+VALIDATION/TEST/truth accessed: NO
+Classifier training: NO
+CTGAN executed: NO
+TASK14 executed: NO
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK14
+============================================================

@@ -1,0 +1,9 @@
+﻿feature,observed_train_cardinality,train_missing,mode,mode_count,rare_threshold,rare_category_count,rare_rows,policy
+State,49,0,CA,34676,count < 10,2,4,LITERAL_UNCHANGED
+Timezone,4,163,US/Eastern,63634,count < 10,0,0,LITERAL_UNCHANGED
+Wind_Direction,24,75909,Calm,8138,count < 10,0,0,LITERAL_UNCHANGED
+Weather_Condition,70,76315,Clear,17830,count < 10,28,77,LITERAL_UNCHANGED
+Sunrise_Sunset,2,3,Day,109813,count < 10,0,0,LITERAL_UNCHANGED
+Civil_Twilight,2,3,Day,117421,count < 10,0,0,LITERAL_UNCHANGED
+Nautical_Twilight,2,3,Day,125189,count < 10,0,0,LITERAL_UNCHANGED
+Astronomical_Twilight,2,3,Day,130779,count < 10,0,0,LITERAL_UNCHANGED

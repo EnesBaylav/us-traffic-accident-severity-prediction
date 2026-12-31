@@ -1,0 +1,262 @@
+{
+  "task": "TASK-04",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "raw_attributes": 46,
+  "base_candidate_features": 29,
+  "derived_temporal_features": 6,
+  "primary_features": 35,
+  "no_weather_features": 26,
+  "conditional_weather_features": 9,
+  "excluded_attribute_count": 12,
+  "non_direct_model_attribute_count": 17,
+  "ratios": {
+    "raw_categorical_boolean": {
+      "numerator": 20,
+      "denominator": 29,
+      "percentage": 68.96551724137932
+    },
+    "derived_requiring_cyclical_engineering": {
+      "numerator": 6,
+      "denominator": 6,
+      "percentage": 100.0
+    },
+    "primary_categorical_boolean_only": {
+      "numerator": 20,
+      "denominator": 35,
+      "percentage": 57.14285714285714
+    },
+    "primary_categorical_or_engineering_required": {
+      "numerator": 26,
+      "denominator": 35,
+      "percentage": 74.28571428571429
+    },
+    "definition": "Raw numerator includes eight nominal and twelve Boolean columns. Derived numerator counts the six planned cyclical transforms. Model minimum is met by 29 raw candidates independently of derivatives."
+  },
+  "academic_status_counts": {
+    "PENDING": 10,
+    "PASS": 3,
+    "PROVISIONAL_PASS": 2,
+    "FAIL": 1
+  },
+  "accepted_split": {
+    "status": "ACCEPTED_WORKING_PLAN_PRE_QUALITY",
+    "partitions": [
+      {
+        "partition": "TRAIN",
+        "start_inclusive": "2016-01-01",
+        "end_exclusive": "2020-05-01",
+        "target_real_rows": 150000,
+        "population_rows_before_quality": 3328427,
+        "expected_severity_1": 665.9902710800027,
+        "counts_status": "POPULATION_MEASURED_PRE_QUALITY; SAMPLE_COUNTS_EXPECTED",
+        "sampling_status": "NOT_EXECUTED",
+        "design_status": "ACCEPTED_WORKING_PLAN",
+        "recheck": "TASK-05 quality feasibility; TASK-07 realized class distribution"
+      },
+      {
+        "partition": "VALIDATION",
+        "start_inclusive": "2020-05-01",
+        "end_exclusive": "2022-01-01",
+        "target_real_rows": 50000,
+        "population_rows_before_quality": 2390882,
+        "expected_severity_1": 307.68979815816925,
+        "counts_status": "POPULATION_MEASURED_PRE_QUALITY; SAMPLE_COUNTS_EXPECTED",
+        "sampling_status": "NOT_EXECUTED",
+        "design_status": "ACCEPTED_WORKING_PLAN",
+        "recheck": "TASK-05 quality feasibility; TASK-07 realized class distribution"
+      },
+      {
+        "partition": "TEST",
+        "start_inclusive": "2022-01-01",
+        "end_exclusive": "2023-04-01",
+        "target_real_rows": 50000,
+        "population_rows_before_quality": 2009085,
+        "expected_severity_1": 942.593270070704,
+        "counts_status": "POPULATION_MEASURED_PRE_QUALITY; SAMPLE_COUNTS_EXPECTED",
+        "sampling_status": "NOT_EXECUTED",
+        "design_status": "ACCEPTED_WORKING_PLAN",
+        "recheck": "TASK-05 quality feasibility; TASK-07 realized class distribution"
+      }
+    ],
+    "selection_criterion": "Maximize min(expected train Severity1 / 200, expected validation Severity1 / 100), among diagnostic-feasible chronological candidates",
+    "diagnostic_balance_score": 3.0768979815816926,
+    "diagnostic_references": {
+      "train_severity_1": 200,
+      "validation_severity_1": 100
+    },
+    "references_are_mandatory_or_sufficiency_guarantees": false,
+    "source_train_validation_tvd": 0.41110754750310957,
+    "test_performance_used_for_selection": false,
+    "post_quality_change_rule": "Record reason, impacted population/support and new design version separately."
+  },
+  "validation": [
+    {
+      "check": "46 unique raw attribute policies",
+      "status": "PASS"
+    },
+    {
+      "check": "Dictionary and policies cover identical columns",
+      "status": "PASS"
+    },
+    {
+      "check": "29 unique base features",
+      "status": "PASS"
+    },
+    {
+      "check": "6 unique derived temporal features",
+      "status": "PASS"
+    },
+    {
+      "check": "35-feature primary design",
+      "status": "PASS"
+    },
+    {
+      "check": "26-feature no-weather design",
+      "status": "PASS"
+    },
+    {
+      "check": "All nine weather columns conditional",
+      "status": "PASS"
+    },
+    {
+      "check": "No prohibited raw inputs",
+      "status": "PASS"
+    },
+    {
+      "check": "Severity target only",
+      "status": "PASS"
+    },
+    {
+      "check": "Policy input flags match feature lists",
+      "status": "PASS"
+    },
+    {
+      "check": "Half-open chronological non-overlap",
+      "status": "PASS"
+    },
+    {
+      "check": "Config split keys consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "250000 real target rows",
+      "status": "PASS"
+    },
+    {
+      "check": "150000 / 50000 / 50000 rows",
+      "status": "PASS"
+    },
+    {
+      "check": "Accepted cutoff 2020-05-01",
+      "status": "PASS"
+    },
+    {
+      "check": "Seed and no physical sampling",
+      "status": "PASS"
+    },
+    {
+      "check": "Train-only and fold-local fit specified",
+      "status": "PASS"
+    },
+    {
+      "check": "Test isolation and no artificial injection",
+      "status": "PASS"
+    },
+    {
+      "check": "Every feature-set count matches JSON declaration",
+      "status": "PASS"
+    },
+    {
+      "check": "Rare infrastructure retained",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 1: BEFORE_START",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 1",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 2: AT_START",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 2",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 3: AFTER_START",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 3",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 4: UNKNOWN",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 4",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 5: UNKNOWN",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 5",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 6: UNKNOWN",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 6",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 7: UNKNOWN",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 7",
+      "status": "PASS"
+    },
+    {
+      "check": "Artificial weather decision contract 8: UNKNOWN",
+      "status": "PASS"
+    },
+    {
+      "check": "Guard action contract 8",
+      "status": "PASS"
+    }
+  ],
+  "validation_passed": 36,
+  "validation_failed": 0,
+  "persisted_json_consistency": "PASS",
+  "previous_report_artifacts_hashes_unchanged": true,
+  "raw_integrity_check": "Size and mtime compared to TASK-01 and before/after. SHA-256 NOT recomputed. Raw content not opened.",
+  "full_csv_rescanned": false,
+  "physical_sampling": false,
+  "real_data_cleaning": false,
+  "feature_engineering": false,
+  "model_training": false,
+  "weather_contract_inputs": "8 artificial decision-only cases; not training data",
+  "resources": {
+    "execution_seconds": 0.524,
+    "peak_process_ram_bytes": 187895808,
+    "peak_process_ram_mib": 179.19,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "limitations": [
+    "Timestamp publication and first-report/label/revision history unverified",
+    "Missingness after quality/guard and final feature availability pending",
+    "Train-validation source TVD approximately 0.411108",
+    "Feature definitions retain TASK-02 INFERRED status"
+  ]
+}

@@ -1,0 +1,50 @@
+============================================================
+TASK-15 — SYNTHETIC FIDELITY ANALYSIS
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Compared synthetic methods: SYN-SMOTENC-V1 vs. SYN-CTGAN-V1-SAMPLING-EXTENSION
+Matched augmentation budgets: YES (Full=11756, F1=4160, F2=5806, F3=7716)
+
+FULL-TRAIN FIDELITY
+SMOTENC / CTGAN Macro KS: 0.0289 / 0.5142
+SMOTENC / CTGAN Macro normalized Wasserstein: 0.0414 / 0.2598
+SMOTENC / CTGAN Macro categorical TVD: 0.0421 / 0.1005
+SMOTENC / CTGAN Mean correlation difference: 0.0268 / 0.0931
+
+CLASS CONDITIONAL RESULTS
+Severity 1 fidelity: SMOTENC (KS=0.0332, NWD=0.0476, TVD=0.0497, dCorr=0.0346) | CTGAN (KS=0.4978, NWD=0.3301, TVD=0.1109, dCorr=0.1250)
+Severity 4 fidelity: SMOTENC (KS=0.0246, NWD=0.0351, TVD=0.0344, dCorr=0.0190) | CTGAN (KS=0.5305, NWD=0.1896, TVD=0.0900, dCorr=0.0613)
+Matched-size sensitivity: Full 5-repeat Sev1(n=631) KS SMOTENC=0.0417+/-0.0107, CTGAN=0.4945+/-0.0061; Sev4(n=4616) KS SMOTENC=0.0257, CTGAN=0.5311
+Low-support warnings: FOLD_1/2/3 Severity 1 real support = 25 / 30 / 32 (flagged LOW_SUPPORT)
+
+STRUCTURAL QUALITY
+State-coordinate warning rates: Full-TRAIN class-macro All-Elig SMOTENC=27.22% / CTGAN=92.05% (Real holdout calib Sev1=0.00%, Sev4=0.88%)
+Daylight-hour warning rates: Full-TRAIN class-macro SMOTENC=0.67% / CTGAN=12.40%
+Duplicate rates: Full-TRAIN exact repeat rate SMOTENC=0.051% / CTGAN=0.000%
+Hard-invalid records: 0 (SMOTENC=0, CTGAN Extended=0 across all 4 scopes)
+
+COMPARISON
+Preferred numerical fidelity method: SMOTENC
+Preferred categorical fidelity method: SMOTENC
+Preferred correlation preservation method: SMOTENC
+Preferred relational consistency method: SMOTENC
+
+ARTIFACTS
+Tables: 10 CSV files in reports/tables/
+Figures: 10 PNG files (300 DPI) in reports/figures/synthetic_fidelity/
+Mandatory KDE/Histogram: 01_real_vs_synthetic_numerical_kde_histogram.png (VERIFIED)
+Mandatory correlation difference matrix: 02_absolute_correlation_difference_matrix.png (VERIFIED)
+
+RESOURCE USAGE
+Execution time: 70.20s
+Peak RAM: 952.90 MiB
+
+VALIDATION
+Passed checks: 32
+Failed checks: 0
+Generator retrained: NO
+Classifier trained: NO
+TEST accessed: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK16
+============================================================

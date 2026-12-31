@@ -1,0 +1,13 @@
+﻿partition,feature,rows,missing,minimum,maximum,mean,recorded_timestamp_semantics
+TRAIN,Hour_Sin,150000,0,-1.0,1.0,0.005718630863200721,"No timezone conversion; integer hour, Monday=0, month-1"
+TRAIN,Hour_Cos,150000,0,-1.0,1.0,-0.33925402985127373,"No timezone conversion; integer hour, Monday=0, month-1"
+TRAIN,DayOfWeek_Sin,150000,0,-0.9749279121818236,0.9749279121818236,0.21466863425396776,"No timezone conversion; integer hour, Monday=0, month-1"
+TRAIN,DayOfWeek_Cos,150000,0,-0.9009688679024191,1.0,-0.0635668709253615,"No timezone conversion; integer hour, Monday=0, month-1"
+TRAIN,Month_Sin,150000,0,-1.0,1.0,-0.04552131409307357,"No timezone conversion; integer hour, Monday=0, month-1"
+TRAIN,Month_Cos,150000,0,-1.0,1.0,0.05790519940594725,"No timezone conversion; integer hour, Monday=0, month-1"
+VALIDATION,Hour_Sin,50000,0,-1.0,1.0,-0.0844040993468824,"No timezone conversion; integer hour, Monday=0, month-1"
+VALIDATION,Hour_Cos,50000,0,-1.0,1.0,-0.19589394147255604,"No timezone conversion; integer hour, Monday=0, month-1"
+VALIDATION,DayOfWeek_Sin,50000,0,-0.9749279121818236,0.9749279121818236,0.10801584024302953,"No timezone conversion; integer hour, Monday=0, month-1"
+VALIDATION,DayOfWeek_Cos,50000,0,-0.9009688679024191,1.0,-0.060686247109795644,"No timezone conversion; integer hour, Monday=0, month-1"
+VALIDATION,Month_Sin,50000,0,-1.0,1.0,-0.2030933439285202,"No timezone conversion; integer hour, Monday=0, month-1"
+VALIDATION,Month_Cos,50000,0,-1.0,1.0,0.048850871619311446,"No timezone conversion; integer hour, Monday=0, month-1"

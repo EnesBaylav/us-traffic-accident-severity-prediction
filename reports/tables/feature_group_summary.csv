@@ -1,0 +1,13 @@
+﻿feature_group,column_count,candidate_count,numerical_count,categorical_count,boolean_count,missing_count,missing_percentage,leakage_suspected_count,scope
+Identifier,1,0,0,0,0,0,0.0,0,FULL_DATASET
+Source Metadata,1,0,0,1,0,0,0.0,1,FULL_DATASET
+Target,1,0,1,0,0,0,0.0,1,FULL_DATASET
+Temporal,2,1,0,1,0,7808,0.05051502291420442,0,FULL_DATASET
+Accident Outcome,4,0,3,0,0,6805524,22.014677305530746,4,FULL_DATASET
+Geospatial,2,2,2,0,0,0,0.0,0,FULL_DATASET
+Accident Description,1,0,0,0,0,5,6.469649451102002e-05,1,FULL_DATASET
+Address and Location,6,1,0,6,0,13037,0.028114939964672264,0,FULL_DATASET
+Weather,11,9,7,3,0,5921140,6.965036391072382,11,FULL_DATASET
+Points of Interest,2,2,0,0,2,0,0.0,0,FULL_DATASET
+Road Infrastructure,11,10,0,0,11,0,0.0,0,FULL_DATASET
+Daylight and Twilight,4,4,0,4,0,92984,0.30078694228063424,0,FULL_DATASET

@@ -1,0 +1,5 @@
+﻿scope,generated_candidates,sampling_batches,sampling_seconds,prefix_replay_seconds,scope_elapsed_seconds,cpu_threads
+FULL_TRAIN,40000,8,2.5032,0.4791,11.2022,4
+FOLD_1,245000,49,22.6191,0.4816,29.3464,4
+FOLD_2,435000,87,37.466,0.7002,46.5067,4
+FOLD_3,335000,67,27.1453,0.3736,34.6888,4

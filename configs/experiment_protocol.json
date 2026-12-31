@@ -1,0 +1,149 @@
+{
+  "status": "PLANNED_NOT_IMPLEMENTED",
+  "study": "Retrospective multiclass prediction",
+  "models": [
+    "Majority Class Dummy Baseline",
+    "Perceptron",
+    "LightGBM + Optuna",
+    "TabNet"
+  ],
+  "tabnet_rationale": "Included because grading and required attention visualizations reference it, despite optional wording.",
+  "primary_metric": "Macro F1",
+  "secondary_metrics": [
+    "Accuracy",
+    "Balanced Accuracy",
+    "Weighted F1",
+    "Macro Precision",
+    "Macro Recall",
+    "Per-class Precision Recall F1",
+    "Multiclass OvR ROC-AUC",
+    "Macro OvR Average Precision",
+    "Per-class PR curves",
+    "Normalized Confusion Matrix"
+  ],
+  "score_semantics": {
+    "Perceptron": "Decision margins, not probabilities. Compute per-class OvR ranking ROC-AUC/AP then macro-average; do not pass margins as multiclass probabilities.",
+    "LightGBM_TabNet": "Class-aligned probabilities for OvR curves and macro metrics.",
+    "pr_auc": "Report Average Precision by name. Trapezoidal PR-AUC, if added, is a separately labeled integral.",
+    "missing_class": "Log unsupported class/metric explicitly as not estimable; do not silently omit a rare class from macro results."
+  },
+  "preprocessing": {
+    "baseline_imputation": "Training numeric median, categorical mode with defined unknown fallback",
+    "advanced_imputation": "IterativeImputer / MICE-style iterative approach for numeric data; valid categorical/Boolean structure must be preserved",
+    "encoding": "Nominal OneHotEncoder with unknown handling; Boolean to integer; cyclical temporal specification",
+    "scaling": "Compare StandardScaler / RobustScaler for scale-sensitive models",
+    "zero_variance": "Detect and decide using training records only; log changes from accepted design",
+    "fit_rule": "Every learned parameter only on train, or fold-train within temporal CV",
+    "order": [
+      "Quality rules",
+      "Timestamp guard",
+      "Missing provenance",
+      "Fold-local learned preprocessing",
+      "Train-only generator/rebalancing",
+      "Model"
+    ]
+  },
+  "temporal_cv": {
+    "method": "Expanding or rolling chronological folds within TRAIN only",
+    "fold_boundaries": "PENDING rare-class and event-group feasibility checks",
+    "refit_each_fold": [
+      "imputer",
+      "encoder",
+      "scaler",
+      "feature filters",
+      "generator",
+      "model"
+    ],
+    "random_kfold_as_primary": false
+  },
+  "test_isolation": {
+    "selection_and_tuning": "Train and development validation only",
+    "test_role": "Final locked evaluation after models, hyperparameters and decision rules are fixed",
+    "prior_exposure": "TASK-01/02 full descriptive summaries included test; TASK-03 feature-target EDA used 2016–2021 only",
+    "validation_role": "Development data; included in TASK-03 EDA, not an untouched confirmatory set",
+    "test_artificial_injection": false,
+    "test_rebalancing": false
+  },
+  "weather_order": "Guard every real input partition before any fit/transform using learned parameters. Future observed values never reach learned preprocessing or generators.",
+  "missingness": {
+    "types": [
+      "NATURAL_MISSING",
+      "INVALID_TO_MISSING",
+      "TIMESTAMP_MASKED",
+      "INJECTED_MISSING"
+    ],
+    "ownership": "Cell-keyed exclusive primary cause. Preserve NATURAL if originally missing; assign INVALID only when observed invalid becomes missing; TIMESTAMP only for still-observed blocked weather; INJECTED only for eligible observed valid cells.",
+    "union_formula": "100 * unique missing (row_id,feature) pairs / (rows * active model features)",
+    "audit_overlap": "Overlapping rule flags may be retained in audit, but count a missing cell once.",
+    "stages": [
+      "Raw natural",
+      "Selected features natural",
+      "After validity",
+      "After timestamp guard",
+      "After controlled injection",
+      "After imputation"
+    ],
+    "stages_status": "Selected 35-feature and later-stage rates PENDING; do not transfer raw 29-feature rate to a changed denominator",
+    "task09_recheck": "Recalculate after actual quality and timestamp rules before deciding on artificial missingness",
+    "threshold": "If rate >=5%, no extra injection merely to reach the academic threshold",
+    "imputation_evaluation": "Retain a separate controlled masking experiment on known-valid pre-start/at-start training/development observations. Keep truth and mask keys in restricted evaluation artifacts, outside all fit inputs.",
+    "prohibited_truth": "Future weather and unknown-availability weather never form imputation ground truth",
+    "imputed_value_semantics": "Estimated value, not a real historical weather observation"
+  },
+  "synthetic": {
+    "methods": [
+      "SMOTENC",
+      "CTGAN"
+    ],
+    "fit_scope": "TRAIN or fold-train only",
+    "quality": [
+      "KS statistic",
+      "Wasserstein Distance",
+      "Categorical distribution similarity",
+      "Correlation difference matrix",
+      "Logical validity",
+      "TSTR",
+      "TRTR"
+    ],
+    "tstr_trtr": "Fix actual real validation/test rows and learner/preprocessing settings; compare train-synthetic/test-real against train-real/test-real. Test used for final locked comparisons only.",
+    "structure_rules": {
+      "nominal": "Only documented or training-learned levels; no fractional labels or invented ordinal meaning",
+      "boolean": "Only 0/1 or legitimate missing; no fractional flags",
+      "coordinates": "Check geographic support, valid latitude/longitude and joint state/location plausibility",
+      "cyclical_pairs": "sin^2+cos^2 approximately 1 for valid complete pairs. Prefer regenerate from valid synthetic components, otherwise audit/reject invalid pairs; do not silently accept interpolation inside unit circle.",
+      "time_components": "Hour 0–23, weekday 0–6, month 1–12 if used by generation; helpers remain outside model features."
+    }
+  },
+  "rebalancing": [
+    "Original imbalanced training",
+    "Class weights where supported",
+    "SMOTENC augmentation",
+    "CTGAN augmentation"
+  ],
+  "quality_policy": {
+    "checks": [
+      "Exact duplicates",
+      "Duplicate IDs",
+      "Repeated incidents",
+      "Conflicting labels",
+      "Cross-partition duplicates",
+      "Physical validity",
+      "Invalid categories",
+      "Date consistency",
+      "Zero variance",
+      "Near-zero variance",
+      "Statistical outliers"
+    ],
+    "duplicate_decision": "Finalize in TASK-05; preserve chronology, never redistribute future incident records into historical training",
+    "cross_partition": "Identify incident groups and log retention/exclusion decision without moving records backwards in time",
+    "outlier_policy": "IQR flag alone is not sufficient for deletion; distinguish physical invalidity from statistical rarity",
+    "invalid_values": "Evaluate cell-level missing conversion only for verified invalid values; preserve audit provenance",
+    "learned_thresholds": "Train or fold-train only for IQR/distribution-derived cutoffs"
+  },
+  "team_defense": {
+    "student1": "Full oral presentation, data quality/MVI/synthetic/business conclusions",
+    "student2": "Live code defense for preprocessing, Perceptron and gradient boosting",
+    "student3": "Live code defense for TabNet, masks and comparative diagnostics"
+  },
+  "winner_assumption": "None. Compare all settings on identical real validation/test partitions."
+}

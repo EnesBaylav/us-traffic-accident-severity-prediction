@@ -1,0 +1,46 @@
+============================================================
+TASK-21 — FINAL LOCKED TEST EVALUATION
+============================================================
+Dataset version: WORKING_DATASET_V1 LOCKED
+Registered / evaluated candidates: 10 / 10
+TEST rows and date range: 50000 (2022-01-01 00:21:00 to 2023-03-31 22:29:30)
+TEST class counts: {1: 944, 2: 45843, 3: 1991, 4: 1222}
+
+FINAL TEST PERFORMANCE
+All 10 candidate Macro F1: PRIM_PERC_P17-06_ROS:0.1764, PRIM_LGBM_I20-L02_LGBM_ROS_W025:0.2688, PRIM_TABN_I20-T02_TABNET_ROS_W025:0.2565, REF_DUMMY_MAJORITY:0.2392, REF_P17_01_REAL_B0:0.2096, REF_L18_01_REAL_B0:0.2691, REF_T19_01_REAL_B0:0.2505, REF_L18_10_NO_WEATHER:0.2732, SEC_DEV_L18_08_ROS:0.2789, SEC_DEV_T19_04_SMOTENC:0.2720
+Primary model comparison: PERC=0.1764, LGBM=0.2688, TABN=0.2565
+Accuracy: PERC=0.3992, LGBM=0.6517, TABN=0.6571
+Balanced Accuracy: PERC=0.2702, LGBM=0.3712, TABN=0.3209
+Weighted F1: PERC=0.5226, LGBM=0.7304, TABN=0.7356
+Macro ROC-AUC: PERC=0.5035, LGBM=0.6189, TABN=0.5871
+Macro Average Precision: PERC=0.2472, LGBM=0.2766, TABN=0.2643
+Macro trapezoidal PR-AUC: PERC=0.2471, LGBM=0.2764, TABN=0.2642
+
+MINORITY PERFORMANCE
+Severity 1 Precision / Recall / F1 / TP / FP: PERC: P=0.012/R=0.005/F1=0.007(TP=5,FP=398); LGBM: P=0.009/R=0.003/F1=0.005(TP=3,FP=334); TABN: P=0.005/R=0.008/F1=0.006(TP=8,FP=1609); SEC_TABN_SM: P=0.016/R=0.010/F1=0.012(TP=9,FP=557)
+Severity 4 Precision / Recall / F1 / TP / FP: PERC: P=0.030/R=0.286/F1=0.055(TP=350,FP=11150); LGBM: P=0.094/R=0.282/F1=0.141(TP=344,FP=3303); TABN: P=0.073/R=0.240/F1=0.112(TP=293,FP=3700); SEC_TABN_SM: P=0.078/R=0.169/F1=0.107(TP=207,FP=2449)
+
+GENERALIZATION
+CV / Validation / TEST comparison: PERC(CV=0.295338/VAL=0.241933/TEST=0.176448), LGBM(CV=0.380021/VAL=0.310656/TEST=0.268774), TABN(CV=0.325438/VAL=0.286371/TEST=0.256532)
+Best primary candidate on TEST: PRIM_LGBM_I20-L02_LGBM_ROS_W025 (0.268774)
+Best observed registered candidate: SEC_DEV_L18_08_ROS (0.278932)
+Best real-only candidate: REF_L18_01_REAL_B0 (0.269112)
+Augmentation effects: TabNet SMOTENC vs Real=+0.0216; LightGBM ROS vs Real=+0.0098
+No-Weather control: REF_L18_10_NO_WEATHER=0.2732 (delta vs Real B0=+0.0040)
+
+RESOURCE USAGE
+Preparation time: 2.84s
+Prediction time: 15.97s
+Execution time: 47.25s
+Peak RAM: 878.65 MiB
+
+VALIDATION
+Passed checks: 10
+Failed checks: 0
+TEST accessed: YES — EVALUATION ONLY
+Model training: NO
+TEST-based tuning: NO
+Registry modified: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK22
+============================================================

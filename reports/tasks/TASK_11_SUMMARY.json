@@ -1,0 +1,1653 @@
+{
+  "task": "TASK-11",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "ready_for_task12": true,
+  "dataset_version": "WORKING_DATASET_V1",
+  "train_rows": 150000,
+  "validation_rows": 50000,
+  "base_features": 29,
+  "temporal_features": 6,
+  "primary_pre_encoding": 35,
+  "no_weather_pre_encoding": 26,
+  "categorical_features": 8,
+  "boolean_features": 12,
+  "onehot_output_columns_primary": 155,
+  "primary_onehot_total_features": 182,
+  "tabnet_columns": 35,
+  "no_weather_tabnet_columns": 26,
+  "versions": {
+    "python": "3.11.0",
+    "sklearn": "1.9.1",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0"
+  },
+  "scalers": {
+    "PRIMARY_MVI-B0": {
+      "standard": {
+        "path": "data/interim/feature_engineering/fitted/PRIMARY_MVI-B0_standard_scaler.joblib",
+        "bytes": 783,
+        "sha256": "f2e7cc34b151f2c0a76f20eb4a83512b1997bb82bf185f2164d5e60a4f885ab7",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_rows": 150000,
+        "fit_membership": {
+          "path": "data/interim/feature_engineering/train_membership.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "State",
+          "Timezone",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Direction",
+          "Wind_Speed(mph)",
+          "Precipitation(in)",
+          "Weather_Condition",
+          "Amenity",
+          "Bump",
+          "Crossing",
+          "Give_Way",
+          "Junction",
+          "No_Exit",
+          "Railway",
+          "Roundabout",
+          "Station",
+          "Stop",
+          "Traffic_Calming",
+          "Traffic_Signal",
+          "Sunrise_Sunset",
+          "Civil_Twilight",
+          "Nautical_Twilight",
+          "Astronomical_Twilight",
+          "Hour_Sin",
+          "Hour_Cos",
+          "DayOfWeek_Sin",
+          "DayOfWeek_Cos",
+          "Month_Sin",
+          "Month_Cos"
+        ],
+        "library_versions": {
+          "python": "3.11.0",
+          "sklearn": "1.9.1",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "scipy": "1.16.3",
+          "joblib": "1.6.0"
+        },
+        "feature_set": "PRIMARY",
+        "method_id": "MVI-B0",
+        "temporal_cv": "Refit every learned transformer on each fold-train; never reuse full-TRAIN fits",
+        "trusted_local_artifact_only": true,
+        "numerical_feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Speed(mph)",
+          "Precipitation(in)"
+        ],
+        "variance_ddof": 0
+      },
+      "robust_fallback": {
+        "path": "data/interim/feature_engineering/fitted/PRIMARY_MVI-B0_robust_fallback_scaler.joblib",
+        "bytes": 2843,
+        "sha256": "42f02945bdf7f5f5e6d921335132fe6f9b096d99346d9b6d5d9e222b431bff7f",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_rows": 150000,
+        "fit_membership": {
+          "path": "data/interim/feature_engineering/train_membership.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "State",
+          "Timezone",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Direction",
+          "Wind_Speed(mph)",
+          "Precipitation(in)",
+          "Weather_Condition",
+          "Amenity",
+          "Bump",
+          "Crossing",
+          "Give_Way",
+          "Junction",
+          "No_Exit",
+          "Railway",
+          "Roundabout",
+          "Station",
+          "Stop",
+          "Traffic_Calming",
+          "Traffic_Signal",
+          "Sunrise_Sunset",
+          "Civil_Twilight",
+          "Nautical_Twilight",
+          "Astronomical_Twilight",
+          "Hour_Sin",
+          "Hour_Cos",
+          "DayOfWeek_Sin",
+          "DayOfWeek_Cos",
+          "Month_Sin",
+          "Month_Cos"
+        ],
+        "library_versions": {
+          "python": "3.11.0",
+          "sklearn": "1.9.1",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "scipy": "1.16.3",
+          "joblib": "1.6.0"
+        },
+        "feature_set": "PRIMARY",
+        "method_id": "MVI-B0",
+        "temporal_cv": "Refit every learned transformer on each fold-train; never reuse full-TRAIN fits",
+        "trusted_local_artifact_only": true,
+        "numerical_feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Speed(mph)",
+          "Precipitation(in)"
+        ],
+        "tolerance": 1e-12,
+        "fallback_policy": "IQR <= 1e-12 -> population StandardScaler center/scale; constant scale=1"
+      },
+      "constant_features": [],
+      "fallback_features": [
+        "Temperature(F)",
+        "Wind_Chill(F)",
+        "Humidity(%)",
+        "Pressure(in)",
+        "Visibility(mi)",
+        "Wind_Speed(mph)",
+        "Precipitation(in)"
+      ]
+    },
+    "PRIMARY_MVI-A1": {
+      "standard": {
+        "path": "data/interim/feature_engineering/fitted/PRIMARY_MVI-A1_standard_scaler.joblib",
+        "bytes": 783,
+        "sha256": "c969ad6370d54e1ba770d9377a5e2364c384aa496c89cef7f0765ee68725eeb3",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_rows": 150000,
+        "fit_membership": {
+          "path": "data/interim/feature_engineering/train_membership.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "State",
+          "Timezone",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Direction",
+          "Wind_Speed(mph)",
+          "Precipitation(in)",
+          "Weather_Condition",
+          "Amenity",
+          "Bump",
+          "Crossing",
+          "Give_Way",
+          "Junction",
+          "No_Exit",
+          "Railway",
+          "Roundabout",
+          "Station",
+          "Stop",
+          "Traffic_Calming",
+          "Traffic_Signal",
+          "Sunrise_Sunset",
+          "Civil_Twilight",
+          "Nautical_Twilight",
+          "Astronomical_Twilight",
+          "Hour_Sin",
+          "Hour_Cos",
+          "DayOfWeek_Sin",
+          "DayOfWeek_Cos",
+          "Month_Sin",
+          "Month_Cos"
+        ],
+        "library_versions": {
+          "python": "3.11.0",
+          "sklearn": "1.9.1",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "scipy": "1.16.3",
+          "joblib": "1.6.0"
+        },
+        "feature_set": "PRIMARY",
+        "method_id": "MVI-A1",
+        "temporal_cv": "Refit every learned transformer on each fold-train; never reuse full-TRAIN fits",
+        "trusted_local_artifact_only": true,
+        "numerical_feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Speed(mph)",
+          "Precipitation(in)"
+        ],
+        "variance_ddof": 0
+      },
+      "robust_fallback": {
+        "path": "data/interim/feature_engineering/fitted/PRIMARY_MVI-A1_robust_fallback_scaler.joblib",
+        "bytes": 2843,
+        "sha256": "c219641f6ccbba877f92878a44b70f95853e1bde29d15a2e1564fdc2b728d2ae",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_rows": 150000,
+        "fit_membership": {
+          "path": "data/interim/feature_engineering/train_membership.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "State",
+          "Timezone",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Direction",
+          "Wind_Speed(mph)",
+          "Precipitation(in)",
+          "Weather_Condition",
+          "Amenity",
+          "Bump",
+          "Crossing",
+          "Give_Way",
+          "Junction",
+          "No_Exit",
+          "Railway",
+          "Roundabout",
+          "Station",
+          "Stop",
+          "Traffic_Calming",
+          "Traffic_Signal",
+          "Sunrise_Sunset",
+          "Civil_Twilight",
+          "Nautical_Twilight",
+          "Astronomical_Twilight",
+          "Hour_Sin",
+          "Hour_Cos",
+          "DayOfWeek_Sin",
+          "DayOfWeek_Cos",
+          "Month_Sin",
+          "Month_Cos"
+        ],
+        "library_versions": {
+          "python": "3.11.0",
+          "sklearn": "1.9.1",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "scipy": "1.16.3",
+          "joblib": "1.6.0"
+        },
+        "feature_set": "PRIMARY",
+        "method_id": "MVI-A1",
+        "temporal_cv": "Refit every learned transformer on each fold-train; never reuse full-TRAIN fits",
+        "trusted_local_artifact_only": true,
+        "numerical_feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "Temperature(F)",
+          "Wind_Chill(F)",
+          "Humidity(%)",
+          "Pressure(in)",
+          "Visibility(mi)",
+          "Wind_Speed(mph)",
+          "Precipitation(in)"
+        ],
+        "tolerance": 1e-12,
+        "fallback_policy": "IQR <= 1e-12 -> population StandardScaler center/scale; constant scale=1"
+      },
+      "constant_features": [],
+      "fallback_features": []
+    },
+    "NO_WEATHER_SHARED_INDEPENDENT": {
+      "standard": {
+        "path": "data/interim/feature_engineering/fitted/NO_WEATHER_SHARED_INDEPENDENT_standard_scaler.joblib",
+        "bytes": 631,
+        "sha256": "5f15801133feec4079310779917052b9e3f10ffb4157e9fd63bd8869b0779c39",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_rows": 150000,
+        "fit_membership": {
+          "path": "data/interim/feature_engineering/train_membership.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "State",
+          "Timezone",
+          "Amenity",
+          "Bump",
+          "Crossing",
+          "Give_Way",
+          "Junction",
+          "No_Exit",
+          "Railway",
+          "Roundabout",
+          "Station",
+          "Stop",
+          "Traffic_Calming",
+          "Traffic_Signal",
+          "Sunrise_Sunset",
+          "Civil_Twilight",
+          "Nautical_Twilight",
+          "Astronomical_Twilight",
+          "Hour_Sin",
+          "Hour_Cos",
+          "DayOfWeek_Sin",
+          "DayOfWeek_Cos",
+          "Month_Sin",
+          "Month_Cos"
+        ],
+        "library_versions": {
+          "python": "3.11.0",
+          "sklearn": "1.9.1",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "scipy": "1.16.3",
+          "joblib": "1.6.0"
+        },
+        "feature_set": "NO_WEATHER",
+        "method_id": "SHARED_INDEPENDENT",
+        "temporal_cv": "Refit every learned transformer on each fold-train; never reuse full-TRAIN fits",
+        "trusted_local_artifact_only": true,
+        "numerical_feature_order": [
+          "Start_Lat",
+          "Start_Lng"
+        ],
+        "variance_ddof": 0
+      },
+      "robust_fallback": {
+        "path": "data/interim/feature_engineering/fitted/NO_WEATHER_SHARED_INDEPENDENT_robust_fallback_scaler.joblib",
+        "bytes": 1779,
+        "sha256": "28f44b5b627a0e5f8e5cc1e11dbb53f7fa99068538116319c35dc3361a9b7958",
+        "fit_scope": "ACADEMIC_TRAIN_ONLY",
+        "fit_rows": 150000,
+        "fit_membership": {
+          "path": "data/interim/feature_engineering/train_membership.parquet",
+          "rows": 150000,
+          "columns": 1,
+          "bytes": 180154,
+          "sha256": "e1aefe2042151e1f460b0b16a484c30ff586a6c0363bf24d3c798800eca4504b",
+          "schema": [
+            {
+              "name": "raw_row_index",
+              "type": "BIGINT"
+            }
+          ]
+        },
+        "feature_order": [
+          "Start_Lat",
+          "Start_Lng",
+          "State",
+          "Timezone",
+          "Amenity",
+          "Bump",
+          "Crossing",
+          "Give_Way",
+          "Junction",
+          "No_Exit",
+          "Railway",
+          "Roundabout",
+          "Station",
+          "Stop",
+          "Traffic_Calming",
+          "Traffic_Signal",
+          "Sunrise_Sunset",
+          "Civil_Twilight",
+          "Nautical_Twilight",
+          "Astronomical_Twilight",
+          "Hour_Sin",
+          "Hour_Cos",
+          "DayOfWeek_Sin",
+          "DayOfWeek_Cos",
+          "Month_Sin",
+          "Month_Cos"
+        ],
+        "library_versions": {
+          "python": "3.11.0",
+          "sklearn": "1.9.1",
+          "numpy": "2.3.3",
+          "pandas": "2.3.3",
+          "scipy": "1.16.3",
+          "joblib": "1.6.0"
+        },
+        "feature_set": "NO_WEATHER",
+        "method_id": "SHARED_INDEPENDENT",
+        "temporal_cv": "Refit every learned transformer on each fold-train; never reuse full-TRAIN fits",
+        "trusted_local_artifact_only": true,
+        "numerical_feature_order": [
+          "Start_Lat",
+          "Start_Lng"
+        ],
+        "tolerance": 1e-12,
+        "fallback_policy": "IQR <= 1e-12 -> population StandardScaler center/scale; constant scale=1"
+      },
+      "constant_features": [],
+      "fallback_features": []
+    }
+  },
+  "imputer_reuse": "TASK10 academic TRAIN only; no refit or parameter changes",
+  "a1_convergence": "NOT_CONVERGED_MAX_ITER preserved",
+  "categorical_normalization": "NOT_APPLIED",
+  "academic_compliance": [
+    {
+      "scope": "TRAIN_35_PRE_IMPUTATION_MEASURED",
+      "rows": 150000,
+      "features": 35,
+      "denominator": 5250000,
+      "natural": 211695,
+      "invalid": "0.0",
+      "timestamp_masked": "566379.0",
+      "injected": 124546,
+      "temporal_missing": "0.0",
+      "all_cause_missing": "902620.0",
+      "all_cause_missing_percentage": "17.192761904761905",
+      "natural_plus_injected_percentage": 6.404590476190476,
+      "status": "MEASURED_DEVELOPMENT_VIEW"
+    },
+    {
+      "scope": "VALIDATION_35_PRE_IMPUTATION_MEASURED",
+      "rows": 50000,
+      "features": 35,
+      "denominator": 1750000,
+      "natural": 12918,
+      "invalid": "0.0",
+      "timestamp_masked": "217679.0",
+      "injected": 0,
+      "temporal_missing": "0.0",
+      "all_cause_missing": "230597.0",
+      "all_cause_missing_percentage": "13.176971428571429",
+      "natural_plus_injected_percentage": 0.7381714285714286,
+      "status": "MEASURED_DEVELOPMENT_VIEW"
+    },
+    {
+      "scope": "TRAIN_VALIDATION_35_PRE_IMPUTATION_MEASURED",
+      "rows": 200000,
+      "features": 35,
+      "denominator": 7000000,
+      "natural": 224613,
+      "invalid": "0.0",
+      "timestamp_masked": "784058.0",
+      "injected": 124546,
+      "temporal_missing": "0.0",
+      "all_cause_missing": "1133217.0",
+      "all_cause_missing_percentage": "16.188814285714287",
+      "natural_plus_injected_percentage": 4.987985714285714,
+      "status": "MEASURED_DEVELOPMENT_ONLY"
+    },
+    {
+      "scope": "WHOLE_WORKING_29_PRE_ENGINEERING_PRIOR_AGGREGATE",
+      "rows": 250000,
+      "features": 29,
+      "denominator": 7250000,
+      "natural": 237954,
+      "invalid": "NOT_MEASURED",
+      "timestamp_masked": "NOT_MEASURED",
+      "injected": 124546,
+      "temporal_missing": "NOT_MEASURED",
+      "all_cause_missing": "NOT_MEASURED",
+      "all_cause_missing_percentage": "NOT_MEASURED",
+      "natural_plus_injected_percentage": 5.0,
+      "status": "PASS_PRESERVED"
+    },
+    {
+      "scope": "WHOLE_WORKING_35_CONDITIONAL_TEST_TEMPORAL_UNMEASURED",
+      "rows": 250000,
+      "features": 35,
+      "denominator": 8750000,
+      "natural": 237954,
+      "invalid": "NOT_MEASURED",
+      "timestamp_masked": "NOT_MEASURED",
+      "injected": 124546,
+      "temporal_missing": "NOT_MEASURED",
+      "all_cause_missing": "NOT_MEASURED",
+      "all_cause_missing_percentage": "NOT_MEASURED",
+      "natural_plus_injected_percentage": 4.142857142857143,
+      "status": "CONDITIONAL_4.142857_PERCENT_BELOW_5; WHOLE35_COMPLIANCE_PENDING"
+    }
+  ],
+  "temporal_missing_train": 0,
+  "temporal_missing_validation": 0,
+  "validation": [
+    {
+      "check": "Locked WORKING_DATASET_V1 and TASK10 READY_FOR_TASK11",
+      "status": "PASS"
+    },
+    {
+      "check": "Installed OneHotEncoder supports sparse_output and unknown handling",
+      "status": "PASS"
+    },
+    {
+      "check": "Prepared input, metadata, provenance and injection mask checksums verified without truth",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN/VALIDATION sizes, disjoint unique memberships and exact 29-column order",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN metadata links one-to-one with unchanged membership",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN temporal missingness measured zero, finite and [-1,1]",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN cyclical unit circles and identical timestamp invariance",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION metadata links one-to-one with unchanged membership",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION temporal missingness measured zero, finite and [-1,1]",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION cyclical unit circles and identical timestamp invariance",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN pre-imputation null count equals disjoint provenance causes",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION pre-imputation null count equals disjoint provenance causes",
+      "status": "PASS"
+    },
+    {
+      "check": "29-feature PASS preserved; 35-feature whole-working result explicitly conditional, no TEST read",
+      "status": "PASS"
+    },
+    {
+      "check": "Six behavioral fixtures: time, unknown IDs, Boolean, zero-IQR, constants, isolation",
+      "status": "PASS"
+    },
+    {
+      "check": "Primary 35 / No-Weather 26 feature sets match TASK04 policy",
+      "status": "PASS"
+    },
+    {
+      "check": "No target, absolute time, year, provenance, audit or leakage columns in model features",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent No-Weather fit sees only 20 non-weather columns",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-B0 frozen imputer scope, feature order, versions and source identity verified",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-B0 frozen imputer membership checksum and order match academic TRAIN",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-B0 loaded imputer parameters match frozen record",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-B0 TRAIN frozen transform preserves observed cells and valid completed values",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-B0 VALIDATION frozen transform preserves observed cells and valid completed values",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Boolean 0/1; rare flags retained",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lat TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lat VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lat TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lat VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lng TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lng VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lng TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Start_Lng VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Temperature(F) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Temperature(F) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Temperature(F) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Temperature(F) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Chill(F) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Chill(F) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Chill(F) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Chill(F) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Humidity(%) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Humidity(%) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Humidity(%) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Humidity(%) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Pressure(in) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Pressure(in) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Pressure(in) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Pressure(in) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Visibility(mi) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Visibility(mi) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Visibility(mi) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Visibility(mi) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Speed(mph) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Speed(mph) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Speed(mph) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Speed(mph) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Precipitation(in) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Precipitation(in) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Precipitation(in) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Precipitation(in) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 TRAIN P1_PERCEPTRON ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 TRAIN P1_PERCEPTRON STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 TRAIN P2_LIGHTGBM NONE shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 TRAIN P3_TABNET ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 TRAIN P3_TABNET STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 VALIDATION P1_PERCEPTRON ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 VALIDATION P1_PERCEPTRON STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 VALIDATION P2_LIGHTGBM NONE shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 VALIDATION P3_TABNET ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 VALIDATION P3_TABNET STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 validation transforms cannot refit vocabulary/scalers",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 State unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Timezone unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Wind_Direction unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Weather_Condition unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Sunrise_Sunset unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Civil_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Nautical_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 Astronomical_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-B0 suspicious observed wind 703.1 preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-A1 frozen imputer scope, feature order, versions and source identity verified",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-A1 frozen imputer membership checksum and order match academic TRAIN",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-A1 loaded imputer parameters match frozen record",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-A1 TRAIN frozen transform preserves observed cells and valid completed values",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-A1 VALIDATION frozen transform preserves observed cells and valid completed values",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Boolean 0/1; rare flags retained",
+      "status": "PASS"
+    },
+    {
+      "check": "B0/A1 exact same categorical vocabulary and transformed column ordering",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lat TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lat VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lat TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lat VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lng TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lng VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lng TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Start_Lng VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Temperature(F) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Temperature(F) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Temperature(F) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Temperature(F) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Chill(F) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Chill(F) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Chill(F) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Chill(F) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Humidity(%) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Humidity(%) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Humidity(%) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Humidity(%) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Pressure(in) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Pressure(in) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Pressure(in) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Pressure(in) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Visibility(mi) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Visibility(mi) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Visibility(mi) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Visibility(mi) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Speed(mph) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Speed(mph) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Speed(mph) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Speed(mph) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Precipitation(in) TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Precipitation(in) VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Precipitation(in) TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Precipitation(in) VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 TRAIN P1_PERCEPTRON ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 TRAIN P1_PERCEPTRON STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 TRAIN P2_LIGHTGBM NONE shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 TRAIN P3_TABNET ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 TRAIN P3_TABNET STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 VALIDATION P1_PERCEPTRON ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 VALIDATION P1_PERCEPTRON STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 VALIDATION P2_LIGHTGBM NONE shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 VALIDATION P3_TABNET ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 VALIDATION P3_TABNET STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 validation transforms cannot refit vocabulary/scalers",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 State unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Timezone unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Wind_Direction unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Weather_Condition unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Sunrise_Sunset unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Civil_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Nautical_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 Astronomical_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "MVI-A1 suspicious observed wind 703.1 preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "No-Weather actual-data transform invariant to all weather cells being altered",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Boolean 0/1; rare flags retained",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lat TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lat VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lat TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lat VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lng TRAIN STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lng VALIDATION STANDARD finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lng TRAIN ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Start_Lng VALIDATION ROBUST_FALLBACK finite/invertible",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT TRAIN P1_PERCEPTRON ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT TRAIN P1_PERCEPTRON STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT TRAIN P2_LIGHTGBM NONE shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT TRAIN P3_TABNET ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT TRAIN P3_TABNET STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT VALIDATION P1_PERCEPTRON ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT VALIDATION P1_PERCEPTRON STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT VALIDATION P2_LIGHTGBM NONE shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT VALIDATION P3_TABNET ROBUST_FALLBACK shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT VALIDATION P3_TABNET STANDARD shape and finite",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT validation transforms cannot refit vocabulary/scalers",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT State unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Timezone unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Sunrise_Sunset unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Civil_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Nautical_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER SHARED_INDEPENDENT Astronomical_Twilight unknown category all-zero OHE block",
+      "status": "PASS"
+    },
+    {
+      "check": "No-Weather numerical inputs complete before imputation; B0/A1 labels share an independent control",
+      "status": "PASS"
+    },
+    {
+      "check": "Synthetic schema categorical index specification exactly matches columns",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-B0 saved pipeline reload and transform works",
+      "status": "PASS"
+    },
+    {
+      "check": "PRIMARY MVI-A1 saved pipeline reload and transform works",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER MVI-B0 saved pipeline reload and transform works",
+      "status": "PASS"
+    },
+    {
+      "check": "NO_WEATHER MVI-A1 saved pipeline reload and transform works",
+      "status": "PASS"
+    },
+    {
+      "check": "All twelve tables, five configs and eight English 300-DPI figures exist",
+      "status": "PASS"
+    },
+    {
+      "check": "All prior reports/configs including TASK10 metrics/manifests remain byte-identical",
+      "status": "PASS"
+    },
+    {
+      "check": "All prior data, masks, frozen imputers and unread TEST/truth file stats unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "Prepared source checksums remain unchanged after all transforms",
+      "status": "PASS"
+    },
+    {
+      "check": "Every new fitted artifact checksum verified",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 180,
+  "failed_checks": 0,
+  "generated_tables": [
+    "temporal_feature_summary",
+    "engineered_missingness_compliance",
+    "categorical_vocabulary_summary",
+    "category_normalization_audit",
+    "encoding_feature_mapping",
+    "unknown_category_summary",
+    "scaling_statistics",
+    "scaling_comparison",
+    "zero_iqr_scaling_policy",
+    "wind_scaling_sensitivity",
+    "model_representation_summary",
+    "presentation_preprocessing_examples"
+  ],
+  "generated_figures": [
+    "feature_types_before_after_engineering.png",
+    "cyclical_temporal_encoding.png",
+    "onehot_feature_expansion.png",
+    "category_distribution_unknown_categories.png",
+    "numerical_distributions_before_scaling.png",
+    "standard_vs_robust_scaler.png",
+    "zero_iqr_scaling_fallback.png",
+    "wind_speed_scaling_sensitivity.png"
+  ],
+  "resources": {
+    "execution_seconds": 42.913,
+    "peak_process_ram_bytes": 683139072,
+    "peak_process_ram_mib": 651.49,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "timings": {
+    "PRIMARY_MVI-B0_imputer_transform_seconds": 1.1456323000020348,
+    "PRIMARY_MVI-B0_encoder_scalers_fit_seconds": 0.2854327000095509,
+    "PRIMARY_MVI-A1_imputer_transform_seconds": 2.059058000013465,
+    "PRIMARY_MVI-A1_encoder_scalers_fit_seconds": 0.2657708000042476,
+    "NO_WEATHER_SHARED_INDEPENDENT_imputer_transform_seconds": 0.4902264999982435,
+    "NO_WEATHER_SHARED_INDEPENDENT_encoder_scalers_fit_seconds": 0.1434288000164088
+  },
+  "execution_seconds_to_report": 42.91220140000223,
+  "test_content_accessed": false,
+  "truth_accessed": false,
+  "classifier_training_executed": false,
+  "synthetic_data_generated": false,
+  "new_injection_executed": false,
+  "task12_executed": false,
+  "source_data_modified": false,
+  "warnings": [
+    "TASK10 academic A1 did not converge within 10 iterations; transform reused unchanged",
+    "Literal vocabulary preserves category drift; no unverified normalization applied",
+    "Whole-working 35-feature academic rate is conditional 4.142857%; no new 75000 masks",
+    "Robust fallback is a preprocessing candidate, not a classifier-performance-selected winner"
+  ],
+  "unknown_validation": [
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "State",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 0,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Timezone",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 50,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Wind_Direction",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 25554,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Weather_Condition",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 4,
+      "unknown_validation_percentage": 0.008,
+      "unknown_distinct_categories": 4,
+      "unknown_observed_before_imputation": 4,
+      "validation_missing_before_imputation": 25466,
+      "unknown_labels": "[\"Blowing Dust\", \"Drizzle and Fog\", \"Snow and Sleet\", \"Snow and Sleet / Windy\"]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Sunrise_Sunset",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Civil_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Nautical_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-B0",
+      "feature": "Astronomical_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "State",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 0,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Timezone",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 50,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Wind_Direction",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 25554,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Weather_Condition",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 4,
+      "unknown_validation_percentage": 0.008,
+      "unknown_distinct_categories": 4,
+      "unknown_observed_before_imputation": 4,
+      "validation_missing_before_imputation": 25466,
+      "unknown_labels": "[\"Blowing Dust\", \"Drizzle and Fog\", \"Snow and Sleet\", \"Snow and Sleet / Windy\"]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Sunrise_Sunset",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Civil_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Nautical_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "PRIMARY",
+      "method_id": "MVI-A1",
+      "feature": "Astronomical_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "NO_WEATHER",
+      "method_id": "SHARED_INDEPENDENT",
+      "feature": "State",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 0,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "NO_WEATHER",
+      "method_id": "SHARED_INDEPENDENT",
+      "feature": "Timezone",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 50,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "NO_WEATHER",
+      "method_id": "SHARED_INDEPENDENT",
+      "feature": "Sunrise_Sunset",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "NO_WEATHER",
+      "method_id": "SHARED_INDEPENDENT",
+      "feature": "Civil_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "NO_WEATHER",
+      "method_id": "SHARED_INDEPENDENT",
+      "feature": "Nautical_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    },
+    {
+      "feature_set": "NO_WEATHER",
+      "method_id": "SHARED_INDEPENDENT",
+      "feature": "Astronomical_Twilight",
+      "validation_rows": 50000,
+      "unknown_validation_rows": 0,
+      "unknown_validation_percentage": 0.0,
+      "unknown_distinct_categories": 0,
+      "unknown_observed_before_imputation": 0,
+      "validation_missing_before_imputation": 130,
+      "unknown_labels": "[]",
+      "policy": "OHE all-zero category block; TabNet ID=0"
+    }
+  ],
+  "output_refresh_scope": "Presentation/NA labels only; original fitted transformers, imputation results, 180 checks and process measurements retained. No refit or classifier training."
+}

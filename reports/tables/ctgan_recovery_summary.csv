@@ -1,0 +1,5 @@
+﻿scope,status,original_sev1_rows,recovery_target,recovery_accepted,remaining_shortfall,extended_sev1_rows,target_total_sev1,extended_sev4_rows,extended_total_synthetic,extended_augmented_rows,prefix_replay_scope,prefix_replay_exact
+FULL_TRAIN,COMPLETE,1954,570,570,0,2524,2524,9232,11756,161756,FIRST_5000_CANDIDATE_BATCH_PREFIX,True
+FOLD_1,COMPLETE,4,96,96,0,100,100,4060,4160,64160,FIRST_5000_CANDIDATE_BATCH_PREFIX,True
+FOLD_2,COMPLETE,3,117,117,0,120,120,5686,5806,95806,FIRST_5000_CANDIDATE_BATCH_PREFIX,True
+FOLD_3,COMPLETE,2,126,126,0,128,128,7588,7716,127716,FIRST_5000_CANDIDATE_BATCH_PREFIX,True

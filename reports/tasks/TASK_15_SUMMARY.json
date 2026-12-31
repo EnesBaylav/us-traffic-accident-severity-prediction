@@ -1,0 +1,490 @@
+{
+  "task": "TASK-15",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "ready_for_task16": true,
+  "final_status_banner": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK16",
+  "dataset_version": "WORKING_DATASET_V1",
+  "compared_methods": [
+    "SYN-SMOTENC-V1",
+    "SYN-CTGAN-V1-SAMPLING-EXTENSION"
+  ],
+  "matched_augmentation_budgets": true,
+  "full_train_class_macro": {
+    "SMOTENC": {
+      "scope": "FULL_TRAIN",
+      "summary_level": "CLASS_MACRO_PRIMARY",
+      "method": "SMOTENC",
+      "synthetic_rows": 11756,
+      "macro_ks": 0.02893,
+      "macro_norm_wasserstein": 0.04136,
+      "macro_cat_tvd": 0.04206,
+      "mean_abs_corr_diff": 0.02681,
+      "state_bbox_all_pct": 27.221,
+      "daylight_pct": 0.674,
+      "duplicate_pct": 0.0505,
+      "hard_invalid_records": 0,
+      "low_support": false
+    },
+    "CTGAN_EXTENDED": {
+      "scope": "FULL_TRAIN",
+      "summary_level": "CLASS_MACRO_PRIMARY",
+      "method": "CTGAN_EXTENDED",
+      "synthetic_rows": 11756,
+      "macro_ks": 0.51419,
+      "macro_norm_wasserstein": 0.25982,
+      "macro_cat_tvd": 0.10048,
+      "mean_abs_corr_diff": 0.09315,
+      "state_bbox_all_pct": 92.046,
+      "daylight_pct": 12.404,
+      "duplicate_pct": 0.0,
+      "hard_invalid_records": 0,
+      "low_support": false
+    }
+  },
+  "full_train_by_class": {
+    "1": {
+      "SMOTENC": {
+        "scope": "FULL_TRAIN",
+        "summary_level": "CLASS_1",
+        "method": "SMOTENC",
+        "synthetic_rows": 2524,
+        "macro_ks": 0.03324,
+        "macro_norm_wasserstein": 0.04761,
+        "macro_cat_tvd": 0.0497,
+        "mean_abs_corr_diff": 0.0346,
+        "state_bbox_all_pct": 23.93,
+        "daylight_pct": 0.872,
+        "duplicate_pct": 0.0792,
+        "hard_invalid_records": 0,
+        "low_support": false
+      },
+      "CTGAN_EXTENDED": {
+        "scope": "FULL_TRAIN",
+        "summary_level": "CLASS_1",
+        "method": "CTGAN_EXTENDED",
+        "synthetic_rows": 2524,
+        "macro_ks": 0.49784,
+        "macro_norm_wasserstein": 0.33006,
+        "macro_cat_tvd": 0.11094,
+        "mean_abs_corr_diff": 0.125,
+        "state_bbox_all_pct": 95.563,
+        "daylight_pct": 11.529,
+        "duplicate_pct": 0.0,
+        "hard_invalid_records": 0,
+        "low_support": false
+      }
+    },
+    "4": {
+      "SMOTENC": {
+        "scope": "FULL_TRAIN",
+        "summary_level": "CLASS_4",
+        "method": "SMOTENC",
+        "synthetic_rows": 9232,
+        "macro_ks": 0.02462,
+        "macro_norm_wasserstein": 0.03512,
+        "macro_cat_tvd": 0.03441,
+        "mean_abs_corr_diff": 0.01902,
+        "state_bbox_all_pct": 30.513,
+        "daylight_pct": 0.477,
+        "duplicate_pct": 0.0217,
+        "hard_invalid_records": 0,
+        "low_support": false
+      },
+      "CTGAN_EXTENDED": {
+        "scope": "FULL_TRAIN",
+        "summary_level": "CLASS_4",
+        "method": "CTGAN_EXTENDED",
+        "synthetic_rows": 9232,
+        "macro_ks": 0.53053,
+        "macro_norm_wasserstein": 0.18958,
+        "macro_cat_tvd": 0.09003,
+        "mean_abs_corr_diff": 0.06129,
+        "state_bbox_all_pct": 88.529,
+        "daylight_pct": 13.28,
+        "duplicate_pct": 0.0,
+        "hard_invalid_records": 0,
+        "low_support": false
+      }
+    }
+  },
+  "matched_size_full_summary": {
+    "1": {
+      "SMOTENC": {
+        "matched_n": 631,
+        "repeats": 5,
+        "ks_mean": 0.04169748195104772,
+        "ks_std": 0.010662666371238874,
+        "ks_min": 0.032752245113576335,
+        "ks_max": 0.056876210600457826,
+        "nwd_mean": 0.05874243617785328,
+        "nwd_std": 0.009930987252809902,
+        "tvd_mean": 0.05373113760077171,
+        "tvd_std": 0.0027347060806955704
+      },
+      "CTGAN_EXTENDED": {
+        "matched_n": 631,
+        "repeats": 5,
+        "ks_mean": 0.4944532488114105,
+        "ks_std": 0.006078202357490135,
+        "ks_min": 0.4881141045958796,
+        "ks_max": 0.5022010917415038,
+        "nwd_mean": 0.33099855877144396,
+        "nwd_std": 0.006250001126421268,
+        "tvd_mean": 0.11333287397505684,
+        "tvd_std": 0.0013461823269235909
+      }
+    },
+    "4": {
+      "SMOTENC": {
+        "matched_n": 4616,
+        "repeats": 5,
+        "ks_mean": 0.02568361255536299,
+        "ks_std": 0.0014692103336420507,
+        "ks_min": 0.02373387252070094,
+        "ks_max": 0.02739264394377046,
+        "nwd_mean": 0.03605789404708506,
+        "nwd_std": 0.0038540900476249367,
+        "tvd_mean": 0.035031271192826466,
+        "tvd_std": 0.0007601866527947569
+      },
+      "CTGAN_EXTENDED": {
+        "matched_n": 4616,
+        "repeats": 5,
+        "ks_mean": 0.5311236279607164,
+        "ks_std": 0.001200651252969345,
+        "ks_min": 0.5295108800308107,
+        "ks_max": 0.5323031003273637,
+        "nwd_mean": 0.18671264658034903,
+        "nwd_std": 0.001998149712842051,
+        "tvd_mean": 0.08988018988772513,
+        "tvd_std": 0.0002930969706627453
+      }
+    }
+  },
+  "real_holdout_calibration": {
+    "1": {
+      "rows": 128,
+      "state_bbox_outside_all_eligible": 0,
+      "state_bbox_outside_all_eligible_pct": 0.0,
+      "state_bbox_outside_same_class": 17,
+      "state_bbox_outside_same_class_pct": 13.281,
+      "unseen_hour_sunrise_sunset": 0,
+      "unseen_hour_sunrise_sunset_pct": 0.0,
+      "unseen_state_timezone": 0,
+      "unseen_state_timezone_pct": 0.0,
+      "unseen_sunrise_civil_twilight": 0,
+      "unseen_sunrise_civil_twilight_pct": 0.0,
+      "numeric_outside_real_minmax_cells": 3
+    },
+    "4": {
+      "rows": 907,
+      "state_bbox_outside_all_eligible": 8,
+      "state_bbox_outside_all_eligible_pct": 0.882,
+      "state_bbox_outside_same_class": 36,
+      "state_bbox_outside_same_class_pct": 3.969,
+      "unseen_hour_sunrise_sunset": 0,
+      "unseen_hour_sunrise_sunset_pct": 0.0,
+      "unseen_state_timezone": 0,
+      "unseen_state_timezone_pct": 0.0,
+      "unseen_sunrise_civil_twilight": 0,
+      "unseen_sunrise_civil_twilight_pct": 0.0,
+      "numeric_outside_real_minmax_cells": 2
+    }
+  },
+  "nominal_pair_associations_full": [
+    {
+      "pair": "State__Timezone",
+      "joint_tvd": 0.14144215530903323,
+      "cramers_v_real": 0.9601606713887149,
+      "cramers_v_synth": 0.8946960205179205,
+      "cramers_v_abs_diff": 0.06546465087079434,
+      "scope": "FULL_TRAIN",
+      "target_class": 1,
+      "method": "SMOTENC"
+    },
+    {
+      "pair": "State__Timezone",
+      "joint_tvd": 0.7757527733755941,
+      "cramers_v_real": 0.9601606713887149,
+      "cramers_v_synth": 0.14864857981892673,
+      "cramers_v_abs_diff": 0.8115120915697881,
+      "scope": "FULL_TRAIN",
+      "target_class": 1,
+      "method": "CTGAN_EXTENDED"
+    },
+    {
+      "pair": "State__Weather_Condition",
+      "joint_tvd": 0.20602218700475447,
+      "cramers_v_real": 0.23158056851857836,
+      "cramers_v_synth": 0.2510851232118767,
+      "cramers_v_abs_diff": 0.019504554693298343,
+      "scope": "FULL_TRAIN",
+      "target_class": 1,
+      "method": "SMOTENC"
+    },
+    {
+      "pair": "State__Weather_Condition",
+      "joint_tvd": 0.5915213946117243,
+      "cramers_v_real": 0.23158056851857836,
+      "cramers_v_synth": 0.15511296109131895,
+      "cramers_v_abs_diff": 0.07646760742725942,
+      "scope": "FULL_TRAIN",
+      "target_class": 1,
+      "method": "CTGAN_EXTENDED"
+    },
+    {
+      "pair": "Hour__Sunrise_Sunset",
+      "joint_tvd": 0.1576862123613312,
+      "cramers_v_real": 0.8862419565339122,
+      "cramers_v_synth": 0.7925469129819249,
+      "cramers_v_abs_diff": 0.09369504355198732,
+      "scope": "FULL_TRAIN",
+      "target_class": 1,
+      "method": "SMOTENC"
+    },
+    {
+      "pair": "Hour__Sunrise_Sunset",
+      "joint_tvd": 0.314580031695721,
+      "cramers_v_real": 0.8862419565339122,
+      "cramers_v_synth": 0.29086560346464335,
+      "cramers_v_abs_diff": 0.5953763530692688,
+      "scope": "FULL_TRAIN",
+      "target_class": 1,
+      "method": "CTGAN_EXTENDED"
+    },
+    {
+      "pair": "State__Timezone",
+      "joint_tvd": 0.08589688041594451,
+      "cramers_v_real": 0.9732542701291838,
+      "cramers_v_synth": 0.9345112264061585,
+      "cramers_v_abs_diff": 0.03874304372302528,
+      "scope": "FULL_TRAIN",
+      "target_class": 4,
+      "method": "SMOTENC"
+    },
+    {
+      "pair": "State__Timezone",
+      "joint_tvd": 0.6687608318890814,
+      "cramers_v_real": 0.9732542701291838,
+      "cramers_v_synth": 0.12393036246362323,
+      "cramers_v_abs_diff": 0.8493239076655605,
+      "scope": "FULL_TRAIN",
+      "target_class": 4,
+      "method": "CTGAN_EXTENDED"
+    },
+    {
+      "pair": "State__Weather_Condition",
+      "joint_tvd": 0.18230069324090137,
+      "cramers_v_real": 0.11760771111796346,
+      "cramers_v_synth": 0.13386151699465695,
+      "cramers_v_abs_diff": 0.016253805876693492,
+      "scope": "FULL_TRAIN",
+      "target_class": 4,
+      "method": "SMOTENC"
+    },
+    {
+      "pair": "State__Weather_Condition",
+      "joint_tvd": 0.38994800693240944,
+      "cramers_v_real": 0.11760771111796346,
+      "cramers_v_synth": 0.1010578294696517,
+      "cramers_v_abs_diff": 0.016549881648311768,
+      "scope": "FULL_TRAIN",
+      "target_class": 4,
+      "method": "CTGAN_EXTENDED"
+    },
+    {
+      "pair": "Hour__Sunrise_Sunset",
+      "joint_tvd": 0.058275563258232216,
+      "cramers_v_real": 0.8748930551910169,
+      "cramers_v_synth": 0.8785715660674096,
+      "cramers_v_abs_diff": 0.0036785108763927044,
+      "scope": "FULL_TRAIN",
+      "target_class": 4,
+      "method": "SMOTENC"
+    },
+    {
+      "pair": "Hour__Sunrise_Sunset",
+      "joint_tvd": 0.3466204506065857,
+      "cramers_v_real": 0.8748930551910169,
+      "cramers_v_synth": 0.44144638708059325,
+      "cramers_v_abs_diff": 0.43344666811042365,
+      "scope": "FULL_TRAIN",
+      "target_class": 4,
+      "method": "CTGAN_EXTENDED"
+    }
+  ],
+  "preferred_methods": {
+    "numerical": "SMOTENC",
+    "categorical": "SMOTENC",
+    "correlation": "SMOTENC",
+    "relational": "SMOTENC"
+  },
+  "generated_tables": [
+    "synthetic_reference_summary",
+    "synthetic_numerical_fidelity",
+    "synthetic_categorical_fidelity",
+    "synthetic_correlation_summary",
+    "synthetic_correlation_differences",
+    "synthetic_relational_consistency",
+    "synthetic_diversity_summary",
+    "synthetic_matched_size_sensitivity",
+    "ctgan_recovery_fidelity",
+    "synthetic_fidelity_comparison"
+  ],
+  "generated_figures": [
+    "01_real_vs_synthetic_numerical_kde_histogram.png",
+    "02_absolute_correlation_difference_matrix.png",
+    "03_ks_statistic_comparison_by_feature.png",
+    "04_normalized_wasserstein_distance_comparison.png",
+    "05_categorical_distribution_fidelity.png",
+    "06_boolean_feature_frequency_comparison.png",
+    "07_real_vs_synthetic_coordinate_scatter.png",
+    "08_relational_consistency_diagnostics.png",
+    "09_synthetic_diversity_and_duplicate_analysis.png",
+    "10_class_specific_fidelity_summary.png"
+  ],
+  "validation": [
+    {
+      "check": "WORKING_DATASET_V1 locked and TASK-14A READY_FOR_TASK15",
+      "status": "PASS"
+    },
+    {
+      "check": "TASK-15 fidelity metric unit fixtures pass (KS, WD, TVD, Corr, constants, guard)",
+      "status": "PASS"
+    },
+    {
+      "check": "FULL_TRAIN SMOTENC source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FULL_TRAIN CTGAN_EXTENDED source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FULL_TRAIN CTGAN_V1 source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FULL_TRAIN CTGAN_RECOVERY_ONLY source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FULL_TRAIN CTGAN_FIT_MEMBERSHIP source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FULL_TRAIN SMOTENC and CTGAN Extended class budgets match predeclared contract",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_1 SMOTENC source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_1 CTGAN_EXTENDED source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_1 CTGAN_V1 source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_1 CTGAN_RECOVERY_ONLY source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_1 CTGAN_FIT_MEMBERSHIP source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_1 SMOTENC and CTGAN Extended class budgets match predeclared contract",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_2 SMOTENC source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_2 CTGAN_EXTENDED source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_2 CTGAN_V1 source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_2 CTGAN_RECOVERY_ONLY source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_2 CTGAN_FIT_MEMBERSHIP source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_2 SMOTENC and CTGAN Extended class budgets match predeclared contract",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_3 SMOTENC source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_3 CTGAN_EXTENDED source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_3 CTGAN_V1 source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_3 CTGAN_RECOVERY_ONLY source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_3 CTGAN_FIT_MEMBERSHIP source checksum verified",
+      "status": "PASS"
+    },
+    {
+      "check": "FOLD_3 SMOTENC and CTGAN Extended class budgets match predeclared contract",
+      "status": "PASS"
+    },
+    {
+      "check": "All 10 required fidelity CSV tables exist",
+      "status": "PASS"
+    },
+    {
+      "check": "All 10 English 300 DPI figures exist including mandatory KDE/Histogram & Correlation Delta Matrix",
+      "status": "PASS"
+    },
+    {
+      "check": "All hard-invalid counts remain 0 across all scopes and both methods",
+      "status": "PASS"
+    },
+    {
+      "check": "All prior TASK01-14A reports, configs, scripts and requirements unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "All prior data/interim datasets, pipelines and synthetic partitions unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "All new TASK-15 table & figure checksums verified",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 32,
+  "failed_checks": 0,
+  "resources": {
+    "execution_seconds": 70.199,
+    "peak_process_ram_bytes": 999190528,
+    "peak_process_ram_mib": 952.9,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "generator_retrained": false,
+  "classifier_trained": false,
+  "new_synthetic_generated": false,
+  "test_accessed": false,
+  "task16_executed": false
+}

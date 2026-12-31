@@ -1,0 +1,144 @@
+{
+  "project_name": "USAccidentSeverityPrediction",
+  "task": "TASK-01",
+  "problem_type": "multiclass_classification",
+  "target": "Severity",
+  "random_seed": 42,
+  "dataset_path": "../US_Accidents_March23.csv",
+  "chunk_size": 50000,
+  "describe_sample_size": 20000,
+  "exact_value_limit": 2000,
+  "expected_filename": "US_Accidents_March23.csv",
+  "expected_version": "March 2023",
+  "source_url": "https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents",
+  "provenance_checked_on": "2026-12-12",
+  "source_evidence": [
+    {
+      "url": "https://arxiv.org/abs/1906.05409",
+      "status": "VERIFIED_EXTERNAL_PRIMARY",
+      "supports": "2019 paper authorship and collection/integration methodology; older release"
+    },
+    {
+      "url": "https://huggingface.co/datasets/yuvidhepe/us-accidents-updated/raw/main/README.md",
+      "status": "SOURCE_REPORTED_SECONDARY",
+      "supports": "March 2023 release description, streaming traffic APIs, CC BY-NC-SA 4.0",
+      "limitation": "Mirror contains an older December 2021 sentence. Primary Kaggle body was not readable."
+    }
+  ],
+  "proposed_split": {
+    "Train": [
+      "2016-01-01",
+      "2020-05-01"
+    ],
+    "Validation": [
+      "2020-05-01",
+      "2022-01-01"
+    ],
+    "Test": [
+      "2022-01-01",
+      "2023-04-01"
+    ]
+  },
+  "working_dataset_plan": {
+    "target_real_rows": 250000,
+    "planned_train_rows": 150000,
+    "planned_validation_rows": 50000,
+    "planned_test_rows": 50000,
+    "split_method": "temporal",
+    "sampling_status": "LOCKED",
+    "sampling_method": "Equal probability within each temporal partition, without replacement, seed 42",
+    "temporal_boundaries_status": "REALIZED_LOCKED",
+    "preserve_natural_class_distribution": true,
+    "no_validation_test_oversampling": true,
+    "no_synthetic_validation_test": true,
+    "no_shared_source_rows_across_partitions": true
+  },
+  "split_design_history": [
+    {
+      "task": "TASK-04",
+      "previous_proposed_split": {
+        "Train": [
+          "2016-01-01",
+          "2021-01-01"
+        ],
+        "Validation": [
+          "2021-01-01",
+          "2022-01-01"
+        ],
+        "Test": [
+          "2022-01-01",
+          "2023-04-01"
+        ]
+      },
+      "reason": "Adopt TASK-03 development-only diagnostic balance result per user instruction."
+    }
+  ],
+  "accepted_temporal_split": {
+    "status": "REALIZED_LOCKED",
+    "partitions": [
+      {
+        "partition": "TRAIN",
+        "start_inclusive": "2016-01-01",
+        "end_exclusive": "2020-05-01",
+        "target_real_rows": 150000,
+        "population_rows_before_quality": 3328427,
+        "expected_severity_1": 665.9902710800027,
+        "counts_status": "REALIZED_COUNTS_IN_WORKING_DATASET_MANIFEST_AND_TASK06_TABLES",
+        "sampling_status": "LOCKED",
+        "design_status": "ACCEPTED_WORKING_PLAN",
+        "recheck": "TASK-06 realized sample quality completed; fold-train recheck in future preprocessing"
+      },
+      {
+        "partition": "VALIDATION",
+        "start_inclusive": "2020-05-01",
+        "end_exclusive": "2022-01-01",
+        "target_real_rows": 50000,
+        "population_rows_before_quality": 2390882,
+        "expected_severity_1": 307.68979815816925,
+        "counts_status": "REALIZED_COUNTS_IN_WORKING_DATASET_MANIFEST_AND_TASK06_TABLES",
+        "sampling_status": "LOCKED",
+        "design_status": "ACCEPTED_WORKING_PLAN",
+        "recheck": "TASK-06 realized sample quality completed; fold-train recheck in future preprocessing"
+      },
+      {
+        "partition": "TEST",
+        "start_inclusive": "2022-01-01",
+        "end_exclusive": "2023-04-01",
+        "target_real_rows": 50000,
+        "population_rows_before_quality": 2009085,
+        "expected_severity_1": 942.593270070704,
+        "counts_status": "REALIZED_COUNTS_IN_WORKING_DATASET_MANIFEST_AND_TASK06_TABLES",
+        "sampling_status": "LOCKED",
+        "design_status": "ACCEPTED_WORKING_PLAN",
+        "recheck": "TASK-06 realized sample quality completed; fold-train recheck in future preprocessing"
+      }
+    ],
+    "selection_criterion": "Maximize min(expected train Severity1 / 200, expected validation Severity1 / 100), among diagnostic-feasible chronological candidates",
+    "diagnostic_balance_score": 3.0768979815816926,
+    "diagnostic_references": {
+      "train_severity_1": 200,
+      "validation_severity_1": 100
+    },
+    "references_are_mandatory_or_sufficiency_guarantees": false,
+    "source_train_validation_tvd": 0.41110754750310957,
+    "test_performance_used_for_selection": false,
+    "post_quality_change_rule": "Record reason, impacted population/support and new design version separately."
+  },
+  "feature_policy_file": "configs/feature_policy.json",
+  "experiment_protocol_file": "configs/experiment_protocol.json",
+  "working_dataset_version": "WORKING_DATASET_V1",
+  "working_dataset_rows": 250000,
+  "train_rows": 150000,
+  "validation_rows": 50000,
+  "test_rows": 50000,
+  "sampling_status": "LOCKED",
+  "full_dataset_analysis_completed": true,
+  "default_processing_scope": "WORKING_DATASET",
+  "working_dataset_manifest": "configs/working_dataset_manifest.json",
+  "task_roadmap": {
+    "TASK-06": "Temporal Split & Working Dataset Creation",
+    "TASK-07": "Data Distribution & Outlier Analysis (IQR)",
+    "other_task_numbers": "UNCHANGED"
+  },
+  "full_population_reanalysis_policy": "Requires new explicit reason and user approval"
+}

@@ -1,0 +1,156 @@
+{
+  "version": "EXPLAINABILITY_V1",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK24",
+  "ready_for_task24": true,
+  "new_model_training": false,
+  "new_test_inference": false,
+  "test_based_tuning": false,
+  "registry_sha256": "9a209c0904f00dab9c5d25b6f60f569c0c96a260ebcf225197692518b93b2e20",
+  "analyzed_models": [
+    "PRIM_PERC_P17-06_ROS",
+    "PRIM_LGBM_I20-L02_LGBM_ROS_W025",
+    "PRIM_TABN_I20-T02_TABNET_ROS_W025",
+    "REF_P17_01_REAL_B0",
+    "REF_L18_01_REAL_B0",
+    "REF_T19_01_REAL_B0",
+    "SEC_DEV_L18_08_ROS",
+    "SEC_DEV_T19_04_SMOTENC",
+    "REF_L18_10_NO_WEATHER"
+  ],
+  "tables": [
+    {
+      "path": "reports/tables/explainability_model_registry.csv",
+      "rows": 9,
+      "bytes": 2026,
+      "sha256": "5eed0f42bfe1d3639e26b677ce1ba89cf8d0f067f557e12435fe003067d9fd11"
+    },
+    {
+      "path": "reports/tables/perceptron_class_coefficient_importance.csv",
+      "rows": 134,
+      "bytes": 35034,
+      "sha256": "316f3d5337d90f914d58ac57dad2e44d53cdadd303b2ad36a32b04108d1e9ad3"
+    },
+    {
+      "path": "reports/tables/lightgbm_grouped_feature_importance.csv",
+      "rows": 250,
+      "bytes": 24691,
+      "sha256": "41b24d6a535a266f2ef0e50c4a55f24460602d4ab24f00c46b8551bb6412898d"
+    },
+    {
+      "path": "reports/tables/tabnet_global_importance_comparison.csv",
+      "rows": 201,
+      "bytes": 21768,
+      "sha256": "23863c8c16f96da285518bb2b3b302619573adb79ca675b9f60dab8d7b33d931"
+    },
+    {
+      "path": "reports/tables/tabnet_decision_step_mask_summary.csv",
+      "rows": 18,
+      "bytes": 5087,
+      "sha256": "983c80b6acb89ca5524352f9de356ceb9423d1dbb41c944a79c0250e6969dd5a"
+    },
+    {
+      "path": "reports/tables/grouped_permutation_importance.csv",
+      "rows": 192,
+      "bytes": 26243,
+      "sha256": "f4392afd1a1742e80f7ce973030b53e87c489c839f712d5c412690fe5d2e67bb"
+    },
+    {
+      "path": "reports/tables/feature_bundle_permutation_importance.csv",
+      "rows": 30,
+      "bytes": 3461,
+      "sha256": "9be7dbafa6f990cfd68929d3e76d07aa33d66dbfac6aaf96853821cbab0e1466"
+    },
+    {
+      "path": "reports/tables/lightgbm_shap_importance.csv",
+      "rows": 134,
+      "bytes": 22299,
+      "sha256": "1e74cd566db341a1c5ac66835cd5ea215b4b337bdfdd0dac72047e60a8b4215b"
+    },
+    {
+      "path": "reports/tables/cross_model_feature_rank_agreement.csv",
+      "rows": 21,
+      "bytes": 2225,
+      "sha256": "9696bc5f694638b77e7e64597ba38ff65a0aaeead9e8c7f1ca9dcecab6ac1ec1"
+    },
+    {
+      "path": "reports/tables/minority_explanation_summary.csv",
+      "rows": 180,
+      "bytes": 19264,
+      "sha256": "40bc08a46c0aa496718afebf1da242c5cc687a5acf414072e590ce7c2caa0861"
+    },
+    {
+      "path": "reports/tables/explainability_resource_usage.csv",
+      "rows": 13,
+      "bytes": 851,
+      "sha256": "42ede8eb99d5f62bef0fffb2e37afd1eecd6ccf03e623561b14e35c05525bc8d"
+    }
+  ],
+  "figures": [
+    {
+      "path": "reports/figures/explainability/01_explainability_analysis_architecture.png",
+      "bytes": 290519,
+      "sha256": "3eaecfaec9f9d0d371134a23f88c1c6f3b715937256c6006832ab341f3c0fa6e"
+    },
+    {
+      "path": "reports/figures/explainability/02_perceptron_class_specific_coefficients.png",
+      "bytes": 163975,
+      "sha256": "e06a04eb194c3567b77a840e78d80b5157f15f564345dd2ade40be8e577c428d"
+    },
+    {
+      "path": "reports/figures/explainability/03_lightgbm_gain_vs_split_importance.png",
+      "bytes": 199610,
+      "sha256": "338b4c7c4bbf5dbd440e726c42cd11d3baed1efffb0661116063b771cb649a52"
+    },
+    {
+      "path": "reports/figures/explainability/04_tabnet_global_feature_importance_comparison.png",
+      "bytes": 139997,
+      "sha256": "1a3279dc0066c7a56c7feb0dfe8e3740f4ecb699e8daa52a68cef984dd4e4c95"
+    },
+    {
+      "path": "reports/figures/explainability/05_tabnet_decision_step_attention_mask_heatmaps.png",
+      "bytes": 261962,
+      "sha256": "30f324fe640c45f739885a5c030f8856f4fb0187ca7983662074654675c1afb2"
+    },
+    {
+      "path": "reports/figures/explainability/06_gbdt_feature_importance_vs_tabnet_masking.png",
+      "bytes": 300171,
+      "sha256": "8788bfcb65f582ad05ef8b41e111d77fa935d4fd27b44bf208b62c4e2ef56e61"
+    },
+    {
+      "path": "reports/figures/explainability/07_common_grouped_permutation_importance.png",
+      "bytes": 167928,
+      "sha256": "700f3ae2dfe003203f3db599c05bd6495fc7e02c71708ba0f6560c99398171a9"
+    },
+    {
+      "path": "reports/figures/explainability/08_feature_bundle_importance.png",
+      "bytes": 149688,
+      "sha256": "13173a8d3b8f43c101183da67818c49f29de16c6ef09fdbbcdd5fbbf2cb08031"
+    },
+    {
+      "path": "reports/figures/explainability/09_class_specific_shap_summary.png",
+      "bytes": 174618,
+      "sha256": "b94134e61bb3113472ee23896ce7f6847b66957f422ad6a4970552b9fc6de8a8"
+    },
+    {
+      "path": "reports/figures/explainability/10_cross_model_feature_rank_agreement.png",
+      "bytes": 285935,
+      "sha256": "d6088c153b58bf26f025d2a4ae5cda41daece50731a95b5ec36b731937d7b722"
+    },
+    {
+      "path": "reports/figures/explainability/11_minority_class_explanation_profiles.png",
+      "bytes": 142997,
+      "sha256": "a6bf3839be47fd8f37b3c92ab2e82dc4ca142a61cc0dda1998429cfcdb437f67"
+    },
+    {
+      "path": "reports/figures/explainability/12_tabnet_mask_sparsity_comparison.png",
+      "bytes": 201059,
+      "sha256": "e53fedba7c5e8ba64ca8a6aa17fdf75431c07aa066a713ae0eca500ba7ff53fd"
+    }
+  ],
+  "implementation_checksums": {
+    "src/23_feature_importance_explainability.py": "9b80bfa4768bac9fcd88c0c53a574a5493fe72ae4630147550e1621d33dc7999",
+    "src/explainability_utils.py": "02d1e3d45294da0a21655c5702502b6cc6812e22f686931dbfcc8648a311ea9b",
+    "src/explainability_materials.py": "4dcc1a50e8693342bc1b21b3dbd29c480c8769a294149957c5af653eb1c8a198",
+    "tests/test_task23_explainability.py": "2a9f686086d3d7f348740ba60603cc383e836094e46da430046ced65f1012228"
+  }
+}

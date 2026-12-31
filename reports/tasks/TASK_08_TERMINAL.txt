@@ -1,0 +1,64 @@
+============================================================
+TASK-08 — MISSING VALUE ANALYSIS
+============================================================
+Dataset version: WORKING_DATASET_V1
+Dataset lock verified: YES
+Train rows: 150000
+Validation rows: 50000
+Candidate features: 29
+
+MISSINGNESS
+Train natural missing cells: 211695
+Train timestamp-masked cells: 566379
+Train total missing cells: 778074
+Train guarded missing percentage: 17.886759%
+Validation guarded missing percentage: 15.903241%
+Development guarded missing percentage: 17.390879%
+Highest missingness feature: Precipitation(in) (79.965333%)
+Features above 50% missingness: ['Temperature(F)', 'Wind_Chill(F)', 'Humidity(%)', 'Pressure(in)', 'Visibility(mi)', 'Wind_Direction', 'Wind_Speed(mph)', 'Precipitation(in)', 'Weather_Condition']
+Features above 80% missingness: []
+Completely missing features: []
+
+MISSINGNESS PATTERNS
+Complete train rows: 25149
+Incomplete train rows: 124851
+Train rows with all weather features missing: 75630
+Most frequent missingness pattern (guarded): 00001111111110000000000000000; 75465 rows
+Strongest natural missingness context associations: [('Year', 'Wind_Chill(F)', 0.7152), ('Year', 'Precipitation(in)', 0.7017), ('Month', 'Wind_Chill(F)', 0.2532)]
+Largest train-validation natural shift: Precipitation(in) (-55.8727 pp)
+
+ACADEMIC COMPLIANCE
+Natural missingness status: FAIL 5% threshold under current 29-feature whole-working denominator
+Guarded missingness status: Above 5%; does NOT automatically establish natural/injected compliance
+Required injection cells for 5%: 124546 (WORKING 250000 x29; TRAIN-only masking)
+Required injection cells for 5.5%: 160796
+Injection feasibility: True; eligible TRAIN numerical cells 724324
+Recommended injection plan: Minimum only after TASK09 denominator review; no injection performed now
+
+IMPUTATION PLAN
+Baseline method: MVI-B0 numerical median; categorical/Boolean mode
+Advanced method: MVI-A1 numeric iterative imputation; same categorical method
+Reconstruction benchmark: Shared eligible MCAR/MAR-style masks, isolated truth; internal TRAIN holdout
+Imputation executed: NO
+
+ARTIFACTS
+Generated tables: 15
+Generated figures: 10
+Mandatory missingness heatmap: Natural and Guarded matrices + correlation heatmaps
+Missingness dendrogram: Natural and Guarded, average linkage
+
+VALIDATION
+Passed checks: 34
+Failed checks: 0
+Raw CSV accessed: NO
+Full DuckDB accessed: NO
+Test content accessed: NO
+Data injection executed: NO
+Model training executed: NO
+
+RESOURCE USAGE
+Execution time: 59.864 seconds
+Peak RAM usage: 1202.45 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

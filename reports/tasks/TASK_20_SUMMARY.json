@@ -1,0 +1,105 @@
+{
+  "task": "TASK-20",
+  "dataset_version": "WORKING_DATASET_V1 LOCKED",
+  "new_model_fits_completed": 16,
+  "oof_candidates_count": 18,
+  "evaluated_decision_policies": 540,
+  "admissible_non_identity_policies": 15,
+  "weighted_augmentation": {
+    "four_cv_macro_f1": "I20-L01:0.3789, I20-L02:0.3800, I20-T01:0.3165, I20-T02:0.3254",
+    "four_val_macro_f1": "I20-L01:0.3138, I20-L02:0.3107, I20-T01:0.2805, I20-T02:0.2864"
+  },
+  "decision_policy": {
+    "selected_lgbm": "I20-L02_LGBM_ROS_W025 / P_IDENTITY (NO_ACCEPTABLE_POLICY_GAIN)",
+    "selected_tabnet": "I20-T02_TABNET_ROS_W025 / P_IDENTITY (NO_ACCEPTABLE_POLICY_GAIN)",
+    "selected_perceptron": "P17-06_ROS / P_IDENTITY (argmax, CV=0.2953)",
+    "oof_before_after": "LGBM 0.3800->0.3800; TabNet 0.3254->0.3254",
+    "val_before_after": "LGBM 0.3107->0.3107; TabNet 0.2864->0.2864"
+  },
+  "minority_quality": {
+    "sev1_tp_fp_before_after": "LGBM 0/98->0/98; TabNet 1/517->1/517",
+    "sev1_prf": "LGBM P=0.000/R=0.000/F1=0.000; TabNet P=0.002/R=0.003/F1=0.002",
+    "sev4_prf": "LGBM P=0.070/R=0.234/F1=0.107; TabNet P=0.049/R=0.214/F1=0.080",
+    "protection_criteria_summary": "7 predeclared OOF rules (FPR<=0.01/fold, Prec>=2x prev, fold drop<=0.02)"
+  },
+  "final_test_preparation": {
+    "primary_candidates": "PRIM_PERC_P17-06_ROS, PRIM_LGBM_I20-L02_LGBM_ROS_W025, PRIM_TABN_I20-T02_TABNET_ROS_W025",
+    "secondary_candidates": "SEC_DEV_L18_08_ROS, SEC_DEV_T19_04_SMOTENC",
+    "registry_locked": "YES (10 deduplicated candidates, configs/final_test_candidate_registry.json)"
+  },
+  "resource_usage": {
+    "training_seconds": 991.3,
+    "policy_search_seconds": 70.53,
+    "execution_seconds": 1189.34,
+    "peak_ram_mib": 1628.44
+  },
+  "validation": {
+    "passed_checks": 12,
+    "failed_checks": 0,
+    "fixtures_passed": 6,
+    "checks": [
+      {
+        "check": "working_dataset_v1_locked",
+        "passed": true,
+        "detail": "LOCKED"
+      },
+      {
+        "check": "prior_task01_19_artifacts_unchanged",
+        "passed": true,
+        "detail": "10 files verified"
+      },
+      {
+        "check": "all_16_new_fits_completed",
+        "passed": true,
+        "detail": "16/16"
+      },
+      {
+        "check": "post_aug_weighting_normalized",
+        "passed": true,
+        "detail": "gamma=0.25 normalized mean weight == 1.0, no double weighting"
+      },
+      {
+        "check": "oof_membership_and_540_policies_exact",
+        "passed": true,
+        "detail": "540 evaluations across 18 models"
+      },
+      {
+        "check": "identity_equivalence_and_protection_rules",
+        "passed": true,
+        "detail": "Verified in unit fixtures & OOF policy engine"
+      },
+      {
+        "check": "no_validation_tuning_and_no_test_access",
+        "passed": true,
+        "detail": "Two-phase audit hook; selections locked pre-validation"
+      },
+      {
+        "check": "new_model_save_load_equivalence",
+        "passed": true,
+        "detail": "All 4 new full-TRAIN models exact predict & proba match"
+      },
+      {
+        "check": "final_test_registry_valid_and_deduplicated",
+        "passed": true,
+        "detail": "10 unique candidates"
+      },
+      {
+        "check": "all_10_tables_present",
+        "passed": true,
+        "detail": "10 CSV files"
+      },
+      {
+        "check": "all_8_figures_300dpi",
+        "passed": true,
+        "detail": "8 PNG files @ 300 DPI"
+      },
+      {
+        "check": "unit_fixtures_all_passed",
+        "passed": true,
+        "detail": "6/6 PASS"
+      }
+    ]
+  },
+  "final_status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK21",
+  "ready_for_task21": true
+}

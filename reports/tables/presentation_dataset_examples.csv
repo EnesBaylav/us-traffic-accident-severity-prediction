@@ -1,0 +1,11 @@
+﻿ID,Severity,Start_Time,State,Temperature(F),Weather_Condition,Traffic_Signal
+A-1,3,2016-02-08 05:46:00,OH,36.9,Light Rain,False
+A-2,2,2016-02-08 06:07:59,OH,37.9,Light Rain,False
+A-3,2,2016-02-08 06:49:27,OH,36.0,Overcast,True
+A-4,3,2016-02-08 07:23:34,OH,35.1,Mostly Cloudy,False
+A-5,2,2016-02-08 07:39:07,OH,36.0,Mostly Cloudy,True
+A-6,3,2016-02-08 07:44:26,OH,37.9,Light Rain,False
+A-7,2,2016-02-08 07:59:35,OH,34.0,Overcast,False
+A-8,3,2016-02-08 07:59:58,OH,34.0,Overcast,False
+A-9,2,2016-02-08 08:00:40,OH,33.3,Mostly Cloudy,False
+A-10,3,2016-02-08 08:10:04,OH,37.4,Light Rain,False

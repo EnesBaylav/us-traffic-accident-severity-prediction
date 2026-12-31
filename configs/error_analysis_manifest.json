@@ -1,0 +1,171 @@
+{
+  "version": "ERROR_ANALYSIS_V1",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK23",
+  "ready_for_task23": true,
+  "new_inference": false,
+  "model_training": false,
+  "test_based_tuning": false,
+  "original_predictions_modified": false,
+  "registry_sha256": "9a209c0904f00dab9c5d25b6f60f569c0c96a260ebcf225197692518b93b2e20",
+  "test_raw_sha256": "ca089b1dc25225293f5d5f7fdd5287a641464a438ccab17a26f8d3bfc424d983",
+  "representative_cases_selection": {
+    "seed": 42,
+    "max_per_category_per_model": 5,
+    "total_cases": 90,
+    "membership_sha256": "455674746e412480132e493829db9a83e8ca4064dc6e753dddac63b1aeead3a9"
+  },
+  "tables": [
+    {
+      "path": "reports/tables/error_analysis_summary.csv",
+      "rows": 10,
+      "bytes": 1870,
+      "sha256": "163d6d0490b31fb2941d43d1219f677eb069a752caeb5d731fba4b3360394837"
+    },
+    {
+      "path": "reports/tables/error_confusion_pairs.csv",
+      "rows": 120,
+      "bytes": 7844,
+      "sha256": "86ada70cb0b4d30b001ffdd7d2e3b704bddb01d07a129dfa78e983117a1852fa"
+    },
+    {
+      "path": "reports/tables/error_ordinal_distance.csv",
+      "rows": 40,
+      "bytes": 6101,
+      "sha256": "a830ff40a2d8e61ba4257659df8f27ea92a8d1bbccd52e965feb9a55e19d57c7"
+    },
+    {
+      "path": "reports/tables/temporal_monthly_performance.csv",
+      "rows": 150,
+      "bytes": 26650,
+      "sha256": "aca4398b23d4b8e9570fd044e0248f43e868e926a13ba9a57514e1d49adada15"
+    },
+    {
+      "path": "reports/tables/temporal_label_distribution_shift.csv",
+      "rows": 104,
+      "bytes": 6480,
+      "sha256": "5d6c5ef21928635bec12c7da64f275b7d0963598a3f14e4a0b97d78d4c52e3a7"
+    },
+    {
+      "path": "reports/tables/source_error_analysis.csv",
+      "rows": 30,
+      "bytes": 4057,
+      "sha256": "eb62ea1fae476e3f4d384de9cf97c589e7aa3c7ab0f985b720cccaac25c91fe1"
+    },
+    {
+      "path": "reports/tables/geographic_error_analysis.csv",
+      "rows": 265,
+      "bytes": 32685,
+      "sha256": "fc4552b28046f2d9b93a78d05ff825033fdf36d7f01fa94f8a3f0f1ce8c775d9"
+    },
+    {
+      "path": "reports/tables/contextual_error_analysis.csv",
+      "rows": 135,
+      "bytes": 14372,
+      "sha256": "dd7f2dee083ae64a14423d6e39408d012dd1b9e89074b528ffd7fd6f8af4783c"
+    },
+    {
+      "path": "reports/tables/missingness_error_analysis.csv",
+      "rows": 40,
+      "bytes": 5563,
+      "sha256": "1fd894ca6e31483396befceb84668fcd634ca9dc58ce9ca1e024085d6438b095"
+    },
+    {
+      "path": "reports/tables/covariate_shift_summary.csv",
+      "rows": 114,
+      "bytes": 21120,
+      "sha256": "9a4c545026aea8f4a10d7b469de0b4f1c409f44b6d06b7902f0e51498af37f73"
+    },
+    {
+      "path": "reports/tables/confidence_error_analysis.csv",
+      "rows": 42,
+      "bytes": 7670,
+      "sha256": "f9808ecdce45d264a66b05ef7cda41f3dd849aa6611ab4b564013ca3b74b5795"
+    },
+    {
+      "path": "reports/tables/minority_score_distribution_summary.csv",
+      "rows": 36,
+      "bytes": 4438,
+      "sha256": "8fe6ac62f901cafbf0137ead432e3bcdb78b78f52be2612e6e7f720d9e48b4ca"
+    },
+    {
+      "path": "reports/tables/model_agreement_summary.csv",
+      "rows": 12,
+      "bytes": 1746,
+      "sha256": "9beee9ec5ac9a8684959a18edb96cd66e6ea1dbdf43d3c89b447094664cf3611"
+    },
+    {
+      "path": "reports/tables/representative_error_cases.csv",
+      "rows": 90,
+      "bytes": 18566,
+      "sha256": "d5578c3c59011e061615a492bf2e73c63b28a7b26c383b95569c4fc54865df3d"
+    }
+  ],
+  "figures": [
+    {
+      "path": "reports/figures/error_analysis/01_top_misclassification_pairs.png",
+      "bytes": 138482,
+      "sha256": "6d68e1d09baaa8587392e368875dd91e5c8f413d0302ba26f238c182d465fd93"
+    },
+    {
+      "path": "reports/figures/error_analysis/02_temporal_class_distribution_shift.png",
+      "bytes": 297361,
+      "sha256": "70da21da3443f8897307f2bc2af0686209058b63526df8ad5c6c8daefa29c1a8"
+    },
+    {
+      "path": "reports/figures/error_analysis/03_monthly_model_performance.png",
+      "bytes": 338530,
+      "sha256": "2d00d30d478ebd6e10ba8f218518a3fa4e14bf2e1871eb337e57b7358dff80f1"
+    },
+    {
+      "path": "reports/figures/error_analysis/04_severity1_and_severity4_monthly_recall.png",
+      "bytes": 385224,
+      "sha256": "8b57437e068e2f3fedefb945e3675f32c6b48896b27a692054d29125ada5a72d"
+    },
+    {
+      "path": "reports/figures/error_analysis/05_source_specific_error_analysis.png",
+      "bytes": 139710,
+      "sha256": "6882b95b62cebbeeb1afb0b5ad31cdf3444e9eb321e3df02fa1735cadd1a163c"
+    },
+    {
+      "path": "reports/figures/error_analysis/06_state_level_error_distribution.png",
+      "bytes": 190652,
+      "sha256": "d99d9a0ce005eccbeeedfd50a1e4a0bb8fe4f65d4372e90b8e2e84f8db5b5c87"
+    },
+    {
+      "path": "reports/figures/error_analysis/07_weather_missingness_and_classification_errors.png",
+      "bytes": 195402,
+      "sha256": "c0a0156179abe7888b8db342d76f75b3f91a8351484b3ec33660341d32d5d08c"
+    },
+    {
+      "path": "reports/figures/error_analysis/08_numerical_and_categorical_distribution_shift.png",
+      "bytes": 168422,
+      "sha256": "3f8d3f803fd5fa767c3f6db1892974010738289afb7eff8fc2e2f5d471fc67c5"
+    },
+    {
+      "path": "reports/figures/error_analysis/09_correct_vs_incorrect_confidence_distributions.png",
+      "bytes": 110790,
+      "sha256": "9dc4fbf63c3d218cd9a9031fe704ee5093c90f82f79ab5641c04bbaabddea42f"
+    },
+    {
+      "path": "reports/figures/error_analysis/10_reliability_diagrams.png",
+      "bytes": 242894,
+      "sha256": "904d468084dd5726c5e712e077b4bef9488df46a4a2d628cc029f1b20ad94126"
+    },
+    {
+      "path": "reports/figures/error_analysis/11_severity1_score_distribution_shift.png",
+      "bytes": 174766,
+      "sha256": "8162e3b4bd79c045af1920963b714443cb9a42e32f5671f9bd624ee1f76c98d0"
+    },
+    {
+      "path": "reports/figures/error_analysis/12_model_agreement_and_shared_errors.png",
+      "bytes": 196421,
+      "sha256": "3491d2d2489fd2f83b9ecf60fe7860178071e0a65bea1eabaa12ca10cfb41967"
+    }
+  ],
+  "implementation_checksums": {
+    "src/22_error_analysis.py": "d8d3395aacea4d44a21348fc31a915ab4cd1020be62429f5db559c9e35a7c88c",
+    "src/error_analysis_utils.py": "d5872d86bfbe1db2b9c2bc1aeca52f038baf6b8d6b9053eaf6383d2399964366",
+    "src/error_analysis_materials.py": "7107029328ac199f07f1d3d921e0f7bfe77b25abfe388ff78e8845d388606c8f",
+    "tests/test_task22_error_analysis.py": "6aed0e2ab227d4fc23981ec3704ad8b7748c0453266e6884e65759d9e0f63a49"
+  }
+}

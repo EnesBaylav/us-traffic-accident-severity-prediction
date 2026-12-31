@@ -1,0 +1,9 @@
+﻿scope,target_class,generated_rows,synthetic_real_exact_match_rows,same_class_real_exact_match_rows,synthetic_synthetic_repeated_after_first,within_class_repeated_after_first,synthetic_duplicate_group_member_rows,unique_feature_vectors,numeric_policy,duplicates_removed
+FULL_TRAIN,1,2524,1,1,2,2,4,2522,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FULL_TRAIN,4,9232,5,5,2,2,4,9230,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FOLD_1,1,100,0,0,0,0,0,100,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FOLD_1,4,4060,0,0,0,0,0,4060,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FOLD_2,1,120,0,0,0,0,0,120,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FOLD_2,4,5686,3,3,3,3,5,5683,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FOLD_3,1,128,0,0,0,0,0,128,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False
+FOLD_3,4,7588,4,4,3,3,5,7585,"Exact float64 original units, -0=+0, no rounding/tolerance; literal categories; Boolean/helpers int64",False

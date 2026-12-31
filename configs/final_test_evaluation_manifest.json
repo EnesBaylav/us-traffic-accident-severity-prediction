@@ -1,0 +1,696 @@
+{
+  "version": "FINAL_TEST_EVALUATION_V1",
+  "evaluation_state": "TEST_EVALUATION_COMPLETED",
+  "tuning_policy": "NO_FURTHER_TUNING_ON_TEST",
+  "test_accessed": true,
+  "test_access_purpose": "SINGLE_SHOT_FROZEN_INFERENCE_AND_EVALUATION_ONLY",
+  "registry_sha256": "9a209c0904f00dab9c5d25b6f60f569c0c96a260ebcf225197692518b93b2e20",
+  "test_raw_sha256": "ca089b1dc25225293f5d5f7fdd5287a641464a438ccab17a26f8d3bfc424d983",
+  "test_metadata_artifact": {
+    "path": "data/interim/final_evaluation/test_evaluation_metadata.parquet",
+    "rows": 50000,
+    "columns": 6,
+    "bytes": 433604,
+    "sha256": "1ba78787ec2402b0825262d7f25403c42805bce813dff3f37dd5c04948ed2d4f",
+    "schema": [
+      {
+        "name": "raw_row_index",
+        "type": "BIGINT"
+      },
+      {
+        "name": "Start_Time",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "year_month",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "calendar_week",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "Severity",
+        "type": "BIGINT"
+      },
+      {
+        "name": "Weather_Availability_Group",
+        "type": "VARCHAR"
+      }
+    ]
+  },
+  "locked_prediction_artifacts": {
+    "PRIM_PERC_P17-06_ROS": {
+      "path": "data/interim/final_evaluation/PRIM_PERC_P17-06_ROS_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 1604343,
+      "sha256": "97d173994db4a1fe6ebe5f8aaad9a49be77754c5dde3795f37e3f2b22263bc5a",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "PRIM_LGBM_I20-L02_LGBM_ROS_W025": {
+      "path": "data/interim/final_evaluation/PRIM_LGBM_I20-L02_LGBM_ROS_W025_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 1590615,
+      "sha256": "392e0a9a54f72aa52207328cb614514e006859c4358005fbce37920e0f4cd3e0",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "PRIM_TABN_I20-T02_TABNET_ROS_W025": {
+      "path": "data/interim/final_evaluation/PRIM_TABN_I20-T02_TABNET_ROS_W025_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 908437,
+      "sha256": "a82b463bc0b1330c926f55f4c42fdb2e5c44622e61c1162863f00e1887fdb743",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "REF_DUMMY_MAJORITY": {
+      "path": "data/interim/final_evaluation/REF_DUMMY_MAJORITY_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 69228,
+      "sha256": "76f5e2e4b34a791609aaad688090b0b52085813f4ed535814188f64ec6675c26",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "REF_P17_01_REAL_B0": {
+      "path": "data/interim/final_evaluation/REF_P17_01_REAL_B0_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 1598104,
+      "sha256": "b2373ff0d1141f1a7f0de8c559db5658979cdb692c851f0aa87ec46f6c6ad42f",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "REF_L18_01_REAL_B0": {
+      "path": "data/interim/final_evaluation/REF_L18_01_REAL_B0_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 1588864,
+      "sha256": "92f939e055dfe5d366e5e8eb0031d7f29f88fdf8c11b314d96e99f9551535ee3",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "REF_T19_01_REAL_B0": {
+      "path": "data/interim/final_evaluation/REF_T19_01_REAL_B0_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 896549,
+      "sha256": "f35ca3ab3f028acce77cc211d25c26a227eb1bad54baffbd87904cf9c38bb064",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "REF_L18_10_NO_WEATHER": {
+      "path": "data/interim/final_evaluation/REF_L18_10_NO_WEATHER_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 1589333,
+      "sha256": "060e76e519f807f3145c9e8f8db42a17f824d1fde89b424d609bb9189321cf72",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "SEC_DEV_L18_08_ROS": {
+      "path": "data/interim/final_evaluation/SEC_DEV_L18_08_ROS_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 1589759,
+      "sha256": "58c0f302e2474a3a5497c530f66c1a7f90a26f03dad7fcb3b29363368e52ec4a",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    "SEC_DEV_T19_04_SMOTENC": {
+      "path": "data/interim/final_evaluation/SEC_DEV_T19_04_SMOTENC_test_predictions.parquet",
+      "rows": 50000,
+      "columns": 11,
+      "bytes": 909184,
+      "sha256": "79b0ac6ff8d7020f692d3f361c1d7c7b2f57ea102e7b5b9b6c7b43ac24d8ff28",
+      "schema": [
+        {
+          "name": "candidate_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "raw_row_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "predicted_severity",
+          "type": "BIGINT"
+        },
+        {
+          "name": "score_1",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_2",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_3",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_4",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "score_type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "decision_policy",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "model_sha256",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "pipeline_sha256",
+          "type": "VARCHAR"
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "path": "reports/tables/final_test_dataset_summary.csv",
+      "bytes": 309,
+      "sha256": "bca5f0ec79a6d6479592f64815b05c5c295cf65d1e57a29d7f53fdf4bf975027"
+    },
+    {
+      "path": "reports/tables/final_test_preprocessing_audit.csv",
+      "bytes": 979,
+      "sha256": "732590ddc4c79617c8d243ffc2d8477a282d4a70d5e42231fab1ab1d71483977"
+    },
+    {
+      "path": "reports/tables/final_test_model_metrics.csv",
+      "bytes": 2418,
+      "sha256": "6a8cd810b262335f31139a6232d737351d3a6408aa282a664fa6fb856bd56e94"
+    },
+    {
+      "path": "reports/tables/final_test_per_class_metrics.csv",
+      "bytes": 9281,
+      "sha256": "7ae9929e80441ae0ff72251019212d0aa8c330e7d35b3a818412dbea8f682275"
+    },
+    {
+      "path": "reports/tables/final_test_confusion_matrices.csv",
+      "bytes": 6393,
+      "sha256": "0cf7c58b70108f75ea2490c2062c8508418681cb4d62d91ce5c4e64fa6fd0142"
+    },
+    {
+      "path": "reports/tables/final_test_model_comparison.csv",
+      "bytes": 1789,
+      "sha256": "6f888c4486a4b03a7467a9b3f704bd5c3019d6cd2c9843099591e81a1090acb7"
+    },
+    {
+      "path": "reports/tables/final_test_minority_diagnostics.csv",
+      "bytes": 2953,
+      "sha256": "92fb4b1e082db102d76591aa4efd14ff0f3b934e6c8d40be629c85eddea2c2c2"
+    },
+    {
+      "path": "reports/tables/final_test_temporal_generalization.csv",
+      "bytes": 1172,
+      "sha256": "069f35e6301bdeffd686353054a79eb956140cd4584bf96e021208fc3ccc4cea"
+    },
+    {
+      "path": "reports/tables/final_test_paired_comparisons.csv",
+      "bytes": 2161,
+      "sha256": "99732109727ec9e57b60de13f39b620d6369bd222d9289a5c24b081670170dd3"
+    },
+    {
+      "path": "reports/tables/final_test_resource_usage.csv",
+      "bytes": 636,
+      "sha256": "56ee25da8fd6f749c34bfd5080621e15ec4c0fb2fa939e4f1c5ea9b6e6b05297"
+    }
+  ],
+  "figures": [
+    {
+      "path": "reports/figures/final_test/01_final_evaluation_pipeline.png",
+      "bytes": 368953,
+      "sha256": "1977a7b86eafa28bb336c132317b1edc6ff5f0e7a2574c762547314f96a43701"
+    },
+    {
+      "path": "reports/figures/final_test/02_test_class_distribution.png",
+      "bytes": 121555,
+      "sha256": "0f16f8c2847a31756c1b0a38f8dd31eba721984720cda4641ffcfd622494553c"
+    },
+    {
+      "path": "reports/figures/final_test/03_primary_model_performance_comparison.png",
+      "bytes": 147581,
+      "sha256": "da5241979545dbdb7c836b8b8fb55c96897f058dab9f165a47b0dedce79d70a8"
+    },
+    {
+      "path": "reports/figures/final_test/04_all_registered_candidates_macro_f1.png",
+      "bytes": 220566,
+      "sha256": "e1d4fcb0d782ecc67e1a13cfc94e89a82c8512dff49b80ecad61083ebc242e22"
+    },
+    {
+      "path": "reports/figures/final_test/05_cv_vs_validation_vs_test_performance.png",
+      "bytes": 160765,
+      "sha256": "19bd157d007257feec192cebf147ae7082431941ce5252b56528455891520666"
+    },
+    {
+      "path": "reports/figures/final_test/06_combined_multiclass_ovr_roc_curves.png",
+      "bytes": 742248,
+      "sha256": "2ea39bdce70aa46ef733169b5ccf56342ac125e7dce762d26a2186a45f8676ea"
+    },
+    {
+      "path": "reports/figures/final_test/07_combined_precision_recall_curves.png",
+      "bytes": 428499,
+      "sha256": "04357645c21f8be76354372db4d60602df6fe28df5222d90f25ef0bdd8c52909"
+    },
+    {
+      "path": "reports/figures/final_test/08_three_model_normalized_confusion_matrix_grid.png",
+      "bytes": 228838,
+      "sha256": "321420ef9effc632dd14209df0febbf7055fc7f5e0615961a22d0b6a59671c88"
+    },
+    {
+      "path": "reports/figures/final_test/09_per_class_f1_comparison.png",
+      "bytes": 95074,
+      "sha256": "46ed394b5bdf20ea00c5c76ba32f295ef7eb5cea6bb90eb90d83e496bf01f482"
+    },
+    {
+      "path": "reports/figures/final_test/10_minority_precision_and_recall_comparison.png",
+      "bytes": 152031,
+      "sha256": "be6cfe920f962f81425ecbf69f3bf3221d96cb15ed26852dbc03061245d7e204"
+    },
+    {
+      "path": "reports/figures/final_test/11_augmentation_and_no_weather_effects.png",
+      "bytes": 172284,
+      "sha256": "2b9e91460abd9ac6bfe0281385c8e05ebdfa3cedd20981e09668b7e756de80d4"
+    },
+    {
+      "path": "reports/figures/final_test/12_paired_macro_f1_difference_intervals.png",
+      "bytes": 224576,
+      "sha256": "1b1b44cfedd018f43c147f3bef585474418259ceaa3ba6f2160590b9c6fd7a72"
+    }
+  ],
+  "implementation_checksums": {
+    "src/21_final_test_evaluation.py": "7dabbbabdf2c0eb01492cc1f3015f32d3ec7b9dd4ef50014529a90cc8b1eebd6",
+    "src/final_test_utils.py": "1f8c65af3196faaa8c90c5325c5b5264fb1426c87ab8c857549b1abfda0183b1",
+    "src/final_test_materials.py": "5d92d4d64b166e2003bc3443a722ca1c406dead8f1b2ad4f96b5fada0ee028fe",
+    "tests/test_task21_final_test.py": "8ebd2121349bf7ce25cc32382e8053f25516342171c58f983cf95f42284e2ab6"
+  },
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK22",
+  "ready_for_task22": true
+}

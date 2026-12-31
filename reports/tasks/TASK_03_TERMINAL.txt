@@ -1,0 +1,51 @@
+============================================================
+TASK-03 — EXPLORATORY DATA ANALYSIS
+============================================================
+Raw dataset rows: 7728394
+Development population rows: 5719309
+EDA sample rows: 100000
+EDA sampling method: uniform priorities without replacement
+Random seed: 42
+
+CLASS IMBALANCE
+Majority class: 2
+Minority class: 1
+Imbalance ratio: 91.3960
+Majority baseline accuracy: 0.796670
+
+TEMPORAL SPLIT ANALYSIS
+Evaluated candidate boundaries: 12
+Recommended boundary: 2020-05-01 (provisional)
+Expected train Severity 1: 665.99
+Expected validation Severity 1: 307.69
+Expected test Severity 1: 942.59
+Alternative boundaries: ['2020-05-01', '2020-06-01', '2020-04-01']
+Temporal split finalized: NO
+
+DATA ANALYSIS
+Numerical features analyzed: 9
+Categorical features analyzed: 8
+Boolean features analyzed: 12 plus Turning_Loop audit
+Highest missingness feature: Precipitation(in)
+Zero variance findings: see boolean_distribution_summary and TASK-02; sample variance distinguished
+Strongest feature associations: [{'attribute': 'State', 'metric': 'cramers_v_uncorrected', 'value': 0.15781695715873292}, {'attribute': 'Traffic_Signal', 'metric': 'cramers_v_uncorrected', 'value': 0.15219486294957774}, {'attribute': 'Crossing', 'metric': 'cramers_v_uncorrected', 'value': 0.14590656150346934}, {'attribute': 'Weather_Condition', 'metric': 'cramers_v_uncorrected', 'value': 0.11435871390139567}, {'attribute': 'Wind_Direction', 'metric': 'cramers_v_uncorrected', 'value': 0.09183718818047973}]
+Weather availability findings: [{'group': 'AFTER_START', 'count': 49111}, {'group': 'BEFORE_START', 'count': 49007}, {'group': 'UNKNOWN', 'count': 1459}, {'group': 'AT_START', 'count': 423}]
+Source distribution shift findings: source/month/class table generated; provider association requires review
+
+ARTIFACTS
+Generated tables: 29
+Generated figures: 22
+
+VALIDATION
+Raw data modified: NO
+Final sampling executed: NO
+Model training executed: NO
+Test used for optimization: NO
+Validation checks: PASS
+
+RESOURCE USAGE
+Execution time: 88.867 seconds
+Peak RAM usage: 739.53 MiB
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS
+============================================================

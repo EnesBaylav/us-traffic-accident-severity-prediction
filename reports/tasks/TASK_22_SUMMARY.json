@@ -1,0 +1,206 @@
+{
+  "task": "TASK-22",
+  "status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK23",
+  "ready_for_task23": true,
+  "checks": {
+    "all_6_unit_fixtures_passed": true,
+    "working_dataset_locked": true,
+    "registry_sha256_unchanged": true,
+    "test_raw_sha256_unchanged": true,
+    "exactly_10_registered_candidates": true,
+    "test_metadata_sha256_unchanged": true,
+    "test_membership_50000_unique": true,
+    "all_10_prediction_checksums_and_joins_verified": true,
+    "original_task21_metrics_reconciled": true,
+    "all_14_tables_written": true,
+    "rep_cases_anonymized": true,
+    "no_new_inference_or_training": true,
+    "no_test_tuning_or_registry_edit": true,
+    "all_12_figures_written": true
+  },
+  "fixtures": {
+    "fixture_1_task22_guard": "PASS",
+    "fixture_2_grouped_metrics_and_absent_classes": "PASS",
+    "fixture_3_drift_calculations": "PASS",
+    "fixture_4_confidence_bins_and_ece": "PASS",
+    "fixture_5_model_agreement_and_overlap": "PASS",
+    "fixture_6_dummy_constant_score_pr_erratum": "PASS"
+  },
+  "label_shift": {
+    "train_vs_val_tvd": 0.185267,
+    "train_vs_val_jsd_base2": 0.194173,
+    "train_vs_test_tvd": 0.253707,
+    "train_vs_test_jsd_base2": 0.304953,
+    "val_vs_test_tvd": 0.07118,
+    "val_vs_test_jsd_base2": 0.12603,
+    "absent_2023_months": {
+      "2023-01": [
+        1,
+        3
+      ],
+      "2023-02": [
+        1,
+        3
+      ],
+      "2023-03": [
+        1,
+        3
+      ]
+    }
+  },
+  "no_weather_paired_comparison": {
+    "both_correct": 32620,
+    "both_incorrect": 12153,
+    "weather_only_correct": 3138,
+    "no_weather_only_correct": 2089,
+    "delta_macro_f1": 0.004049
+  },
+  "three_model_agreement": {
+    "n_records": 50000,
+    "all_3_correct": 13627,
+    "exactly_2_correct": 17309,
+    "exactly_1_correct": 9902,
+    "all_3_incorrect": 9162,
+    "all_3_correct_pct": 27.254,
+    "all_3_incorrect_pct": 18.324
+  },
+  "all_three_wrong_by_class": {
+    "1": {
+      "class_support": 944,
+      "all3_wrong_count": 929,
+      "all3_wrong_rate_pct": 98.411
+    },
+    "2": {
+      "class_support": 45843,
+      "all3_wrong_count": 7062,
+      "all3_wrong_rate_pct": 15.4048
+    },
+    "3": {
+      "class_support": 1991,
+      "all3_wrong_count": 553,
+      "all3_wrong_rate_pct": 27.775
+    },
+    "4": {
+      "class_support": 1222,
+      "all3_wrong_count": 618,
+      "all3_wrong_rate_pct": 50.5728
+    }
+  },
+  "representative_cases_count": 90,
+  "representative_cases_membership_sha256": "455674746e412480132e493829db9a83e8ca4064dc6e753dddac63b1aeead3a9",
+  "task21_errata": {
+    "erratum_1_noweather_real_only": {
+      "no_weather_macro_f1": 0.273161,
+      "real_b0_macro_f1": 0.269112,
+      "verified": true
+    },
+    "erratum_2_sev1_recall_ref_perc": {
+      "ref_perc_sev1_tp": 12,
+      "ref_perc_sev1_recall": 0.012712,
+      "verified": true
+    },
+    "erratum_3_sev4_f1_leaders": {
+      "overall_registered_leader": "SEC_DEV_L18_08_ROS (0.144504)",
+      "primary_cv_leader": "PRIM_LGBM_I20-L02_LGBM_ROS_W025 (0.141302)",
+      "verified": true
+    },
+    "erratum_4_dummy_trap_pr_auc": {
+      "macro_trapezoidal_pr_auc": 0.625,
+      "macro_average_precision": 0.25,
+      "analytic_macro_expected": 0.625,
+      "per_class": {
+        "1": {
+          "prevalence": 0.01888,
+          "trapezoidal_pr_auc": 0.50944,
+          "analytic_half_one_plus_prev": 0.50944,
+          "average_precision": 0.01888,
+          "endpoints_recall": [
+            0.0,
+            1.0
+          ],
+          "endpoints_precision": [
+            1.0,
+            0.01888
+          ]
+        },
+        "2": {
+          "prevalence": 0.91686,
+          "trapezoidal_pr_auc": 0.95843,
+          "analytic_half_one_plus_prev": 0.95843,
+          "average_precision": 0.91686,
+          "endpoints_recall": [
+            0.0,
+            1.0
+          ],
+          "endpoints_precision": [
+            1.0,
+            0.91686
+          ]
+        },
+        "3": {
+          "prevalence": 0.03982,
+          "trapezoidal_pr_auc": 0.51991,
+          "analytic_half_one_plus_prev": 0.51991,
+          "average_precision": 0.03982,
+          "endpoints_recall": [
+            0.0,
+            1.0
+          ],
+          "endpoints_precision": [
+            1.0,
+            0.03982
+          ]
+        },
+        "4": {
+          "prevalence": 0.02444,
+          "trapezoidal_pr_auc": 0.51222,
+          "analytic_half_one_plus_prev": 0.51222,
+          "average_precision": 0.02444,
+          "endpoints_recall": [
+            0.0,
+            1.0
+          ],
+          "endpoints_precision": [
+            1.0,
+            0.02444
+          ]
+        }
+      },
+      "explanation": "Constant-score binary PR curve connects (recall=0, precision=1) to (recall=1, precision=prevalence); linear trapezoid gives (1+prevalence)/2 per class and macro mean (1+0.25)/2 = 0.625, which is a geometric endpoint artifact, NOT ranking skill."
+    },
+    "erratum_5_task21_runtime": "47.25s is measured successful run wall time; earlier aborted invocations cumulative runtime = NOT_MEASURED",
+    "erratum_6_single_frozen_protocol": "Verified via SHA-256 checksums that registry, models, and frozen pipelines were unchanged across pre-scoring technical fixes; described as single frozen evaluation protocol."
+  },
+  "terminal_fields": {
+    "dataset_version": "WORKING_DATASET_V1 LOCKED",
+    "analyzed_candidates": "10 / 10",
+    "analyzed_test_records": "50000 (2022-01-01 to 2023-03-31)",
+    "most_frequent_confusion_pairs": "Primary LightGBM top-3: 2->3:11125, 2->4:3203, 1->2:850",
+    "sev1_failure_patterns": "Primary LGBM/TabNet/Perc collapse 83-90% of Sev1 (n=944) into Sev2; recall <0.01 (REF_P17_01=0.0127)",
+    "sev4_failure_patterns": "Primary LGBM recalls 28.2% (344/1222, FP=3303, F1=0.1413); main miss is 4->2 (48%) and 4->3 (23%)",
+    "ordinal_error_distribution": "LGBM d=0:65.2%, d=1:27.0%, d=2:7.8%, d=3:0.0%",
+    "train_to_test_tvd": "TVD=0.2537 (JSD_base2=0.3050); Sev2 67.8%->91.7%, Sev3 28.7%->4.0%, Sev1 0.42%->1.89%",
+    "monthly_macro_f1_variation": "Primary LGBM fixed-4-class 0.233-0.301; present-class 0.235-0.507; 2023 absent classes={'2023-01': [1, 3], '2023-02': [1, 3], '2023-03': [1, 3]}",
+    "source_distribution_shift": "TRAIN={'Source1': 27.4633, 'Source2': 70.9247, 'Source3': 1.612} -> TEST={'Source1': 88.122, 'Source2': 11.058, 'Source3': 0.82}",
+    "largest_covariate_shifts": "Pressure(in)(KS=0.299), Wind_Chill(F)(KS=0.183); Weather_Condition(TVD=0.476), Wind_Direction(TVD=0.337)",
+    "geographic_findings": "Top-support states: CA(n=11288,err=15.0%), FL(n=7080,err=34.4%), VA(n=2767,err=61.4%) (error rates != road safety risk)",
+    "weather_missingness_findings": "Primary LGBM by availability: AFTER_START:err=38.6%, AT_START:err=27.7%, BEFORE_START:err=31.0%, UNKNOWN:err=40.1%; natural vs timestamp-masked kept separate",
+    "no_weather_comparison": "No-Weather LGBM (0.2732) vs Real B0 LGBM (0.2691): delta=+0.0040 (both_ok=32620, now_only=2089, w_only=3138)",
+    "high_conf_error_rates": "max_prob>=0.80 error rate: Primary LGBM=0.109755, Primary TabNet=0.160925 (uncalibrated)",
+    "sev1_ranking_degradation": "Sev1 ROC-AUC VAL->TEST: LGBM 0.708->0.433, TabNet 0.769->0.495",
+    "all_three_correct": "13627 (27.25%)",
+    "all_three_incorrect": "9162 (18.32%)",
+    "observed_findings": "Sharp TRAIN->TEST label/Source shift, Sev1 ranking collapse (AUC <0.50), strong Sev3/4 ranking in LGBM, No-Weather parity",
+    "plausible_explanations": "Source feed mix shift (Source1/Source2/Source3) and non-stationary traffic-impact reporting across 2016-2023",
+    "unresolved_limitations": "Causal root cause of Sev1 shift unproven; weather timestamp publication latency unverified; uncalibrated scores",
+    "deployment_readiness": "NOT_READY_FOR_OPERATIONAL_DEPLOYMENT (retrospective traffic-impact research only)",
+    "table_count": "14 CSV tables in reports/tables/",
+    "figure_count": "12 English 300-DPI PNG figures in reports/figures/error_analysis/",
+    "rep_case_count": 90,
+    "execution_time_s": 15.25,
+    "peak_ram_mib": 0.0,
+    "passed_checks": 14,
+    "failed_checks": 0,
+    "final_status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK23"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "task": "TASK-16",
+  "dataset_version": "WORKING_DATASET_V1 LOCKED",
+  "smotenc_utility_class_counts": {
+    "1": 2000,
+    "2": 2000,
+    "3": 2000,
+    "4": 2000
+  },
+  "ctgan_utility_class_counts": {
+    "1": 2000,
+    "2": 2000,
+    "3": 2000,
+    "4": 2000
+  },
+  "smotenc_budget_status": "COMPLETE",
+  "ctgan_budget_status": "COMPLETE",
+  "utility_generation_shortfall": "SMOTENC=0, CTGAN=0",
+  "matched_size_comparison_rows": "631/class (2524 total)",
+  "macro_f1_by_experiment": {
+    "U0_DUMMY": 0.231388,
+    "U1_TRTR_FULL": 0.304781,
+    "U2_TSTR_SMOTENC": 0.242698,
+    "U3_TSTR_CTGAN": 0.170989,
+    "U4_TRTR_BALANCED": 0.205031,
+    "U5_TSTR_SMOTENC_BALANCED": 0.22275,
+    "U6_TSTR_CTGAN_BALANCED": 0.19179,
+    "U7_REAL_PLUS_SMOTENC": 0.312788,
+    "U8_REAL_PLUS_CTGAN": 0.301158,
+    "U9_REAL_PLUS_RANDOM_OVERSAMPLING": 0.31025,
+    "S1_TSTR_SMOTENC_SYNTH_PREP": 0.242698,
+    "S2_TSTR_CTGAN_SYNTH_PREP": 0.169162
+  },
+  "minority_summary": {
+    "severity_1": "U1:0.000/0.000, U2:0.000/0.000, U3:0.218/0.011, U4:0.000/0.000, U5:0.000/0.000, U6:0.190/0.013, U7:0.000/0.000, U8:0.000/0.000, U9:0.000/0.000",
+    "severity_4": "U1:0.064/0.076, U2:0.488/0.081, U3:0.075/0.037, U4:0.554/0.072, U5:0.469/0.069, U6:0.192/0.044, U7:0.144/0.099, U8:0.051/0.064, U9:0.183/0.098"
+  },
+  "utility_highlights": {
+    "smotenc_tstr_trtr_ratio": "Balanced(U5/U4)=1.086418, Full(U2/U1)=0.796303",
+    "ctgan_tstr_trtr_ratio": "Balanced(U6/U4)=0.93542, Full(U3/U1)=0.561021",
+    "best_augmentation_method": "U7_REAL_PLUS_SMOTENC",
+    "macro_f1_change_vs_real_only": "+0.008006 (+2.63%)",
+    "fidelity_utility_ranking_agreement": "AGREE (SMOTENC leads both TASK-15 fidelity and TASK-16 TSTR + augmentation utility)",
+    "synthetic_only_preprocessing_sensitivity": "S1_SMOTENC=0.2427 (132 cols vs U2=0.2427); S2_CTGAN=0.1692 (163 cols vs U3=0.1710)"
+  },
+  "resource_usage": {
+    "generation_seconds": 569.39,
+    "classifier_training_seconds": 12.73,
+    "execution_seconds": 614.74,
+    "peak_ram_mib": 1034.73
+  },
+  "validation": {
+    "passed_checks": 19,
+    "failed_checks": 0,
+    "fixtures_passed": 6,
+    "checks": [
+      {
+        "check": "working_dataset_v1_locked",
+        "passed": true,
+        "detail": "LOCKED"
+      },
+      {
+        "check": "prior_task01_15_artifacts_unchanged",
+        "passed": true,
+        "detail": "11 files verified"
+      },
+      {
+        "check": "ctgan_checkpoint_unchanged_no_retrain",
+        "passed": true,
+        "detail": "ca740a4ebfaf331f"
+      },
+      {
+        "check": "utility_pools_synthetic_only_unique_ids",
+        "passed": true,
+        "detail": "SM=8000, CT=8000"
+      },
+      {
+        "check": "accepted_utility_rows_hard_valid",
+        "passed": true,
+        "detail": "0 hard-invalid, 0 nonfinite, unit-circle OK"
+      },
+      {
+        "check": "smotenc_utility_budget_reconciled",
+        "passed": true,
+        "detail": "{1: 2000, 2: 2000, 3: 2000, 4: 2000}"
+      },
+      {
+        "check": "ctgan_utility_budget_reconciled",
+        "passed": true,
+        "detail": "{1: 2000, 2: 2000, 3: 2000, 4: 2000} (shortfall=0)"
+      },
+      {
+        "check": "identical_fixed_lgbm_config_across_all_lgbm_runs",
+        "passed": true,
+        "detail": "11/11 LGBM runs identical"
+      },
+      {
+        "check": "correct_frozen_feature_lineage_182_cols",
+        "passed": true,
+        "detail": "All U0-U9 use 182 OHE cols; S1/S2 use natural synth vocabulary"
+      },
+      {
+        "check": "no_target_or_audit_predictors",
+        "passed": true,
+        "detail": "Verified 29 base + 6 cyclical"
+      },
+      {
+        "check": "validation_counts_and_membership_exact",
+        "passed": true,
+        "detail": "{1: 294, 2: 43071, 3: 5550, 4: 1085}"
+      },
+      {
+        "check": "u7_u8_u9_identical_class_distributions",
+        "passed": true,
+        "detail": "{1: 3155, 2: 101674, 3: 43079, 4: 13848}"
+      },
+      {
+        "check": "u4_u5_u6_identical_balanced_class_distributions",
+        "passed": true,
+        "detail": "631/class"
+      },
+      {
+        "check": "probability_class_order_verified",
+        "passed": true,
+        "detail": "All models aligned to [1, 2, 3, 4]"
+      },
+      {
+        "check": "all_10_tables_present",
+        "passed": true,
+        "detail": "10 CSV files"
+      },
+      {
+        "check": "all_10_figures_300dpi",
+        "passed": true,
+        "detail": "10 PNG files @ 300 DPI"
+      },
+      {
+        "check": "unit_fixtures_all_passed",
+        "passed": true,
+        "detail": "6/6 PASS"
+      },
+      {
+        "check": "no_test_accessed",
+        "passed": true,
+        "detail": "Enforced by sys.addaudithook(task16_hook)"
+      },
+      {
+        "check": "no_hyperparameter_optimization",
+        "passed": true,
+        "detail": "Fixed LGBMClassifier, 0 tuning"
+      }
+    ]
+  },
+  "bootstrap_results": {
+    "U7_REAL_PLUS_SMOTENC": {
+      "observed_delta_macro_f1": 0.008006,
+      "bootstrap_mean_delta": 0.007965,
+      "bootstrap_std_delta": 0.002133,
+      "ci95_low_exploratory": 0.003632,
+      "ci95_high_exploratory": 0.012138,
+      "prob_delta_gt_zero": 0.999,
+      "n_boot": 1000,
+      "seed": 42,
+      "caveat": "Exploratory stratified paired bootstrap; temporal/event dependence limits i.i.d. inference"
+    },
+    "U8_REAL_PLUS_CTGAN": {
+      "observed_delta_macro_f1": -0.003623,
+      "bootstrap_mean_delta": -0.003631,
+      "bootstrap_std_delta": 0.00187,
+      "ci95_low_exploratory": -0.007304,
+      "ci95_high_exploratory": 0.000224,
+      "prob_delta_gt_zero": 0.03,
+      "n_boot": 1000,
+      "seed": 42,
+      "caveat": "Exploratory stratified paired bootstrap; temporal/event dependence limits i.i.d. inference"
+    },
+    "U9_REAL_PLUS_RANDOM_OVERSAMPLING": {
+      "observed_delta_macro_f1": 0.005469,
+      "bootstrap_mean_delta": 0.005345,
+      "bootstrap_std_delta": 0.002077,
+      "ci95_low_exploratory": 0.001154,
+      "ci95_high_exploratory": 0.009416,
+      "prob_delta_gt_zero": 0.994,
+      "n_boot": 1000,
+      "seed": 42,
+      "caveat": "Exploratory stratified paired bootstrap; temporal/event dependence limits i.i.d. inference"
+    }
+  },
+  "final_status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK17",
+  "ready_for_task17": true,
+  "utility_budget_partial_warning": false
+}

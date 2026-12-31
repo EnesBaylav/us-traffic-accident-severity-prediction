@@ -1,0 +1,3 @@
+﻿duplicate_groups,rows_in_groups,excess_rows,max_group_size,total_rows,unique_rows,duplicate_percentage,group_rows_percentage,equality_scope,hash_candidate_rows,equality_verified
+0,0,0,0,7728394,7728394,0.0,0.0,ALL_46_RAW_FIELDS,0,True
+0,0,0,0,7728394,7728394,0.0,0.0,ALL_RAW_FIELDS_EXCEPT_SEVERITY,0,True

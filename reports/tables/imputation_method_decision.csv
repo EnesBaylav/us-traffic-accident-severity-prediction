@@ -1,0 +1,6 @@
+﻿criterion,preferred,evidence
+Overall equal-scenario Macro NRMSE,MVI-A1,"{'MVI-B0': 1.0624829116077408, 'MVI-A1': 0.8833489646097927}"
+Fixed LightGBM validation Macro F1,MVI-B0,"{'D0_MAJORITY': 0.2313878651781973, 'MVI-B0': 0.31184754763065714, 'MVI-A1': 0.3041596927091574}"
+Physical validity / observed preservation,BOTH_PASS,"All imputed hard bounds, domains and original observed cells checked"
+"Runtime, method-process RAM, convergence",SEE_MEASURED_COMPARISON,Pilot and final fits recorded separately; no unmeasured runtime claims
+Preliminary preprocessing strategy,RETAIN_BOTH_UNTIL_NEXT_STAGES,"Retain both as controlled alternatives until TASK11/12 and model validation; prefer measured reconstruction winner for reconstruction, downstream winner for this fixed learner. No automatic universal winner."

@@ -1,0 +1,372 @@
+﻿feature_set,method_id,attribute,original_cardinality,encoded_column_count,category,onehot_column,category_index,unknown_index,cat_dim,unknown_validation_rows,unknown_validation_percentage
+PRIMARY,MVI-B0,State,49,49,AL,State_AL,1,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,AR,State_AR,2,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,AZ,State_AZ,3,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,CA,State_CA,4,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,CO,State_CO,5,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,CT,State_CT,6,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,DC,State_DC,7,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,DE,State_DE,8,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,FL,State_FL,9,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,GA,State_GA,10,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,IA,State_IA,11,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,ID,State_ID,12,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,IL,State_IL,13,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,IN,State_IN,14,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,KS,State_KS,15,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,KY,State_KY,16,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,LA,State_LA,17,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MA,State_MA,18,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MD,State_MD,19,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,ME,State_ME,20,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MI,State_MI,21,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MN,State_MN,22,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MO,State_MO,23,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MS,State_MS,24,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,MT,State_MT,25,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NC,State_NC,26,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,ND,State_ND,27,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NE,State_NE,28,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NH,State_NH,29,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NJ,State_NJ,30,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NM,State_NM,31,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NV,State_NV,32,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,NY,State_NY,33,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,OH,State_OH,34,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,OK,State_OK,35,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,OR,State_OR,36,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,PA,State_PA,37,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,RI,State_RI,38,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,SC,State_SC,39,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,SD,State_SD,40,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,TN,State_TN,41,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,TX,State_TX,42,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,UT,State_UT,43,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,VA,State_VA,44,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,VT,State_VT,45,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,WA,State_WA,46,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,WI,State_WI,47,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,WV,State_WV,48,0,50,0,0.0
+PRIMARY,MVI-B0,State,49,49,WY,State_WY,49,0,50,0,0.0
+PRIMARY,MVI-B0,Timezone,4,4,US/Central,Timezone_US/Central,1,0,5,0,0.0
+PRIMARY,MVI-B0,Timezone,4,4,US/Eastern,Timezone_US/Eastern,2,0,5,0,0.0
+PRIMARY,MVI-B0,Timezone,4,4,US/Mountain,Timezone_US/Mountain,3,0,5,0,0.0
+PRIMARY,MVI-B0,Timezone,4,4,US/Pacific,Timezone_US/Pacific,4,0,5,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,CALM,Wind_Direction_CALM,1,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,Calm,Wind_Direction_Calm,2,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,E,Wind_Direction_E,3,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,ENE,Wind_Direction_ENE,4,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,ESE,Wind_Direction_ESE,5,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,East,Wind_Direction_East,6,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,N,Wind_Direction_N,7,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,NE,Wind_Direction_NE,8,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,NNE,Wind_Direction_NNE,9,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,NNW,Wind_Direction_NNW,10,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,NW,Wind_Direction_NW,11,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,North,Wind_Direction_North,12,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,S,Wind_Direction_S,13,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,SE,Wind_Direction_SE,14,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,SSE,Wind_Direction_SSE,15,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,SSW,Wind_Direction_SSW,16,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,SW,Wind_Direction_SW,17,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,South,Wind_Direction_South,18,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,VAR,Wind_Direction_VAR,19,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,Variable,Wind_Direction_Variable,20,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,W,Wind_Direction_W,21,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,WNW,Wind_Direction_WNW,22,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,WSW,Wind_Direction_WSW,23,0,25,0,0.0
+PRIMARY,MVI-B0,Wind_Direction,24,24,West,Wind_Direction_West,24,0,25,0,0.0
+PRIMARY,MVI-B0,Weather_Condition,70,70,Blowing Dust / Windy,Weather_Condition_Blowing Dust / Windy,1,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Blowing Snow,Weather_Condition_Blowing Snow,2,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Blowing Snow / Windy,Weather_Condition_Blowing Snow / Windy,3,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Clear,Weather_Condition_Clear,4,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Cloudy,Weather_Condition_Cloudy,5,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Cloudy / Windy,Weather_Condition_Cloudy / Windy,6,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Drizzle,Weather_Condition_Drizzle,7,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Fair,Weather_Condition_Fair,8,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Fair / Windy,Weather_Condition_Fair / Windy,9,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Fog,Weather_Condition_Fog,10,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Fog / Windy,Weather_Condition_Fog / Windy,11,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Funnel Cloud,Weather_Condition_Funnel Cloud,12,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Haze,Weather_Condition_Haze,13,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Haze / Windy,Weather_Condition_Haze / Windy,14,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy Drizzle,Weather_Condition_Heavy Drizzle,15,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy Rain,Weather_Condition_Heavy Rain,16,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy Rain / Windy,Weather_Condition_Heavy Rain / Windy,17,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy Snow,Weather_Condition_Heavy Snow,18,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy Snow / Windy,Weather_Condition_Heavy Snow / Windy,19,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy T-Storm,Weather_Condition_Heavy T-Storm,20,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy T-Storm / Windy,Weather_Condition_Heavy T-Storm / Windy,21,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Heavy Thunderstorms and Rain,Weather_Condition_Heavy Thunderstorms and Rain,22,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Drizzle,Weather_Condition_Light Drizzle,23,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Drizzle / Windy,Weather_Condition_Light Drizzle / Windy,24,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Freezing Drizzle,Weather_Condition_Light Freezing Drizzle,25,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Freezing Fog,Weather_Condition_Light Freezing Fog,26,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Freezing Rain,Weather_Condition_Light Freezing Rain,27,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Ice Pellets,Weather_Condition_Light Ice Pellets,28,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Rain,Weather_Condition_Light Rain,29,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Rain / Windy,Weather_Condition_Light Rain / Windy,30,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Rain Shower,Weather_Condition_Light Rain Shower,31,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Rain Shower / Windy,Weather_Condition_Light Rain Shower / Windy,32,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Rain Showers,Weather_Condition_Light Rain Showers,33,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Rain with Thunder,Weather_Condition_Light Rain with Thunder,34,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Sleet,Weather_Condition_Light Sleet,35,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Snow,Weather_Condition_Light Snow,36,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Snow / Windy,Weather_Condition_Light Snow / Windy,37,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Snow with Thunder,Weather_Condition_Light Snow with Thunder,38,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Thunderstorms and Rain,Weather_Condition_Light Thunderstorms and Rain,39,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Light Thunderstorms and Snow,Weather_Condition_Light Thunderstorms and Snow,40,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Mist,Weather_Condition_Mist,41,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Mostly Cloudy,Weather_Condition_Mostly Cloudy,42,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Mostly Cloudy / Windy,Weather_Condition_Mostly Cloudy / Windy,43,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,N/A Precipitation,Weather_Condition_N/A Precipitation,44,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Overcast,Weather_Condition_Overcast,45,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Partly Cloudy,Weather_Condition_Partly Cloudy,46,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Partly Cloudy / Windy,Weather_Condition_Partly Cloudy / Windy,47,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Patches of Fog,Weather_Condition_Patches of Fog,48,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Rain,Weather_Condition_Rain,49,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Rain / Windy,Weather_Condition_Rain / Windy,50,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Rain Showers,Weather_Condition_Rain Showers,51,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Sand / Dust Whirlwinds / Windy,Weather_Condition_Sand / Dust Whirlwinds / Windy,52,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Scattered Clouds,Weather_Condition_Scattered Clouds,53,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Shallow Fog,Weather_Condition_Shallow Fog,54,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Showers in the Vicinity,Weather_Condition_Showers in the Vicinity,55,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Smoke,Weather_Condition_Smoke,56,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Snow,Weather_Condition_Snow,57,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Snow / Windy,Weather_Condition_Snow / Windy,58,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Squalls,Weather_Condition_Squalls,59,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,T-Storm,Weather_Condition_T-Storm,60,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,T-Storm / Windy,Weather_Condition_T-Storm / Windy,61,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Thunder,Weather_Condition_Thunder,62,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Thunder / Windy,Weather_Condition_Thunder / Windy,63,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Thunder in the Vicinity,Weather_Condition_Thunder in the Vicinity,64,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Thunderstorm,Weather_Condition_Thunderstorm,65,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Thunderstorms and Rain,Weather_Condition_Thunderstorms and Rain,66,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Volcanic Ash,Weather_Condition_Volcanic Ash,67,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Widespread Dust,Weather_Condition_Widespread Dust,68,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Wintry Mix,Weather_Condition_Wintry Mix,69,0,71,4,0.008
+PRIMARY,MVI-B0,Weather_Condition,70,70,Wintry Mix / Windy,Weather_Condition_Wintry Mix / Windy,70,0,71,4,0.008
+PRIMARY,MVI-B0,Sunrise_Sunset,2,2,Day,Sunrise_Sunset_Day,1,0,3,0,0.0
+PRIMARY,MVI-B0,Sunrise_Sunset,2,2,Night,Sunrise_Sunset_Night,2,0,3,0,0.0
+PRIMARY,MVI-B0,Civil_Twilight,2,2,Day,Civil_Twilight_Day,1,0,3,0,0.0
+PRIMARY,MVI-B0,Civil_Twilight,2,2,Night,Civil_Twilight_Night,2,0,3,0,0.0
+PRIMARY,MVI-B0,Nautical_Twilight,2,2,Day,Nautical_Twilight_Day,1,0,3,0,0.0
+PRIMARY,MVI-B0,Nautical_Twilight,2,2,Night,Nautical_Twilight_Night,2,0,3,0,0.0
+PRIMARY,MVI-B0,Astronomical_Twilight,2,2,Day,Astronomical_Twilight_Day,1,0,3,0,0.0
+PRIMARY,MVI-B0,Astronomical_Twilight,2,2,Night,Astronomical_Twilight_Night,2,0,3,0,0.0
+PRIMARY,MVI-A1,State,49,49,AL,State_AL,1,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,AR,State_AR,2,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,AZ,State_AZ,3,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,CA,State_CA,4,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,CO,State_CO,5,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,CT,State_CT,6,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,DC,State_DC,7,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,DE,State_DE,8,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,FL,State_FL,9,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,GA,State_GA,10,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,IA,State_IA,11,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,ID,State_ID,12,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,IL,State_IL,13,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,IN,State_IN,14,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,KS,State_KS,15,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,KY,State_KY,16,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,LA,State_LA,17,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MA,State_MA,18,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MD,State_MD,19,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,ME,State_ME,20,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MI,State_MI,21,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MN,State_MN,22,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MO,State_MO,23,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MS,State_MS,24,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,MT,State_MT,25,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NC,State_NC,26,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,ND,State_ND,27,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NE,State_NE,28,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NH,State_NH,29,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NJ,State_NJ,30,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NM,State_NM,31,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NV,State_NV,32,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,NY,State_NY,33,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,OH,State_OH,34,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,OK,State_OK,35,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,OR,State_OR,36,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,PA,State_PA,37,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,RI,State_RI,38,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,SC,State_SC,39,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,SD,State_SD,40,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,TN,State_TN,41,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,TX,State_TX,42,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,UT,State_UT,43,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,VA,State_VA,44,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,VT,State_VT,45,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,WA,State_WA,46,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,WI,State_WI,47,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,WV,State_WV,48,0,50,0,0.0
+PRIMARY,MVI-A1,State,49,49,WY,State_WY,49,0,50,0,0.0
+PRIMARY,MVI-A1,Timezone,4,4,US/Central,Timezone_US/Central,1,0,5,0,0.0
+PRIMARY,MVI-A1,Timezone,4,4,US/Eastern,Timezone_US/Eastern,2,0,5,0,0.0
+PRIMARY,MVI-A1,Timezone,4,4,US/Mountain,Timezone_US/Mountain,3,0,5,0,0.0
+PRIMARY,MVI-A1,Timezone,4,4,US/Pacific,Timezone_US/Pacific,4,0,5,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,CALM,Wind_Direction_CALM,1,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,Calm,Wind_Direction_Calm,2,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,E,Wind_Direction_E,3,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,ENE,Wind_Direction_ENE,4,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,ESE,Wind_Direction_ESE,5,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,East,Wind_Direction_East,6,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,N,Wind_Direction_N,7,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,NE,Wind_Direction_NE,8,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,NNE,Wind_Direction_NNE,9,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,NNW,Wind_Direction_NNW,10,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,NW,Wind_Direction_NW,11,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,North,Wind_Direction_North,12,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,S,Wind_Direction_S,13,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,SE,Wind_Direction_SE,14,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,SSE,Wind_Direction_SSE,15,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,SSW,Wind_Direction_SSW,16,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,SW,Wind_Direction_SW,17,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,South,Wind_Direction_South,18,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,VAR,Wind_Direction_VAR,19,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,Variable,Wind_Direction_Variable,20,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,W,Wind_Direction_W,21,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,WNW,Wind_Direction_WNW,22,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,WSW,Wind_Direction_WSW,23,0,25,0,0.0
+PRIMARY,MVI-A1,Wind_Direction,24,24,West,Wind_Direction_West,24,0,25,0,0.0
+PRIMARY,MVI-A1,Weather_Condition,70,70,Blowing Dust / Windy,Weather_Condition_Blowing Dust / Windy,1,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Blowing Snow,Weather_Condition_Blowing Snow,2,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Blowing Snow / Windy,Weather_Condition_Blowing Snow / Windy,3,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Clear,Weather_Condition_Clear,4,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Cloudy,Weather_Condition_Cloudy,5,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Cloudy / Windy,Weather_Condition_Cloudy / Windy,6,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Drizzle,Weather_Condition_Drizzle,7,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Fair,Weather_Condition_Fair,8,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Fair / Windy,Weather_Condition_Fair / Windy,9,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Fog,Weather_Condition_Fog,10,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Fog / Windy,Weather_Condition_Fog / Windy,11,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Funnel Cloud,Weather_Condition_Funnel Cloud,12,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Haze,Weather_Condition_Haze,13,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Haze / Windy,Weather_Condition_Haze / Windy,14,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy Drizzle,Weather_Condition_Heavy Drizzle,15,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy Rain,Weather_Condition_Heavy Rain,16,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy Rain / Windy,Weather_Condition_Heavy Rain / Windy,17,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy Snow,Weather_Condition_Heavy Snow,18,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy Snow / Windy,Weather_Condition_Heavy Snow / Windy,19,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy T-Storm,Weather_Condition_Heavy T-Storm,20,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy T-Storm / Windy,Weather_Condition_Heavy T-Storm / Windy,21,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Heavy Thunderstorms and Rain,Weather_Condition_Heavy Thunderstorms and Rain,22,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Drizzle,Weather_Condition_Light Drizzle,23,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Drizzle / Windy,Weather_Condition_Light Drizzle / Windy,24,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Freezing Drizzle,Weather_Condition_Light Freezing Drizzle,25,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Freezing Fog,Weather_Condition_Light Freezing Fog,26,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Freezing Rain,Weather_Condition_Light Freezing Rain,27,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Ice Pellets,Weather_Condition_Light Ice Pellets,28,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Rain,Weather_Condition_Light Rain,29,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Rain / Windy,Weather_Condition_Light Rain / Windy,30,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Rain Shower,Weather_Condition_Light Rain Shower,31,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Rain Shower / Windy,Weather_Condition_Light Rain Shower / Windy,32,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Rain Showers,Weather_Condition_Light Rain Showers,33,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Rain with Thunder,Weather_Condition_Light Rain with Thunder,34,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Sleet,Weather_Condition_Light Sleet,35,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Snow,Weather_Condition_Light Snow,36,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Snow / Windy,Weather_Condition_Light Snow / Windy,37,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Snow with Thunder,Weather_Condition_Light Snow with Thunder,38,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Thunderstorms and Rain,Weather_Condition_Light Thunderstorms and Rain,39,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Light Thunderstorms and Snow,Weather_Condition_Light Thunderstorms and Snow,40,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Mist,Weather_Condition_Mist,41,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Mostly Cloudy,Weather_Condition_Mostly Cloudy,42,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Mostly Cloudy / Windy,Weather_Condition_Mostly Cloudy / Windy,43,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,N/A Precipitation,Weather_Condition_N/A Precipitation,44,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Overcast,Weather_Condition_Overcast,45,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Partly Cloudy,Weather_Condition_Partly Cloudy,46,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Partly Cloudy / Windy,Weather_Condition_Partly Cloudy / Windy,47,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Patches of Fog,Weather_Condition_Patches of Fog,48,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Rain,Weather_Condition_Rain,49,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Rain / Windy,Weather_Condition_Rain / Windy,50,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Rain Showers,Weather_Condition_Rain Showers,51,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Sand / Dust Whirlwinds / Windy,Weather_Condition_Sand / Dust Whirlwinds / Windy,52,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Scattered Clouds,Weather_Condition_Scattered Clouds,53,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Shallow Fog,Weather_Condition_Shallow Fog,54,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Showers in the Vicinity,Weather_Condition_Showers in the Vicinity,55,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Smoke,Weather_Condition_Smoke,56,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Snow,Weather_Condition_Snow,57,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Snow / Windy,Weather_Condition_Snow / Windy,58,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Squalls,Weather_Condition_Squalls,59,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,T-Storm,Weather_Condition_T-Storm,60,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,T-Storm / Windy,Weather_Condition_T-Storm / Windy,61,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Thunder,Weather_Condition_Thunder,62,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Thunder / Windy,Weather_Condition_Thunder / Windy,63,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Thunder in the Vicinity,Weather_Condition_Thunder in the Vicinity,64,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Thunderstorm,Weather_Condition_Thunderstorm,65,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Thunderstorms and Rain,Weather_Condition_Thunderstorms and Rain,66,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Volcanic Ash,Weather_Condition_Volcanic Ash,67,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Widespread Dust,Weather_Condition_Widespread Dust,68,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Wintry Mix,Weather_Condition_Wintry Mix,69,0,71,4,0.008
+PRIMARY,MVI-A1,Weather_Condition,70,70,Wintry Mix / Windy,Weather_Condition_Wintry Mix / Windy,70,0,71,4,0.008
+PRIMARY,MVI-A1,Sunrise_Sunset,2,2,Day,Sunrise_Sunset_Day,1,0,3,0,0.0
+PRIMARY,MVI-A1,Sunrise_Sunset,2,2,Night,Sunrise_Sunset_Night,2,0,3,0,0.0
+PRIMARY,MVI-A1,Civil_Twilight,2,2,Day,Civil_Twilight_Day,1,0,3,0,0.0
+PRIMARY,MVI-A1,Civil_Twilight,2,2,Night,Civil_Twilight_Night,2,0,3,0,0.0
+PRIMARY,MVI-A1,Nautical_Twilight,2,2,Day,Nautical_Twilight_Day,1,0,3,0,0.0
+PRIMARY,MVI-A1,Nautical_Twilight,2,2,Night,Nautical_Twilight_Night,2,0,3,0,0.0
+PRIMARY,MVI-A1,Astronomical_Twilight,2,2,Day,Astronomical_Twilight_Day,1,0,3,0,0.0
+PRIMARY,MVI-A1,Astronomical_Twilight,2,2,Night,Astronomical_Twilight_Night,2,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,AL,State_AL,1,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,AR,State_AR,2,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,AZ,State_AZ,3,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,CA,State_CA,4,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,CO,State_CO,5,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,CT,State_CT,6,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,DC,State_DC,7,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,DE,State_DE,8,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,FL,State_FL,9,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,GA,State_GA,10,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,IA,State_IA,11,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,ID,State_ID,12,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,IL,State_IL,13,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,IN,State_IN,14,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,KS,State_KS,15,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,KY,State_KY,16,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,LA,State_LA,17,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MA,State_MA,18,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MD,State_MD,19,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,ME,State_ME,20,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MI,State_MI,21,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MN,State_MN,22,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MO,State_MO,23,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MS,State_MS,24,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,MT,State_MT,25,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NC,State_NC,26,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,ND,State_ND,27,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NE,State_NE,28,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NH,State_NH,29,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NJ,State_NJ,30,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NM,State_NM,31,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NV,State_NV,32,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,NY,State_NY,33,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,OH,State_OH,34,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,OK,State_OK,35,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,OR,State_OR,36,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,PA,State_PA,37,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,RI,State_RI,38,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,SC,State_SC,39,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,SD,State_SD,40,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,TN,State_TN,41,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,TX,State_TX,42,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,UT,State_UT,43,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,VA,State_VA,44,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,VT,State_VT,45,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,WA,State_WA,46,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,WI,State_WI,47,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,WV,State_WV,48,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,State,49,49,WY,State_WY,49,0,50,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Timezone,4,4,US/Central,Timezone_US/Central,1,0,5,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Timezone,4,4,US/Eastern,Timezone_US/Eastern,2,0,5,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Timezone,4,4,US/Mountain,Timezone_US/Mountain,3,0,5,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Timezone,4,4,US/Pacific,Timezone_US/Pacific,4,0,5,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Sunrise_Sunset,2,2,Day,Sunrise_Sunset_Day,1,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Sunrise_Sunset,2,2,Night,Sunrise_Sunset_Night,2,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Civil_Twilight,2,2,Day,Civil_Twilight_Day,1,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Civil_Twilight,2,2,Night,Civil_Twilight_Night,2,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Nautical_Twilight,2,2,Day,Nautical_Twilight_Day,1,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Nautical_Twilight,2,2,Night,Nautical_Twilight_Night,2,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Astronomical_Twilight,2,2,Day,Astronomical_Twilight_Day,1,0,3,0,0.0
+NO_WEATHER,SHARED_INDEPENDENT,Astronomical_Twilight,2,2,Night,Astronomical_Twilight_Night,2,0,3,0,0.0

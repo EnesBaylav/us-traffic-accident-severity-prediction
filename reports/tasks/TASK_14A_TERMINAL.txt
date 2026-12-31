@@ -1,0 +1,43 @@
+============================================================
+TASK-14A — CTGAN SAMPLING RECOVERY
+============================================================
+Original TASK14 status: PARTIAL
+Generators reused: 4 (FULL_TRAIN, FOLD_1, FOLD_2, FOLD_3)
+Generators retrained: 0
+
+RECOVERY
+Full-TRAIN additional accepted / target: 570 / 570
+Fold 1 additional accepted / target: 96 / 96
+Fold 2 additional accepted / target: 117 / 117
+Fold 3 additional accepted / target: 126 / 126
+Total recovered: 909 / 909
+Remaining shortfall: 0
+Candidate records generated: 1,055,000
+Acceptance rates: FULL_TRAIN=1.463%, FOLD_1=0.039%, FOLD_2=0.027%, FOLD_3=0.038%
+
+EXTENDED DATASET
+Full-TRAIN synthetic total: 11756
+Fold 1 / 2 / 3 synthetic totals: 4160 / 5806 / 7716
+Full augmented TRAIN rows: 161756
+Matched SMOTENC class budgets: YES
+
+QUALITY
+Accepted invalid records: 0
+Synthetic-real exact matches: 0 (Full-TRAIN Extended)
+Synthetic duplicates: 0 repeated after first (Full-TRAIN Extended; 11756 unique vectors)
+State-coordinate diagnostics by class: Full Sev1=2412 (95.56%), Sev4=8173 (88.53%)
+Daylight-hour diagnostics by class: Full Sev1=291 (11.53%), Sev4=1226 (13.28%)
+
+RESOURCE USAGE
+Recovery execution time: 125.64s (sampling total 89.73s)
+Peak RAM: 737.72 MiB
+
+VALIDATION
+Passed checks: 39
+Failed checks: 0
+Generator training executed: NO
+Classifier training executed: NO
+TEST accessed: NO
+
+FINAL STATUS: COMPLETE_WITH_WARNINGS — READY_FOR_TASK15
+============================================================

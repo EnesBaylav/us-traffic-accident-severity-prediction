@@ -1,0 +1,97 @@
+{
+  "task": "TASK-21",
+  "dataset_version": "WORKING_DATASET_V1 LOCKED",
+  "registered_candidates": 10,
+  "evaluated_candidates": 10,
+  "test_rows": 50000,
+  "test_date_range": "2022-01-01 00:21:00 to 2023-03-31 22:29:30",
+  "test_class_counts": "{1: 944, 2: 45843, 3: 1991, 4: 1222}",
+  "final_test_performance": {
+    "all_10_macro_f1": "PRIM_PERC_P17-06_ROS:0.1764, PRIM_LGBM_I20-L02_LGBM_ROS_W025:0.2688, PRIM_TABN_I20-T02_TABNET_ROS_W025:0.2565, REF_DUMMY_MAJORITY:0.2392, REF_P17_01_REAL_B0:0.2096, REF_L18_01_REAL_B0:0.2691, REF_T19_01_REAL_B0:0.2505, REF_L18_10_NO_WEATHER:0.2732, SEC_DEV_L18_08_ROS:0.2789, SEC_DEV_T19_04_SMOTENC:0.2720",
+    "primary_comparison": "PERC=0.1764, LGBM=0.2688, TABN=0.2565",
+    "primary_accuracy": "PERC=0.3992, LGBM=0.6517, TABN=0.6571",
+    "primary_balanced_accuracy": "PERC=0.2702, LGBM=0.3712, TABN=0.3209",
+    "primary_weighted_f1": "PERC=0.5226, LGBM=0.7304, TABN=0.7356",
+    "primary_macro_roc_auc": "PERC=0.5035, LGBM=0.6189, TABN=0.5871",
+    "primary_macro_ap": "PERC=0.2472, LGBM=0.2766, TABN=0.2643",
+    "primary_macro_trap_pr": "PERC=0.2471, LGBM=0.2764, TABN=0.2642"
+  },
+  "minority_performance": {
+    "severity_1": "PERC: P=0.012/R=0.005/F1=0.007(TP=5,FP=398); LGBM: P=0.009/R=0.003/F1=0.005(TP=3,FP=334); TABN: P=0.005/R=0.008/F1=0.006(TP=8,FP=1609); SEC_TABN_SM: P=0.016/R=0.010/F1=0.012(TP=9,FP=557)",
+    "severity_4": "PERC: P=0.030/R=0.286/F1=0.055(TP=350,FP=11150); LGBM: P=0.094/R=0.282/F1=0.141(TP=344,FP=3303); TABN: P=0.073/R=0.240/F1=0.112(TP=293,FP=3700); SEC_TABN_SM: P=0.078/R=0.169/F1=0.107(TP=207,FP=2449)"
+  },
+  "generalization": {
+    "cv_val_test_summary": "PERC(CV=0.295338/VAL=0.241933/TEST=0.176448), LGBM(CV=0.380021/VAL=0.310656/TEST=0.268774), TABN(CV=0.325438/VAL=0.286371/TEST=0.256532)",
+    "best_primary_on_test": "PRIM_LGBM_I20-L02_LGBM_ROS_W025 (0.268774)",
+    "best_observed_registered": "SEC_DEV_L18_08_ROS (0.278932)",
+    "best_real_only": "REF_L18_01_REAL_B0 (0.269112)",
+    "augmentation_effects": "TabNet SMOTENC vs Real=+0.0216; LightGBM ROS vs Real=+0.0098",
+    "no_weather_control": "REF_L18_10_NO_WEATHER=0.2732 (delta vs Real B0=+0.0040)"
+  },
+  "resource_usage": {
+    "preparation_seconds": 2.8439,
+    "prediction_seconds": 15.97,
+    "execution_seconds": 47.25,
+    "peak_ram_mib": 878.65
+  },
+  "validation": {
+    "passed_checks": 10,
+    "failed_checks": 0,
+    "fixtures_passed": 4,
+    "checks": [
+      {
+        "check": "registry_unchanged_and_10_candidates_evaluated",
+        "passed": true,
+        "detail": "10/10 evaluated"
+      },
+      {
+        "check": "identical_50000_test_membership_and_expected_counts",
+        "passed": true,
+        "detail": "{1: 944, 2: 45843, 3: 1991, 4: 1222}"
+      },
+      {
+        "check": "no_model_or_preprocessing_fit_or_tuning",
+        "passed": true,
+        "detail": "Single-shot inference with locked P_IDENTITY only"
+      },
+      {
+        "check": "frozen_models_and_pipelines_unchanged",
+        "passed": true,
+        "detail": "7 prior manifests verified"
+      },
+      {
+        "check": "predictions_locked_before_scoring",
+        "passed": true,
+        "detail": "10 locked prediction Parquets"
+      },
+      {
+        "check": "score_and_log_loss_semantics_correct",
+        "passed": true,
+        "detail": "Perceptron=NOT_APPLICABLE, Prob models finite"
+      },
+      {
+        "check": "confusion_matrices_reconcile_50000",
+        "passed": true,
+        "detail": "All 10 CMs sum to 50,000"
+      },
+      {
+        "check": "all_10_tables_present",
+        "passed": true,
+        "detail": "10 CSV files"
+      },
+      {
+        "check": "all_12_figures_300dpi",
+        "passed": true,
+        "detail": "12 PNG files @ 300 DPI"
+      },
+      {
+        "check": "unit_fixtures_all_passed",
+        "passed": true,
+        "detail": "4/4 PASS"
+      }
+    ]
+  },
+  "test_accessed": "YES — EVALUATION ONLY",
+  "final_status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK22",
+  "ready_for_task22": true
+}

@@ -1,0 +1,15 @@
+﻿risk_id,risk,impact,mitigation,status
+K01,Target and first-report times unverified,HIGH,"Retrospective study, document label/availability uncertainty",UNRESOLVED
+K02,Future or unknown weather,HIGH,Guard all nine before learned preprocessing,POLICY_DEFINED_NOT_APPLIED
+K03,Earlier weather may have publication delay,HIGH,No-weather LightGBM control on identical real rows,UNRESOLVED
+K04,Mask pattern may proxy provider/future recording behavior,HIGH,Exclude availability flags; compare No-Weather control and source audits,MONITOR
+K05,Source and time distribution shift,HIGH,Report train/validation TVD 0.411108 and subgroup support; no causal/provider shortcut claim,OBSERVED
+K06,Same incident across temporal partitions,HIGH,TASK-05 group/duplicate audit; preserve chronology,PENDING
+K07,Rare Severity 1 and rare CV-fold support,HIGH,Recheck after quality and sampling; support-aware temporal CV,PENDING
+K08,Validation already explored in TASK-03,MEDIUM,Treat validation as development; reserve test for locked final evaluation,DISCLOSED
+K09,Natural missingness below academic threshold,MEDIUM,"Recalculate unique missing cells after actual guard, then TASK-09 decision",OPEN
+K10,Physically suspect values vs statistical outliers,HIGH,Verify invalidity and learn thresholds on training only,PENDING
+K11,Synthetic logical consistency and leakage,HIGH,Fold-train-only generators; Boolean/category/coordinate/cyclical checks,PENDING
+K12,Unverified column descriptions and data license provenance,MEDIUM,Retain INFERRED labels and previous provenance caveats,UNRESOLVED
+K13,Recorded local/UTC convention uncertain,MEDIUM,Use recorded cyclical components and day boundaries; no unverified conversion,DISCLOSED
+K14,Pre-quality populations are not realized sample supports,MEDIUM,TASK-05 feasibility then TASK-07 realized distribution validation,PENDING

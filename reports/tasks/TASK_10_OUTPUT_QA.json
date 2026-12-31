@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "critical_checks": 21,
+  "failed_checks": 0,
+  "manifest_artifact_checksums_verified": 43,
+  "report_sections": 19,
+  "tables": 10,
+  "figures": [
+    {
+      "path": "reports/figures/imputation/mae_rmse_comparison_by_feature.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "d8a0c1dfcfa3102c87fabce4541ef77592d5bf10e81d0aaf9377d55962d4e132"
+    },
+    {
+      "path": "reports/figures/imputation/normalized_reconstruction_error_by_scenario.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "1c8a7eac3a0e110de782f04c719cb20070603796bc0546fab83044951678ca86"
+    },
+    {
+      "path": "reports/figures/imputation/imputation_error_improvement_heatmap.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "d90c7bcb56cbcedd3f8d284bb2ae6b39b57a59b50da6eabd14687bcfe51a6fc1"
+    },
+    {
+      "path": "reports/figures/imputation/observed_vs_imputed_distributions.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "a7633a73d8e3f087a34dbbcdde59b58fc7577715d4b33b73de1ac2ef3a81bb1f"
+    },
+    {
+      "path": "reports/figures/imputation/weather_block_reconstruction_comparison.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "902237fd0b119f8ba3e508a781e8cd87253e11ffd00813d8292604c9003deea9"
+    },
+    {
+      "path": "reports/figures/imputation/categorical_reconstruction_accuracy.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "1dc48b5a1be125ebac76acd359781f694fb791fb9331ea65c05340730368bbd8"
+    },
+    {
+      "path": "reports/figures/imputation/imputation_runtime_comparison.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "d2b6baaf1fc9cb5dea45c2908adb388fcae1e5080635a6e6716cfe832de1a33d"
+    },
+    {
+      "path": "reports/figures/imputation/downstream_validation_performance.png",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "sha256": "23e0843f25c96db42af17ea79ca3f43bef6ceeafc286c71d7efa02efb4e6ab82"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "reports/tasks/TASK_10_REPORT.md",
+      "sha256": "248196451f0df6a8c2a51608dc9bb73c5aca750398334ad52c09ceb7bcbe589a",
+      "bytes": 28179
+    },
+    {
+      "path": "reports/tasks/TASK_10_SUMMARY.json",
+      "sha256": "7f4301d929c4a874b247e9e7477fc28245bd6f486f886906459531ef13c0850d",
+      "bytes": 21716
+    },
+    {
+      "path": "reports/tasks/TASK_10_TERMINAL.txt",
+      "sha256": "f99c2268484fdfb82fdc08e8a637b995383d294927cc690ccc583cfa8bcda361",
+      "bytes": 2304
+    },
+    {
+      "path": "reports/tasks/TASK_10_RUN.log",
+      "sha256": "2df3b50f226c7bfb2672b9a57831d1d6c827b8682b8d461508ced2405382cbc2",
+      "bytes": 1953
+    },
+    {
+      "path": "reports/tasks/TASK_10_PRESENTATION_NOTES.md",
+      "sha256": "5795b41e0b0e855dca62471b3c3457b95b9d16f496af238356a3b2f240d2ec86",
+      "bytes": 3188
+    },
+    {
+      "path": "reports/tables/imputation_reconstruction_metrics.csv",
+      "sha256": "e2e0e81a4983a55b8e88d01c3ec9d5fdf3f0af0d7857dc13cfc3e52834d438fa",
+      "bytes": 9902
+    },
+    {
+      "path": "reports/tables/imputation_scenario_comparison.csv",
+      "sha256": "13c9455194f04873b8e4892416365f851b4750960efe491999bd725428411a14",
+      "bytes": 1334
+    },
+    {
+      "path": "reports/tables/imputation_feature_improvement.csv",
+      "sha256": "6b3d525c946824c3a0af34c95bdd3ad975076ee3d6274b866dd7a31e8964b893",
+      "bytes": 6246
+    },
+    {
+      "path": "reports/tables/imputation_categorical_metrics.csv",
+      "sha256": "37bed6a2cba7d488f9f2589079597e8cee3b20b1eb94909575386bca1946d460",
+      "bytes": 15502
+    },
+    {
+      "path": "reports/tables/imputation_validity_summary.csv",
+      "sha256": "358616eadfe7f47ede2b8fab29cfc908fd9656dc4d22b7fdfbd723e365cd39dd",
+      "bytes": 827
+    },
+    {
+      "path": "reports/tables/imputation_distribution_summary.csv",
+      "sha256": "fde939e4e323fe69573b47e410fcb2364a51c8b46f1b6cee1db20d67c3c4f618",
+      "bytes": 9236
+    },
+    {
+      "path": "reports/tables/imputation_computational_comparison.csv",
+      "sha256": "e874d464fb41f732bb60a90cd661e6cdc733fcf9f7cb0def339833aab8d4fd9c",
+      "bytes": 3047
+    },
+    {
+      "path": "reports/tables/imputation_downstream_metrics.csv",
+      "sha256": "2fb73831364e67cc98d49af46d697db9533bb318e3548591eeda02777ac91458",
+      "bytes": 684
+    },
+    {
+      "path": "reports/tables/imputation_downstream_per_class.csv",
+      "sha256": "9a430b16612fcf1fe416509c9d21139db0fddee9e98c6bf55da5e44892827c79",
+      "bytes": 788
+    },
+    {
+      "path": "reports/tables/imputation_method_decision.csv",
+      "sha256": "18fbcb001c02e3f89189e0433229b5adaabd25fbd21e5c837dce1f6eeb4bdca1",
+      "bytes": 820
+    },
+    {
+      "path": "configs/imputation_results_manifest.json",
+      "sha256": "898e93c85210c6aab42c7e37d6b7cce1e2f04f4cb37046cbc7a6b556a5d11ec1",
+      "bytes": 51999
+    },
+    {
+      "path": "configs/imputation_strategy_recommendation.json",
+      "sha256": "85876bc94b6994453f5517339dc57ad8263521f211ab2828ef105b09ab882650",
+      "bytes": 1222
+    },
+    {
+      "path": "README_TASK10.md",
+      "sha256": "97651f303d0beb863ed7cd11a5b3313b5f2e8489e1b89580920a024954cf00be",
+      "bytes": 2510
+    }
+  ],
+  "scope": "Final output-only verification; no source dataset, TEST, or truth reads",
+  "task11_executed": false
+}

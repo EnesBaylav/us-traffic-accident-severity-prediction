@@ -1,0 +1,3 @@
+﻿method,task15_macro_ks,task15_macro_nwd,task15_macro_tvd,task15_mean_corr_diff,tstr_full_macro_f1,tstr_balanced_macro_f1,tstr_synth_prep_macro_f1,aug_macro_f1,aug_balanced_accuracy,tstr_full_to_u1_ratio,tstr_bal_to_u4_ratio
+SMOTENC,0.02893,0.04136,0.04206,0.02681,0.242698,0.22275,0.242698,0.312788,0.333653,0.796303,1.086418
+CTGAN,0.51419,0.25982,0.10048,0.09315,0.170989,0.19179,0.169162,0.301158,0.314956,0.561021,0.93542

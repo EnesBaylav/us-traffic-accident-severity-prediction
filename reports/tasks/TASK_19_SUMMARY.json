@@ -1,0 +1,170 @@
+{
+  "task": "TASK-19",
+  "dataset_version": "WORKING_DATASET_V1 LOCKED",
+  "versions": {
+    "pytorch_tabnet": "4.1.0",
+    "torch": "2.15.0+cpu"
+  },
+  "selected_architecture": "T19-B_MEDIUM",
+  "selected_arch_params": "n_d=16, n_a=16, n_steps=3",
+  "actual_epochs": 15,
+  "parameter_count": 25684,
+  "pilot": {
+    "pilot_seconds": 21.57,
+    "projected_full_plan_minutes": 71.23,
+    "details": {
+      "T19-A_COMPACT": {
+        "fit_seconds_2ep": 10.2396,
+        "sec_per_epoch": 5.12,
+        "parameter_count": 8530,
+        "nonfinite_params": 0,
+        "mask_shape": [
+          32,
+          35
+        ]
+      },
+      "T19-B_MEDIUM": {
+        "fit_seconds_2ep": 10.8631,
+        "sec_per_epoch": 5.432,
+        "parameter_count": 25626,
+        "nonfinite_params": 0,
+        "mask_shape": [
+          32,
+          35
+        ]
+      }
+    }
+  },
+  "temporal_cv": {
+    "compact_macro_f1": 0.275217,
+    "medium_macro_f1": 0.277907,
+    "selected_real_only": "T19-B_MEDIUM (CV=0.277907)",
+    "selected_real_only_f1": 0.277907,
+    "best_weighting_strategy": "T19-03_WEIGHT_050 (CV=0.322691)",
+    "best_augmentation_strategy": "T19-06_ROS (CV=0.304402)",
+    "overall_cv_selected_strategy": "T19-03_WEIGHT_050 (CV=0.322691)"
+  },
+  "outer_validation": {
+    "nine_macro_f1": {
+      "T19-01_REAL_B0": 0.266388,
+      "T19-02_WEIGHT_025": 0.284886,
+      "T19-03_WEIGHT_050": 0.282077,
+      "T19-04_SMOTENC": 0.33222,
+      "T19-05_CTGAN": 0.12591,
+      "T19-06_ROS": 0.318941,
+      "T19-07_REAL_A1": 0.264032,
+      "T19-08_NO_WEATHER": 0.27564,
+      "T19-09_GUARDED_B0": 0.262572
+    },
+    "nine_macro_f1_str": "T19-01:0.2664, T19-02:0.2849, T19-03:0.2821, T19-04:0.3322, T19-05:0.1259, T19-06:0.3189, T19-07:0.2640, T19-08:0.2756, T19-09:0.2626",
+    "best_observed_validation_strategy": "T19-04_SMOTENC (0.332220)",
+    "best_observed_val_f1": 0.33222,
+    "cv_selected_performance": "T19-03_WEIGHT_050 (Macro F1=0.282077, BalAcc=0.322496)",
+    "cv_selected_val_f1": 0.282077,
+    "real_b0_val_f1": 0.266388,
+    "severity_1": "T19-01: P=0.000/R=0.000/F1=0.000(TP=0,FP=0); T19-03_WEIGHT_050: P=0.000/R=0.000/F1=0.000(TP=0,FP=131)",
+    "severity_4": "T19-01: P=0.000/R=0.000/F1=0.000; T19-03_WEIGHT_050: P=0.058/R=0.201/F1=0.091"
+  },
+  "explainability": {
+    "top_global_features": "State(28.7%), Traffic_Signal(17.0%), Month_Cos(12.1%), Timezone(8.6%), Start_Lng(8.3%)",
+    "mask_dimensions": "Primary=(1000, 35), No-Weather=(1000, 26) [input-level native reduction]",
+    "decision_steps": 3,
+    "mask_artifacts_saved": "11 .npz files + 2 membership parquets (uniform & minority 1,000)"
+  },
+  "resource_usage": {
+    "pilot_seconds": 21.57,
+    "total_training_seconds": 3470.14,
+    "execution_seconds": 3655.99,
+    "peak_ram_mib": 1599.23
+  },
+  "validation": {
+    "passed_checks": 16,
+    "failed_checks": 0,
+    "fixtures_passed": 6,
+    "checks": [
+      {
+        "check": "working_dataset_v1_locked",
+        "passed": true,
+        "detail": "LOCKED"
+      },
+      {
+        "check": "prior_task01_18_artifacts_unchanged",
+        "passed": true,
+        "detail": "8 files verified"
+      },
+      {
+        "check": "no_test_or_truth_accessed",
+        "passed": true,
+        "detail": "Enforced by sys.addaudithook(task16_hook)"
+      },
+      {
+        "check": "no_outer_validation_fit_or_tuning",
+        "passed": true,
+        "detail": "Arch & CV strategy locked before opening VALIDATION"
+      },
+      {
+        "check": "fold_preprocessing_and_augmentation_isolation",
+        "passed": true,
+        "detail": "Fold-specific cat_dims & synthetic partitions"
+      },
+      {
+        "check": "input_dimensions_35_and_26_exact",
+        "passed": true,
+        "detail": "Primary=35, No-Weather=26 (never 182 OHE)"
+      },
+      {
+        "check": "no_unintended_weighted_sampling",
+        "passed": true,
+        "detail": "weights=0; explicit CrossEntropyLoss(weight=w)"
+      },
+      {
+        "check": "full_train_augmentation_budgets_identical",
+        "passed": true,
+        "detail": "{1: 3155, 2: 101674, 3: 43079, 4: 13848}"
+      },
+      {
+        "check": "no_nonfinite_params_or_losses",
+        "passed": true,
+        "detail": "0 nonfinite parameters or loss events"
+      },
+      {
+        "check": "oof_memberships_exact",
+        "passed": true,
+        "detail": "6 strategies x 90,000 OOF rows"
+      },
+      {
+        "check": "attention_masks_aligned_and_saved",
+        "passed": true,
+        "detail": "11 .npz mask archives saved"
+      },
+      {
+        "check": "model_save_load_equivalence",
+        "passed": true,
+        "detail": "All 9 TabNet .zip archives exact predict & proba match"
+      },
+      {
+        "check": "all_10_tables_present",
+        "passed": true,
+        "detail": "10 CSV files"
+      },
+      {
+        "check": "all_11_figures_300dpi",
+        "passed": true,
+        "detail": "11 PNG files @ 300 DPI"
+      },
+      {
+        "check": "unit_fixtures_all_passed",
+        "passed": true,
+        "detail": "6/6 PASS"
+      },
+      {
+        "check": "no_new_synthetic_generation",
+        "passed": true,
+        "detail": "Reused existing TASK-13/14A partitions only"
+      }
+    ]
+  },
+  "independent_retraining_determinism": "NOT_MEASURED",
+  "final_status": "COMPLETE_WITH_WARNINGS — READY_FOR_TASK20",
+  "ready_for_task20": true
+}

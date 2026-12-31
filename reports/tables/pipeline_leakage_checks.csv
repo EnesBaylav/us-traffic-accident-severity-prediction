@@ -1,0 +1,192 @@
+﻿check,status,category
+WORKING_DATASET_V1 LOCKED and TASK11 ready,PASS,INTEGRATION
+All permitted prepared source/membership input SHA checks pass,PASS,INTEGRITY
+"Source roles and memberships align, validation disjoint",PASS,INTEGRATION
+Academic changes equal exactly the existing frozen 124546 mask keys; no new injection,PASS,LEAKAGE
+"FOLD_1 unique/disjoint chronology, class presence, no strict candidate-group overlap",PASS,TEMPORAL_CV
+FOLD_1 train mask subset excludes fold evaluation members,PASS,LEAKAGE
+"FOLD_2 unique/disjoint chronology, class presence, no strict candidate-group overlap",PASS,TEMPORAL_CV
+FOLD_2 train mask subset excludes fold evaluation members,PASS,LEAKAGE
+"FOLD_3 unique/disjoint chronology, class presence, no strict candidate-group overlap",PASS,TEMPORAL_CV
+FOLD_3 train mask subset excludes fold evaluation members,PASS,LEAKAGE
+"13 behavior fixtures pass, including invalid stage/scope/synthetic cases",PASS,FIXTURE
+P0_PRIMARY_B0__FULL_TRAIN learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+"P0_PRIMARY_B0__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"P0_PRIMARY_B0__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+P0_PRIMARY_B0__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FULL_TRAIN FIT P1_PERCEPTRON full actual TASK11 replay equivalence,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN P1_PERCEPTRON expected full feature count,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FULL_TRAIN FIT P2_LIGHTGBM full actual TASK11 replay equivalence,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN P2_LIGHTGBM expected full feature count,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FULL_TRAIN FIT P3_TABNET full actual TASK11 replay equivalence,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN P3_TABNET expected full feature count,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FULL_TRAIN EVALUATION P1_PERCEPTRON full actual TASK11 replay equivalence,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN P1_PERCEPTRON expected full feature count,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FULL_TRAIN EVALUATION P2_LIGHTGBM full actual TASK11 replay equivalence,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN P2_LIGHTGBM expected full feature count,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FULL_TRAIN EVALUATION P3_TABNET full actual TASK11 replay equivalence,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN P3_TABNET expected full feature count,PASS,REPLAY
+P0_PRIMARY_B0__FULL_TRAIN transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+P0_PRIMARY_B0__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FULL_TRAIN P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+P1_PRIMARY_A1__FULL_TRAIN learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+"P1_PRIMARY_A1__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"P1_PRIMARY_A1__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+P1_PRIMARY_A1__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FULL_TRAIN FIT P1_PERCEPTRON full actual TASK11 replay equivalence,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN P1_PERCEPTRON expected full feature count,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FULL_TRAIN FIT P2_LIGHTGBM full actual TASK11 replay equivalence,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN P2_LIGHTGBM expected full feature count,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FULL_TRAIN FIT P3_TABNET full actual TASK11 replay equivalence,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN P3_TABNET expected full feature count,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FULL_TRAIN EVALUATION P1_PERCEPTRON full actual TASK11 replay equivalence,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN P1_PERCEPTRON expected full feature count,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FULL_TRAIN EVALUATION P2_LIGHTGBM full actual TASK11 replay equivalence,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN P2_LIGHTGBM expected full feature count,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FULL_TRAIN EVALUATION P3_TABNET full actual TASK11 replay equivalence,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN P3_TABNET expected full feature count,PASS,REPLAY
+P1_PRIMARY_A1__FULL_TRAIN transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+P1_PRIMARY_A1__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+P1_PRIMARY_A1__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+P1_PRIMARY_A1__FULL_TRAIN P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+C0_NO_WEATHER__FULL_TRAIN learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+"C0_NO_WEATHER__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"C0_NO_WEATHER__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+C0_NO_WEATHER__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FULL_TRAIN FIT P1_PERCEPTRON full actual TASK11 replay equivalence,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN P1_PERCEPTRON expected full feature count,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FULL_TRAIN FIT P2_LIGHTGBM full actual TASK11 replay equivalence,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN P2_LIGHTGBM expected full feature count,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FULL_TRAIN FIT P3_TABNET full actual TASK11 replay equivalence,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN P3_TABNET expected full feature count,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FULL_TRAIN EVALUATION P1_PERCEPTRON full actual TASK11 replay equivalence,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN P1_PERCEPTRON expected full feature count,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FULL_TRAIN EVALUATION P2_LIGHTGBM full actual TASK11 replay equivalence,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN P2_LIGHTGBM expected full feature count,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FULL_TRAIN EVALUATION P3_TABNET full actual TASK11 replay equivalence,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN P3_TABNET expected full feature count,PASS,REPLAY
+C0_NO_WEATHER__FULL_TRAIN transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+C0_NO_WEATHER__FULL_TRAIN full No-Weather invariance to weather changes,PASS,LEAKAGE
+C0_NO_WEATHER__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+C0_NO_WEATHER__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+C0_NO_WEATHER__FULL_TRAIN P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+C1_GUARDED_B0__FULL_TRAIN learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+"C1_GUARDED_B0__FULL_TRAIN SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"C1_GUARDED_B0__FULL_TRAIN CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+C1_GUARDED_B0__FULL_TRAIN FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FULL_TRAIN FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FULL_TRAIN FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FULL_TRAIN EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FULL_TRAIN EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FULL_TRAIN EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FULL_TRAIN transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+C1_GUARDED_B0__FULL_TRAIN P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+C1_GUARDED_B0__FULL_TRAIN P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+C1_GUARDED_B0__FULL_TRAIN P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_1 learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+P0_PRIMARY_B0__FOLD_1 forbids full-TRAIN components,PASS,LEAKAGE
+"P0_PRIMARY_B0__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"P0_PRIMARY_B0__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+P0_PRIMARY_B0__FOLD_1 FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_1 FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_1 FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_1 EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_1 transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+P0_PRIMARY_B0__FOLD_1 P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_1 P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_1 P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_2 learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+P0_PRIMARY_B0__FOLD_2 forbids full-TRAIN components,PASS,LEAKAGE
+"P0_PRIMARY_B0__FOLD_2 SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"P0_PRIMARY_B0__FOLD_2 CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+P0_PRIMARY_B0__FOLD_2 FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_2 FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_2 FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_2 EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_2 EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_2 EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_2 transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+P0_PRIMARY_B0__FOLD_2 P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_2 P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_2 P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_3 learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+P0_PRIMARY_B0__FOLD_3 forbids full-TRAIN components,PASS,LEAKAGE
+"P0_PRIMARY_B0__FOLD_3 SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"P0_PRIMARY_B0__FOLD_3 CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+P0_PRIMARY_B0__FOLD_3 FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_3 FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_3 FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_3 EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_3 EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_3 EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+P0_PRIMARY_B0__FOLD_3 transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+P0_PRIMARY_B0__FOLD_3 P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_3 P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+P0_PRIMARY_B0__FOLD_3 P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+P1_PRIMARY_A1__FOLD_1 learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+P1_PRIMARY_A1__FOLD_1 forbids full-TRAIN components,PASS,LEAKAGE
+"P1_PRIMARY_A1__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"P1_PRIMARY_A1__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+P1_PRIMARY_A1__FOLD_1 FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FOLD_1 FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FOLD_1 FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FOLD_1 EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+P1_PRIMARY_A1__FOLD_1 transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+P1_PRIMARY_A1__FOLD_1 P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+P1_PRIMARY_A1__FOLD_1 P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+P1_PRIMARY_A1__FOLD_1 P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+C0_NO_WEATHER__FOLD_1 learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+C0_NO_WEATHER__FOLD_1 forbids full-TRAIN components,PASS,LEAKAGE
+"C0_NO_WEATHER__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"C0_NO_WEATHER__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+C0_NO_WEATHER__FOLD_1 FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FOLD_1 FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FOLD_1 FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FOLD_1 EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+C0_NO_WEATHER__FOLD_1 transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+C0_NO_WEATHER__FOLD_1 full No-Weather invariance to weather changes,PASS,LEAKAGE
+C0_NO_WEATHER__FOLD_1 P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+C0_NO_WEATHER__FOLD_1 P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+C0_NO_WEATHER__FOLD_1 P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+C1_GUARDED_B0__FOLD_1 learned components use exact authorized fit rows and no target/audit,PASS,LEAKAGE
+C1_GUARDED_B0__FOLD_1 forbids full-TRAIN components,PASS,LEAKAGE
+"C1_GUARDED_B0__FOLD_1 SMOTENC training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+"C1_GUARDED_B0__FOLD_1 CTGAN training-only mixed schema, target separate, no sin/cos",PASS,SYNTHETIC_CONTRACT
+C1_GUARDED_B0__FOLD_1 FIT P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FOLD_1 FIT P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FOLD_1 FIT P3_TABNET finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FOLD_1 EVALUATION P1_PERCEPTRON finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FOLD_1 EVALUATION P2_LIGHTGBM finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FOLD_1 EVALUATION P3_TABNET finite shape/order,PASS,INTEGRATION
+C1_GUARDED_B0__FOLD_1 transforms and generator schema construction never refit learned components,PASS,LEAKAGE
+C1_GUARDED_B0__FOLD_1 P1_PERCEPTRON save/load and deterministic replay,PASS,SERIALIZATION
+C1_GUARDED_B0__FOLD_1 P2_LIGHTGBM save/load and deterministic replay,PASS,SERIALIZATION
+C1_GUARDED_B0__FOLD_1 P3_TABNET save/load and deterministic replay,PASS,SERIALIZATION
+All six planned experiment records include every required schema field,PASS,CONTRACT
+"TASK01-11 reports, configs and source modules remain byte-identical",PASS,INTEGRITY
+"Prior datasets, frozen masks, fitted artifacts and unread TEST/truth stats unchanged",PASS,INTEGRITY
+Permitted source input SHA checks remain unchanged,PASS,INTEGRITY
+Four English pipeline/CV/representation/synthetic architecture figures exist,PASS,DELIVERY
+All serialized pipeline and new artifact checksums verify,PASS,INTEGRITY

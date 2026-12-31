@@ -1,0 +1,437 @@
+{
+  "task": "TASK-01",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "random_seed": 42,
+  "provenance": {
+    "dataset_name": {
+      "value": "US Accidents",
+      "status": "SOURCE_REPORTED"
+    },
+    "dataset_author": {
+      "value": "Sobhan Moosavi and collaborators",
+      "status": "VERIFIED_EXTERNAL_PRIMARY"
+    },
+    "original_url": {
+      "value": "https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents",
+      "status": "USER_DESIGNATED"
+    },
+    "version": {
+      "value": "March 2023",
+      "status": "EXPECTED_NOT_AUTHENTICATED",
+      "evidence": "Filename and observed coverage only; no publisher checksum provided"
+    },
+    "local_filename": "US_Accidents_March23.csv",
+    "absolute_path": "C:\\Users\\Enes\\Desktop\\archive\\US_Accidents_March23.csv",
+    "file_format": "CSV",
+    "file_size_bytes": 3058183727,
+    "file_size_gib": 2.8481555422767997,
+    "sha256": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
+    "local_measurement_status": "VERIFIED_LOCAL",
+    "total_rows": 7728394,
+    "total_columns": 46,
+    "observed_start_date": "2016-01-14T20:18:33",
+    "observed_end_date": "2023-03-31T23:30:00",
+    "target": "Severity",
+    "collection_methodology": {
+      "value": "Streaming traffic APIs aggregate incidents from transport agencies, police, cameras and sensors.",
+      "status": "SOURCE_REPORTED_SECONDARY"
+    },
+    "license": {
+      "value": "CC BY-NC-SA 4.0, research/noncommercial academic use",
+      "status": "SOURCE_REPORTED_SECONDARY_PRIMARY_CONFIRMATION_PENDING"
+    },
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/1906.05409",
+        "status": "VERIFIED_EXTERNAL_PRIMARY",
+        "supports": "2019 paper authorship and collection/integration methodology; older release"
+      },
+      {
+        "url": "https://huggingface.co/datasets/yuvidhepe/us-accidents-updated/raw/main/README.md",
+        "status": "SOURCE_REPORTED_SECONDARY",
+        "supports": "March 2023 release description, streaming traffic APIs, CC BY-NC-SA 4.0",
+        "limitation": "Mirror contains an older December 2021 sentence. Primary Kaggle body was not readable."
+      }
+    ]
+  },
+  "shape": [
+    7728394,
+    46
+  ],
+  "column_names": [
+    "ID",
+    "Source",
+    "Severity",
+    "Start_Time",
+    "End_Time",
+    "Start_Lat",
+    "Start_Lng",
+    "End_Lat",
+    "End_Lng",
+    "Distance(mi)",
+    "Description",
+    "Street",
+    "City",
+    "County",
+    "State",
+    "Zipcode",
+    "Country",
+    "Timezone",
+    "Airport_Code",
+    "Weather_Timestamp",
+    "Temperature(F)",
+    "Wind_Chill(F)",
+    "Humidity(%)",
+    "Pressure(in)",
+    "Visibility(mi)",
+    "Wind_Direction",
+    "Wind_Speed(mph)",
+    "Precipitation(in)",
+    "Weather_Condition",
+    "Amenity",
+    "Bump",
+    "Crossing",
+    "Give_Way",
+    "Junction",
+    "No_Exit",
+    "Railway",
+    "Roundabout",
+    "Station",
+    "Stop",
+    "Traffic_Calming",
+    "Traffic_Signal",
+    "Turning_Loop",
+    "Sunrise_Sunset",
+    "Civil_Twilight",
+    "Nautical_Twilight",
+    "Astronomical_Twilight"
+  ],
+  "schema_feature_counts_excluding_target": {
+    "identifier": 1,
+    "categorical": 15,
+    "datetime": 3,
+    "numerical": 12,
+    "free_text": 1,
+    "boolean": 13
+  },
+  "missing": {
+    "definition": "Empty parsed CSV field OR exact pandas-default NA token",
+    "raw_total_cells": 355506124,
+    "raw_missing_cells": 12840498,
+    "raw_missing_percent": 3.6118922103294064,
+    "candidate_features": [
+      "Start_Lat",
+      "Start_Lng",
+      "State",
+      "Timezone",
+      "Temperature(F)",
+      "Wind_Chill(F)",
+      "Humidity(%)",
+      "Pressure(in)",
+      "Visibility(mi)",
+      "Wind_Direction",
+      "Wind_Speed(mph)",
+      "Precipitation(in)",
+      "Weather_Condition",
+      "Amenity",
+      "Bump",
+      "Crossing",
+      "Give_Way",
+      "Junction",
+      "No_Exit",
+      "Railway",
+      "Roundabout",
+      "Station",
+      "Stop",
+      "Traffic_Calming",
+      "Traffic_Signal",
+      "Sunrise_Sunset",
+      "Civil_Twilight",
+      "Nautical_Twilight",
+      "Astronomical_Twilight"
+    ],
+    "candidate_total_cells": 224123426,
+    "candidate_missing_cells": 5879069,
+    "candidate_missing_percent": 2.62313900198902,
+    "empty_field_cells": 12840498,
+    "na_literal_cells": 0,
+    "whitespace_only_cells": 0,
+    "ambiguous_sentinel_cells": 36,
+    "sentinel_handling": "Counted separately, excluded from missingness calculation"
+  },
+  "target": {
+    "column": "Severity",
+    "classes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "distribution": [
+      {
+        "Severity": "1",
+        "count": 67366,
+        "percent": 0.8716688098458748
+      },
+      {
+        "Severity": "2",
+        "count": 6156981,
+        "percent": 79.6670174941909
+      },
+      {
+        "Severity": "3",
+        "count": 1299337,
+        "percent": 16.81250981769304
+      },
+      {
+        "Severity": "4",
+        "count": 204710,
+        "percent": 2.6488038782701815
+      }
+    ],
+    "missing": 0,
+    "invalid": 0,
+    "meaning": "Reported traffic impact level"
+  },
+  "dates": {
+    "Start_Time": {
+      "minimum": "2016-01-14T20:18:33",
+      "maximum": "2023-03-31T23:30:00",
+      "parse_errors": 0
+    },
+    "End_Time": {
+      "minimum": "2016-02-08T06:37:08",
+      "maximum": "2023-03-31T23:59:00",
+      "parse_errors": 0
+    },
+    "Weather_Timestamp": {
+      "minimum": "2016-01-14T19:51:00",
+      "maximum": "2023-03-31T23:53:00",
+      "parse_errors": 0
+    }
+  },
+  "weather_timing": {
+    "future": 3787674,
+    "equal": 44274,
+    "past": 3776218,
+    "not_comparable": 120228
+  },
+  "constraints": {
+    "minimum_20000_rows": {
+      "status": "PASS",
+      "observed": 7728394
+    },
+    "minimum_20_candidate_features": {
+      "status": "PASS",
+      "observed": 29,
+      "final_feature_set": "PENDING"
+    },
+    "minimum_30_percent_categorical_preprocessing": {
+      "status": "PASS",
+      "observed_percent": 68.96551724137932,
+      "denominator": "Provisional CANDIDATE columns; categorical plus boolean numerator",
+      "final_feature_set": "PENDING"
+    },
+    "minimum_5_percent_missing": {
+      "status": "FAIL",
+      "raw_status": "FAIL",
+      "observed_candidate_percent": 2.62313900198902,
+      "observed_raw_percent": 3.6118922103294064,
+      "final_feature_set": "PENDING"
+    },
+    "minimum_3_classes": {
+      "status": "PASS",
+      "observed": 4
+    }
+  },
+  "temporal_split": [
+    {
+      "split": "Train",
+      "rows": 4155556,
+      "percent": 53.76998118884726,
+      "start_inclusive": "2016-01-01",
+      "end_exclusive": "2021-01-01",
+      "observed_min": "2016-01-14T20:18:33",
+      "observed_max": "2020-12-31T23:59:31",
+      "all_four_classes": true,
+      "severity_1_count": 29340,
+      "severity_1_percent": 0.7060427052360743,
+      "severity_2_count": 2929435,
+      "severity_2_percent": 70.49441759417994,
+      "severity_3_count": 1073295,
+      "severity_3_percent": 25.827951783106762,
+      "severity_4_count": 123486,
+      "severity_4_percent": 2.971587917477228
+    },
+    {
+      "split": "Validation",
+      "rows": 1563753,
+      "percent": 20.233867476218215,
+      "start_inclusive": "2021-01-01",
+      "end_exclusive": "2022-01-01",
+      "observed_min": "2021-01-01T00:00:00",
+      "observed_max": "2021-12-31T23:58:36",
+      "all_four_classes": true,
+      "severity_1_count": 151,
+      "severity_1_percent": 0.009656256454823748,
+      "severity_2_count": 1384628,
+      "severity_2_percent": 88.54518584456753,
+      "severity_3_count": 148085,
+      "severity_3_percent": 9.469845941142879,
+      "severity_4_count": 30889,
+      "severity_4_percent": 1.975311957834773
+    },
+    {
+      "split": "Test",
+      "rows": 2009085,
+      "percent": 25.99615133493453,
+      "start_inclusive": "2022-01-01",
+      "end_exclusive": "2023-04-01",
+      "observed_min": "2022-01-01T00:02:00",
+      "observed_max": "2023-03-31T23:30:00",
+      "all_four_classes": true,
+      "severity_1_count": 37875,
+      "severity_1_percent": 1.8851865401414079,
+      "severity_2_count": 1842918,
+      "severity_2_percent": 91.72922001806792,
+      "severity_3_count": 77957,
+      "severity_3_percent": 3.880224082107029,
+      "severity_4_count": 50335,
+      "severity_4_percent": 2.505369359683637
+    }
+  ],
+  "describe": {
+    "scope": "SAMPLE",
+    "rows": 20000,
+    "population_rows": 7728394,
+    "seed": 42,
+    "method": "Uniform random priorities for all rows; keep smallest 20,000 keys",
+    "order": "CSV record order; deterministic given same CSV, seed and package versions",
+    "full_dataset_numeric_min_max": "See variable_values.csv; describe extrema are sample extrema"
+  },
+  "validation": {
+    "started_at_local": "2026-12-12T18:25:44.973407+03:00",
+    "bad_rows_skipped": 0,
+    "csv_policy": "strict CSV syntax and exact field count",
+    "discovered_files": [
+      "C:\\Users\\Enes\\Desktop\\archive\\US_Accidents_March23.csv"
+    ],
+    "disk_free_bytes": 23949864960,
+    "input_file_stat_before": {
+      "bytes": 3058183727,
+      "mtime_ns": 1685224862000000000
+    },
+    "sha256": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
+    "columns": [
+      "ID",
+      "Source",
+      "Severity",
+      "Start_Time",
+      "End_Time",
+      "Start_Lat",
+      "Start_Lng",
+      "End_Lat",
+      "End_Lng",
+      "Distance(mi)",
+      "Description",
+      "Street",
+      "City",
+      "County",
+      "State",
+      "Zipcode",
+      "Country",
+      "Timezone",
+      "Airport_Code",
+      "Weather_Timestamp",
+      "Temperature(F)",
+      "Wind_Chill(F)",
+      "Humidity(%)",
+      "Pressure(in)",
+      "Visibility(mi)",
+      "Wind_Direction",
+      "Wind_Speed(mph)",
+      "Precipitation(in)",
+      "Weather_Condition",
+      "Amenity",
+      "Bump",
+      "Crossing",
+      "Give_Way",
+      "Junction",
+      "No_Exit",
+      "Railway",
+      "Roundabout",
+      "Station",
+      "Stop",
+      "Traffic_Calming",
+      "Traffic_Signal",
+      "Turning_Loop",
+      "Sunrise_Sunset",
+      "Civil_Twilight",
+      "Nautical_Twilight",
+      "Astronomical_Twilight"
+    ],
+    "rows_read": 7728394,
+    "physical_lines": 7728395,
+    "unassigned_split_rows": 0,
+    "sha256_after": "e3e9f962e3e2289db1bdce91623abbcf9ba4d7bfc1adb091c8aeee6c2639d204",
+    "input_file_stat_after": {
+      "bytes": 3058183727,
+      "mtime_ns": 1685224862000000000
+    },
+    "raw_file_unchanged": "PASS",
+    "internal_consistency": "PASS",
+    "independent_pandas_check": {
+      "status": "PASS",
+      "reader": "pandas C engine, default NA parsing, whole file",
+      "compared": [
+        "shape",
+        "per-column missing counts",
+        "all target frequencies",
+        "yearly counts"
+      ]
+    },
+    "raw_head10_exact_match": "PASS",
+    "reader_edge_cases": "PASS: short/extra/malformed rows, NA/whitespace/sentinel separation, date and boolean parse errors, ZIP CRC and streaming"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "executable": "C:\\Users\\Enes\\Desktop\\archive\\USAccidentSeverityPrediction\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3",
+    "psutil": "6.1.1",
+    "isolated_venv": true
+  },
+  "resources": {
+    "execution_seconds": 861.067,
+    "peak_process_ram_bytes": 568471552,
+    "peak_process_ram_mib": 542.14,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "generated_artifacts": [
+    ".gitignore",
+    "README.md",
+    "configs/project_config.json",
+    "reports/tables/dataset_schema.csv",
+    "reports/tables/describe_numeric.csv",
+    "reports/tables/describe_output.txt",
+    "reports/tables/missing_values_candidates.csv",
+    "reports/tables/missing_values_raw.csv",
+    "reports/tables/preliminary_feature_audit.csv",
+    "reports/tables/raw_sample_head10.csv",
+    "reports/tables/severity_distribution.csv",
+    "reports/tables/source_distribution.csv",
+    "reports/tables/source_year_severity_distribution.csv",
+    "reports/tables/temporal_split_feasibility.csv",
+    "reports/tables/variable_values.csv",
+    "reports/tables/yearly_distribution.csv",
+    "reports/tables/yearly_severity_distribution.csv",
+    "reports/tasks/TASK_01_REPORT.md",
+    "reports/tasks/TASK_01_RUN.log",
+    "reports/tasks/TASK_01_SUMMARY.json",
+    "reports/tasks/TASK_01_TERMINAL.txt",
+    "requirements.txt",
+    "src/01_validate_raw_dataset.py"
+  ]
+}

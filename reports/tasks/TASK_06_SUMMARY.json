@@ -1,0 +1,249 @@
+{
+  "task": "TASK-06",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "dataset_version": "WORKING_DATASET_V1",
+  "lock_status": "LOCKED",
+  "original_rows": 7728394,
+  "selected_rows": 250000,
+  "reduction_percentage": 96.765175274449,
+  "reduction_factor": 30.913576,
+  "raw_csv_passes": 0,
+  "cache_reused": true,
+  "files": {
+    "TRAIN": {
+      "path": "data/interim/working_dataset/train_raw.parquet",
+      "rows": 150000,
+      "columns": 47,
+      "original_columns": 46,
+      "audit_columns": 1,
+      "bytes": 9737849,
+      "sha256": "169b34d37ba68a78a35ba29537367385d2138a0ee7bf82fc622335cb57dc05c7",
+      "min_Start_Time": "2016-02-09T08:06:39",
+      "max_Start_Time": "2020-04-30T23:35:07",
+      "schema_fingerprint": "fe253c515f705e0cf8ee097b209c0896fc3c0dd7e89579431b90174ea09d01a8"
+    },
+    "VALIDATION": {
+      "path": "data/interim/working_dataset/validation_raw.parquet",
+      "rows": 50000,
+      "columns": 47,
+      "original_columns": 46,
+      "audit_columns": 1,
+      "bytes": 4028776,
+      "sha256": "9d192464dcd8dc58055a4156192591338459dbe8324b9d24bfbf9596bae24e40",
+      "min_Start_Time": "2020-05-01T02:07:22",
+      "max_Start_Time": "2021-12-31T23:12:37",
+      "schema_fingerprint": "fe253c515f705e0cf8ee097b209c0896fc3c0dd7e89579431b90174ea09d01a8"
+    },
+    "TEST": {
+      "path": "data/interim/working_dataset/test_raw.parquet",
+      "rows": 50000,
+      "columns": 47,
+      "original_columns": 46,
+      "audit_columns": 1,
+      "bytes": 4308374,
+      "sha256": "ca089b1dc25225293f5d5f7fdd5287a641464a438ccab17a26f8d3bfc424d983",
+      "min_Start_Time": "2022-01-01T00:21:00",
+      "max_Start_Time": "2023-03-31T22:29:30",
+      "schema_fingerprint": "fe253c515f705e0cf8ee097b209c0896fc3c0dd7e89579431b90174ea09d01a8"
+    },
+    "SAMPLING_MANIFEST": {
+      "path": "data/interim/working_dataset/sampling_manifest.parquet",
+      "rows": 250000,
+      "columns": 2,
+      "bytes": 315864,
+      "sha256": "b1ef0a2365a937c882381d59f172c721206226a025dc0828ea4f80fd5e8614b5",
+      "min_Start_Time": "NOT_APPLICABLE",
+      "max_Start_Time": "NOT_APPLICABLE",
+      "schema_fingerprint": "90514b4d55a7a1b25829b864f1aa316471ed829941aecbd6ea5fe658c9e60585"
+    }
+  },
+  "validation": [
+    {
+      "check": "Cache source SHA provenance, raw stat, full schema and dense unique index verified",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN actual temporal assignments match accepted boundaries",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN eligible population matches TASK-05",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN sampling indices reproduce exactly with seed 42",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION actual temporal assignments match accepted boundaries",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION eligible population matches TASK-05",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION sampling indices reproduce exactly with seed 42",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST actual temporal assignments match accepted boundaries",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST eligible population matches TASK-05",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST sampling indices reproduce exactly with seed 42",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly 250000 unique real source indices selected",
+      "status": "PASS"
+    },
+    {
+      "check": "Exclusion manifest applied before sampling",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN exact row count and 46 original columns plus audit index",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN raw text export schema and audit type preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN all exported cells and row identities exactly equal eligible source records",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN saved timestamps inside accepted interval",
+      "status": "PASS"
+    },
+    {
+      "check": "TRAIN all four target classes present",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION exact row count and 46 original columns plus audit index",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION raw text export schema and audit type preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION all exported cells and row identities exactly equal eligible source records",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION saved timestamps inside accepted interval",
+      "status": "PASS"
+    },
+    {
+      "check": "VALIDATION all four target classes present",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST exact row count and 46 original columns plus audit index",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST raw text export schema and audit type preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST all exported cells and row identities exactly equal eligible source records",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST saved timestamps inside accepted interval",
+      "status": "PASS"
+    },
+    {
+      "check": "TEST all four target classes present",
+      "status": "PASS"
+    },
+    {
+      "check": "No duplicated record ID across exported partitions",
+      "status": "PASS"
+    },
+    {
+      "check": "No shared raw row index across partitions",
+      "status": "PASS"
+    },
+    {
+      "check": "Every selected row exists in source eligibility population",
+      "status": "PASS"
+    },
+    {
+      "check": "All saved Parquet files read and checksums verified",
+      "status": "PASS"
+    },
+    {
+      "check": "Previous task report and table artifacts preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "TASK04 feature designs and leakage/quality policies unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "Raw CSV stat unchanged; prior streaming checksum provenance reused",
+      "status": "PASS"
+    },
+    {
+      "check": "No synthetic rows, relabeling, imputation, masking, encoding, scaling or feature engineering: exact source equality",
+      "status": "PASS"
+    },
+    {
+      "check": "No test-driven selection optimization: single fixed seed, target absent from selection query",
+      "status": "PASS"
+    },
+    {
+      "check": "Saved sampling manifest exactly matches chosen membership and partition labels",
+      "status": "PASS"
+    }
+  ],
+  "passed_checks": 37,
+  "failed_checks": 0,
+  "raw_natural_missing_percentage": 4.376704347826086,
+  "candidate_natural_missing_percentage": 3.282124137931035,
+  "selected_hard_invalid_cells": 0,
+  "selected_suspicious_rule_hits": 4,
+  "resources": {
+    "execution_seconds": 22.147,
+    "peak_process_ram_bytes": 2205859840,
+    "peak_process_ram_mib": 2103.67,
+    "measurement": "Windows OS peak working set and 100 ms process RSS sampling",
+    "scope": "This Python process, from validator startup through artifact generation"
+  },
+  "generated_tables": [
+    "working_dataset_summary",
+    "working_dataset_class_distribution",
+    "sampling_representativeness",
+    "working_dataset_missingness",
+    "working_dataset_quality_summary",
+    "working_train_feature_quality",
+    "working_train_head10",
+    "working_train_describe",
+    "working_dataset_academic_constraints"
+  ],
+  "generated_figures": [
+    "dataset_size_comparison.png",
+    "temporal_split_realized.png",
+    "sample_class_distribution.png",
+    "population_vs_sample_distribution.png"
+  ],
+  "limitations": [
+    "Full relaxed matching remains NOT_MEASURED; only existing manifest overlap evaluated.",
+    "Natural missingness may fail academic 5% criterion. No artificial missingness injected.",
+    "35 engineered features, weather masking and physical cleaning are not applied.",
+    "Exact partition State population and VALIDATION Boolean comparison aggregates unavailable; sample marginals measured, population comparisons NOT_MEASURED.",
+    "No new raw checksum computed; prior checksum plus unchanged source stat and verified full cache reused."
+  ],
+  "test_analysis_scope": "Only fixed integrity, aggregate class support, natural missingness and predeclared quality checks; no feature-target relationship analysis.",
+  "no_model_training": true
+}
